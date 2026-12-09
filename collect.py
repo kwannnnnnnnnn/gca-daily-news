@@ -70,6 +70,9 @@ def fetch_naver(query: str, cid: str, csec: str, settings: dict, cutoff=None) ->
             })
         if len(items) < display or cutoff is None or not dts or min(dts) < cutoff:
             break
+        if page + 1 >= max_pages:
+            print(f"  [naver] '{query}' {max_pages}쪽까지 받았지만 시간창을 다 못 덮음(상한)")
+            break
         print(f"  [naver] '{query}' {page + 1}쪽이 시간창 안에서 꽉 참 → {page + 2}쪽 이어받기")
     return out
 
