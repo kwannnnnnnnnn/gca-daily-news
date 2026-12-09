@@ -84,11 +84,19 @@ def previous_articles(cfg: dict, cutoff_ts: float) -> list:
 
 
 def merge_articles(fresh: list, prev: list) -> list:
-    """URL 기준 합치기(새 수집분 우선 — 요약·매체명이 더 정확)."""
+    """(URL, 섹션) 기준 합치기(새 수집분 우선 — 요약·매체명이 더 정확).
+
+    ★섹션별 사본을 따로 둔다★ — URL만으로 합치면 여러 섹션 검색어에 걸린 기사가
+    '먼저 수집한 섹션' 사본만 남고, 그 섹션 관문을 못 넘으면 통째로 사라졌다
+    (2026-12-09: 도지사에 '경기도 예산안' 검색어를 옮기자 도의회 예산 기사가 도지사
+    사본으로만 남아 탈락 → 도의회 32→9건). 같은 기사는 뒤 단계 통합에서 다시 묶이고
+    가장 구체적인 섹션(spec)으로 배정되므로 중복 표시는 생기지 않는다.
+    """
     seen, out = set(), []
     for a in list(fresh) + list(prev):
-        k = a.get("norm_url") or a.get("url")
-        if not k or k in seen:
+        u = a.get("norm_url") or a.get("url")
+        k = (u, a.get("group"))
+        if not u or k in seen:
             continue
         seen.add(k)
         out.append(a)
