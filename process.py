@@ -232,6 +232,16 @@ def process(articles: list, meta: dict, cfg: dict) -> dict:
     collected = len(articles)
     kept = [a for a in articles
             if a["group"] in gmap and is_relevant(a, gmap[a["group"]], gexcl, lead_win)]
+    # 같은 URL이 여러 섹션 관문을 통과했으면 가장 구체적인(spec 낮은) 사본만 남긴다.
+    # 배정은 어차피 spec 최소 섹션으로 가므로 결과는 같고, 통합(O(n²)) 비용만 준다.
+    # (섹션별 사본 판정 도입 후 실행 7분→20분, 2026-12-09)
+    best = {}
+    for a in kept:
+        k = a.get("norm_url") or a.get("url")
+        rk = (gmap[a["group"]].get("spec", 99), a["group_priority"])
+        if k not in best or rk < best[k][0]:
+            best[k] = (rk, a)
+    kept = [a for _, a in best.values()]
     kept.sort(key=lambda a: a["ts"], reverse=True)
 
     # 토큰·DF 준비(드문단어 기반 통합)
