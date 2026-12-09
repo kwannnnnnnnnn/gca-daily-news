@@ -23,8 +23,15 @@ NAVER_URL_HUB = "https://naverapihub.apigw.ntruss.com/search/v1/news"
 GOOGLE_URL = "https://news.google.com/rss/search"
 
 
-def fetch_naver(query: str, cid: str, csec: str, settings: dict) -> list:
-    """NCP_API_KEY_ID/NCP_API_KEY가 있으면 API HUB, 없으면 구 방식."""
+def fetch_naver(query: str, cid: str, csec: str, settings: dict, cutoff=None) -> list:
+    """NCP_API_KEY_ID/NCP_API_KEY가 있으면 API HUB, 없으면 구 방식.
+
+    ★시간창이 다 찰 때까지 다음 쪽을 이어 받는다★ — 네이버는 질의당 최신 100건만
+    준다. 정례회·예산 심사 철엔 '경기도의회' 기사가 30시간에 수백 건이라, 100건 밖으로
+    밀린 기사는 시간창 안이어도 영영 못 건졌다(2026-12-09: 인천일보 「국비 증액 '불발'
+    …경기 국회 의원 '불똥'」 — 전날 20시 기사, PC가 꺼져 신선할 때 못 잡고 아침엔 밀려남).
+    받은 쪽이 꽉 찼고 그 쪽의 가장 오래된 기사도 아직 시간창 안이면 다음 쪽을 받는다.
+    """
     ncp_id = os.environ.get("NCP_API_KEY_ID", "").strip()
     ncp_key = os.environ.get("NCP_API_KEY", "").strip()
     if ncp_id and ncp_key:
@@ -33,28 +40,37 @@ def fetch_naver(query: str, cid: str, csec: str, settings: dict) -> list:
     else:
         url = NAVER_URL_LEGACY
         headers = {"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": csec}
-    params = {"query": query, "display": settings.get("naver_display", 100),
-              "start": 1, "sort": "date", "format": "json"}
-    r = http_get(url, params=params, headers=headers)
-    if not r:
-        return []
-    try:
-        items = r.json().get("items", [])
-    except Exception as e:
-        print(f"  [naver] JSON 파싱실패 {query}: {e}")
-        return []
+    display = settings.get("naver_display", 100)
+    max_pages = settings.get("naver_max_pages", 5)   # 네이버 start 상한 1000
     out = []
-    for it in items:
-        title = strip_html(it.get("title", ""))
-        link = (it.get("originallink") or it.get("link") or "").strip()
-        if not title or not link:
-            continue
-        out.append({
-            "title": title, "url": link,
-            "snippet": strip_html(it.get("description", "")),
-            "dt": parse_dt(it.get("pubDate")),
-            "source": press_name(link), "origin": "naver",
-        })
+    for page in range(max_pages):
+        params = {"query": query, "display": display,
+                  "start": 1 + page * display, "sort": "date", "format": "json"}
+        r = http_get(url, params=params, headers=headers)
+        if not r:
+            break
+        try:
+            items = r.json().get("items", [])
+        except Exception as e:
+            print(f"  [naver] JSON 파싱실패 {query}: {e}")
+            break
+        dts = []
+        for it in items:
+            title = strip_html(it.get("title", ""))
+            link = (it.get("originallink") or it.get("link") or "").strip()
+            dt = parse_dt(it.get("pubDate"))
+            if dt:
+                dts.append(dt)
+            if not title or not link:
+                continue
+            out.append({
+                "title": title, "url": link,
+                "snippet": strip_html(it.get("description", "")),
+                "dt": dt, "source": press_name(link), "origin": "naver",
+            })
+        if len(items) < display or cutoff is None or not dts or min(dts) < cutoff:
+            break
+        print(f"  [naver] '{query}' {page + 1}쪽이 시간창 안에서 꽉 참 → {page + 2}쪽 이어받기")
     return out
 
 
@@ -109,7 +125,7 @@ def collect(cfg: dict):
         for q in g.get("queries", []):
             items = []
             if use_naver:
-                items += fetch_naver(q, cid, csec, settings)
+                items += fetch_naver(q, cid, csec, settings, cutoff)
             items += fetch_google(q, settings)
             for it in items:
                 if it["dt"] and it["dt"] < cutoff:
