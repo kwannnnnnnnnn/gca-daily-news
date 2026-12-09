@@ -367,12 +367,17 @@ def process(articles: list, meta: dict, cfg: dict) -> dict:
         items = [c for c in out_clusters if c["group"] == g["id"]]
         # boost: 그룹이 지정한 '먼저 보여줄 유형'을 섹션 맨 앞으로(그 안에서는 매체수·시각 순).
         # 건수가 많은 섹션에서 기본 노출 5개가 행사·홍보로만 채워지는 걸 막는다.
+        # boost_tiers: 여러 단계 — 앞 단계일수록 위로(예: 도 전체 예산 > 의원 개인 예산 언급).
         bo = g.get("boost") or []
-        if bo:
-            for c in items:
-                if any(_match(w, c["title"]) for w in bo):
+        tiers = g.get("boost_tiers") or ([bo] if bo else [])
+        rank = {}
+        for c in items:
+            for i, words in enumerate(tiers):
+                if any(_match(w, c["title"]) for w in words):
                     c["flag"] = g.get("boost_label", "경영·혁신")
-        items.sort(key=lambda c: (bool(c.get("flag")), c["source_count"], c["ts"]),
+                    rank[id(c)] = len(tiers) - i
+                    break
+        items.sort(key=lambda c: (rank.get(id(c), 0), c["source_count"], c["ts"]),
                    reverse=True)
         if g.get("spread_by_entity"):
             items = _spread(items, g.get("preview_items") or prev_n,
