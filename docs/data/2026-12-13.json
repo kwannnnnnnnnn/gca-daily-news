@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T10:09:05.803359+09:00",
+  "generated_at": "2026-12-13T10:38:52.808422+09:00",
   "window_hours": 30,
   "sources": [
     "네이버뉴스(API HUB)",
@@ -9,11 +9,11 @@
   "use_naver": true,
   "preview_items": 5,
   "counts": {
-    "collected": 3399,
-    "kept": 1231,
-    "excluded": 2168,
-    "consolidated": 649,
-    "multi": 142
+    "collected": 3496,
+    "kept": 1256,
+    "excluded": 2240,
+    "consolidated": 665,
+    "multi": 144
   },
   "groups": [
     {
@@ -22,7 +22,7 @@
       "priority": 2,
       "page": "main",
       "preview": null,
-      "count": 18,
+      "count": 19,
       "items": [
         {
           "title": "[Pocus 문화정책 분석] 경기도 예술인기회소득 예산안 삭제… 예술인·도민 303명 인권위 공동진정",
@@ -194,6 +194,26 @@
           "source_count": 3,
           "published": "2026-12-12T11:48:00+09:00",
           "ts": 1797043680.0,
+          "group": "governor",
+          "group_label": "경기도지사",
+          "flag": "예산"
+        },
+        {
+          "title": "경기도 전국체전 500억원 투입…개최 이후 재정 부담까지 검증해야",
+          "url": "https://www.joongdo.co.kr/web/view.php?key=20261213010004266",
+          "snippet": "추미애 지사는 11일 주경기장인 화성종합경기타운을 방문해 준비 상황을 점검하면서 추가적인 재정 지원 필요성을 언급했다. 문제는 부족한 예산을 지방비로 보충하는 방식이 반복될 경우 다른 지역 현안 사업과의 재원...",
+          "source": "joongdo.co.kr",
+          "sources": [
+            {
+              "name": "joongdo.co.kr",
+              "url": "https://www.joongdo.co.kr/web/view.php?key=20261213010004266",
+              "origin": "naver",
+              "title": "경기도 전국체전 500억원 투입…개최 이후 재정 부담까지 검증해야"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:34:00+09:00",
+          "ts": 1797125640.0,
           "group": "governor",
           "group_label": "경기도지사",
           "flag": "예산"
@@ -769,25 +789,6 @@
           "group_label": "경기도의회(문체·미래위·예산)"
         },
         {
-          "title": "박은경 경기도의원, 경기형 직업교육 모델 구축 제안",
-          "url": "http://www.breaknews.com/1259274",
-          "snippet": "경기도의회 박은경 의원이 지역과 산업이 함께하는 지속가능한 경기형 직업교육 모델 구축을 제안했다. 박은경 의원은 11일 제395회 정례회 제6차 본회의 5분...",
-          "source": "breaknews.com",
-          "sources": [
-            {
-              "name": "breaknews.com",
-              "url": "http://www.breaknews.com/1259274",
-              "origin": "naver",
-              "title": "박은경 경기도의원, 경기형 직업교육 모델 구축 제안"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T07:58:00+09:00",
-          "ts": 1797029880.0,
-          "group": "gg_council",
-          "group_label": "경기도의회(문체·미래위·예산)"
-        },
-        {
           "title": "안계명 경기도의원, 평택호 수질개선사업 점검",
           "url": "http://www.breaknews.com/1259275",
           "snippet": "경기도의회 안계명 의원이 평택호 유역 수질개선사업과 평택시 공공하수도 정비사업의 추진 현황을 점검했다. 안계명 의원은 11일 행정사무감사에서 지적한...",
@@ -805,6 +806,25 @@
           "ts": 1797029880.0,
           "group": "gg_council",
           "group_label": "경기도의회(문체·미래위·예산)"
+        },
+        {
+          "title": "박은경 경기도의원, 경기형 직업교육 모델 구축 제안",
+          "url": "http://www.breaknews.com/1259274",
+          "snippet": "경기도의회 박은경 의원이 지역과 산업이 함께하는 지속가능한 경기형 직업교육 모델 구축을 제안했다. 박은경 의원은 11일 제395회 정례회 제6차 본회의 5분...",
+          "source": "breaknews.com",
+          "sources": [
+            {
+              "name": "breaknews.com",
+              "url": "http://www.breaknews.com/1259274",
+              "origin": "naver",
+              "title": "박은경 경기도의원, 경기형 직업교육 모델 구축 제안"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-12T07:58:00+09:00",
+          "ts": 1797029880.0,
+          "group": "gg_council",
+          "group_label": "경기도의회(문체·미래위·예산)"
         }
       ]
     },
@@ -814,7 +834,7 @@
       "priority": 4,
       "page": "main",
       "preview": null,
-      "count": 5,
+      "count": 6,
       "items": [
         {
           "title": "경기북부 대표 캐릭터 한자리에… 교외선 관광홍보 나서",
@@ -947,13 +967,13 @@
           "title": "양주시, 지자체·코레일 캐릭터 6종 총출동…교외선·장흥관광지 공동 ...",
           "url": "https://www.viva100.com/article/20261213500026",
           "snippet": "",
-          "source": "viva100.com",
+          "source": "브릿지경제",
           "sources": [
             {
-              "name": "viva100.com",
-              "url": "https://www.viva100.com/article/20261213500026",
-              "origin": "naver",
-              "title": "양주시, 지자체·코레일 캐릭터 6종 총출동…교외선·장흥관광지 공동 ..."
+              "name": "브릿지경제",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DWnFrYnJYQzFXZVhmNktQaW8wcUlIUVBSdHNmbG9SQi1mT1IwYzR2X180cmRzYkZETloza1I0UEY4eko2N29qZWxmZUJBSlZwLWtIUDBFbHlkQQ?oc=5",
+              "origin": "google",
+              "title": "양주시, 지자체·코레일 캐릭터 6종 총출동…교외선·장흥관광지 공동 홍보 시동"
             },
             {
               "name": "이데일리",
@@ -977,6 +997,31 @@
           "source_count": 4,
           "published": "2026-12-13T01:41:46+09:00",
           "ts": 1797093706.0,
+          "group": "province",
+          "group_label": "경기도(콘텐츠 관련)"
+        },
+        {
+          "title": "【미디어콘텐츠】2026 제23회 글로벌미디어콘텐츠대회, 경기도대회 시상식 가져",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sQWQ2YlZqVTJLc1czS3FObjAyM3pkajBUT2hiUGtKdUkyaWRLTlZYeTBGWVVTUThGVC0wbV9OcmJHeTN2Y21JRUF0ZVM5UDEwSU1UNUlGZzhnc05qaEZwUnNVTTVQUQ?oc=5",
+          "snippet": "",
+          "source": "코리아플러스",
+          "sources": [
+            {
+              "name": "코리아플러스",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sQWQ2YlZqVTJLc1czS3FObjAyM3pkajBUT2hiUGtKdUkyaWRLTlZYeTBGWVVTUThGVC0wbV9OcmJHeTN2Y21JRUF0ZVM5UDEwSU1UNUlGZzhnc05qaEZwUnNVTTVQUQ?oc=5",
+              "origin": "google",
+              "title": "【미디어콘텐츠】2026 제23회 글로벌미디어콘텐츠대회, 경기도대회 시상식 가져"
+            },
+            {
+              "name": "저스트 이코노믹스",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0MFZUUWNlZVhLcjZTam9QVTJuLVlEbWhiaS1UUTRPaVZDY3JIT3pzOF83VWkwUkIyVFI5d3hUeGpONUZYaGF6alZqaEtSRGRaYWRYN0lPWEpLS0NucmlF?oc=5",
+              "origin": "google",
+              "title": "2026 제23회 글로벌미디어콘텐츠대회, 시상식 가져"
+            }
+          ],
+          "source_count": 2,
+          "published": "2026-12-13T10:06:43+09:00",
+          "ts": 1797124003.0,
           "group": "province",
           "group_label": "경기도(콘텐츠 관련)"
         },
@@ -1051,7 +1096,7 @@
       "priority": 7,
       "page": "main",
       "preview": null,
-      "count": 26,
+      "count": 27,
       "items": [
         {
           "title": "경기도사회적경제원, 3년 연속 지역사회공헌 인정기관 선정",
@@ -1546,11 +1591,17 @@
           "group_label": "경기도 산하기관"
         },
         {
-          "title": "경기도사회서비스원, ‘누구나 돌봄’ 서비스 품질 향상 추진",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NODRranFJNDJTUHZDcVUxOVhSTHlLa2pmZV94MUlFTjJGblVySlBYYXNLdWhXZE5WZGY4SUdyZktfTi1heFJMMEdDdW5HLXdYbGdDTDlZajQ1dXJsMDdYTFFua084SmpqcDhCcXZR?oc=5",
+          "title": "경기도사회서비스원, 현장 목소리 모아 ‘누구나 돌봄’ 서비스 품질 높인다",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mRk9PX1N2Q0VnQnUzd2Q1V01lcTF3MWpTZEdVaW52TmJhWUdkUkVkMnFqQzhtSTl4NVBkSXdRVm5Tc2ZicGt5SjBsRTZOYzZsWmY3X1RfREcyd29fNUxmVmktcXJabVdQbV9laXNvNNIBckFVX3lxTE5ST2VTRkNGVnBsLVhKNzk0bHR5d3QtNUVCUHluUll0ZzNyS3BkdW9rbmpIZFZ4ME5LMnA4LWtSbXVZMGwwbXN3RnI0Ull3OXN1UGFTd3N1NS04eFYxRjVVQ2VwQV82V0M1dDZnazBWME9Fdw?oc=5",
           "snippet": "",
-          "source": "전국매일신문",
+          "source": "팝콘뉴스",
           "sources": [
+            {
+              "name": "팝콘뉴스",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mRk9PX1N2Q0VnQnUzd2Q1V01lcTF3MWpTZEdVaW52TmJhWUdkUkVkMnFqQzhtSTl4NVBkSXdRVm5Tc2ZicGt5SjBsRTZOYzZsWmY3X1RfREcyd29fNUxmVmktcXJabVdQbV9laXNvNNIBckFVX3lxTE5ST2VTRkNGVnBsLVhKNzk0bHR5d3QtNUVCUHluUll0ZzNyS3BkdW9rbmpIZFZ4ME5LMnA4LWtSbXVZMGwwbXN3RnI0Ull3OXN1UGFTd3N1NS04eFYxRjVVQ2VwQV82V0M1dDZnazBWME9Fdw?oc=5",
+              "origin": "google",
+              "title": "경기도사회서비스원, 현장 목소리 모아 ‘누구나 돌봄’ 서비스 품질 높인다"
+            },
             {
               "name": "전국매일신문",
               "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NODRranFJNDJTUHZDcVUxOVhSTHlLa2pmZV94MUlFTjJGblVySlBYYXNLdWhXZE5WZGY4SUdyZktfTi1heFJMMEdDdW5HLXdYbGdDTDlZajQ1dXJsMDdYTFFua084SmpqcDhCcXZR?oc=5",
@@ -1576,9 +1627,9 @@
               "title": "경기도사회서비스원, 현장 목소리 모아 ‘누구나 돌봄’ 서비스 품질 향상 논의"
             }
           ],
-          "source_count": 4,
-          "published": "2026-12-12T12:08:24+09:00",
-          "ts": 1797044904.0,
+          "source_count": 5,
+          "published": "2026-12-13T09:42:08+09:00",
+          "ts": 1797122528.0,
           "group": "gg_agencies",
           "group_label": "경기도 산하기관"
         },
@@ -1664,31 +1715,6 @@
           "group_label": "경기도 산하기관"
         },
         {
-          "title": "[기업人 인터뷰] 전병선 화성산업진흥원장 \"기업이 체감하는 지원으로 ...",
-          "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103101",
-          "snippet": "경기도경제과학진흥원 과학이사를 지냈으며, 2025년 3월부터 화성산업진흥원장을 맡고 있다. 주택도시보증공사(HUG) 평가위원으로도 활동하고 있다. 저서로는 《왜 사람중심경영인가》(2016)가 있으며, 《경기도산업단지...",
-          "source": "newsian.co.kr",
-          "sources": [
-            {
-              "name": "newsian.co.kr",
-              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103101",
-              "origin": "naver",
-              "title": "[기업人 인터뷰] 전병선 화성산업진흥원장 \"기업이 체감하는 지원으로 ..."
-            },
-            {
-              "name": "뉴시안",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tVHV3anRWX1c2UXNXYkNCN1hpNWZQRWVhRlAxQkpuMDVzWkhLdjg1bWN1NFNCcm5kTUNlbWZXOWZiU0RwNWxQWHNZVXF4bUs3WHJPQnRuQmptQWlEUDRmVjNZSm1oVHkyVmliNQ?oc=5",
-              "origin": "google",
-              "title": "[기업人 인터뷰] 전병선 화성산업진흥원장 “기업이 체감하는 지원으로 전환…피지컬 AI 산업 거점 도약”"
-            }
-          ],
-          "source_count": 2,
-          "published": "2026-12-12T10:16:00+09:00",
-          "ts": 1797038160.0,
-          "group": "gg_agencies",
-          "group_label": "경기도 산하기관"
-        },
-        {
           "title": "경상원, ‘지역사회공헌 인정기관’ 최종 선정",
           "url": "https://www.sportsseoul.com/news/read/1656046?ref=naver",
           "snippet": "경상원은 11일 수원 경기도경제과학진흥원 광교홀에서 열린 ‘2026년 경기도 지역사회공헌 인정의 날’에서 인정 트로피를 받았다고 전했다. 지역사회공헌 인정제는 지역 내 비영리단체와 협력해 사회공헌활동을 펼친...",
@@ -1714,7 +1740,7 @@
           "group_label": "경기도 산하기관"
         },
         {
-          "title": "보증금 떼이고 보증 보험도 불가, 신혼부부 날벼락..\"GH 의 배신\"",
+          "title": "보증금 떼이고 보증 보험도 불가, 신혼부부 날벼락..\"GH의 배신\"",
           "url": "https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121100826.html",
           "snippet": "A씨는 6월 경기주택도시공사(GH)의 전세임대사업을 통해 경기 하남시의 한 오피스텔을 신혼집으로 계약했다. 하지만 GH가 기존 세입자가 퇴거하지 않은 상태에서 집주인에게 잔금을 지급하면서 입주도 하지 못한 채...",
           "source": "조선일보",
@@ -1723,7 +1749,7 @@
               "name": "조선일보",
               "url": "https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121100826.html",
               "origin": "naver",
-              "title": "보증금 떼이고 보증 보험도 불가, 신혼부부 날벼락..\"GH 의 배신\""
+              "title": "보증금 떼이고 보증 보험도 불가, 신혼부부 날벼락..\"GH의 배신\""
             },
             {
               "name": "땅집고",
@@ -1735,6 +1761,25 @@
           "source_count": 2,
           "published": "2026-12-12T06:02:00+09:00",
           "ts": 1797022920.0,
+          "group": "gg_agencies",
+          "group_label": "경기도 산하기관"
+        },
+        {
+          "title": "수도권 도시정비 새 판 짠다…iH·SH·GH 미래 전략 공유",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY042TEMxREFjUWUxaTQ3WnpySEtUMmh0eDdHcVBoZXVpY3plam0xQUZNSmFTMG1UYjZXVGowSTg2ZElUc3h4aXlTcThNZTY4Yll0MU9LVWZkYVdNQV9rd05xRkR5MWhEY1NKc1A1UV9XYUdyT0dXODRGZHVhWk52MFI5V2gwT3ByenRkUF9PTlVPbGpMbldSY3YxZFZCSVNmYmtfUFZSeFExUzBqdkR4aGxMc09mTTFnY2pPMDBGTTVKWEtKdTF6LVhkTERhZDdmQ0Y1aERJMXdsM1N6Qy0yMkZlazhyUm9HWDhSbHZn?oc=5",
+          "snippet": "",
+          "source": "데일리안",
+          "sources": [
+            {
+              "name": "데일리안",
+              "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY042TEMxREFjUWUxaTQ3WnpySEtUMmh0eDdHcVBoZXVpY3plam0xQUZNSmFTMG1UYjZXVGowSTg2ZElUc3h4aXlTcThNZTY4Yll0MU9LVWZkYVdNQV9rd05xRkR5MWhEY1NKc1A1UV9XYUdyT0dXODRGZHVhWk52MFI5V2gwT3ByenRkUF9PTlVPbGpMbldSY3YxZFZCSVNmYmtfUFZSeFExUzBqdkR4aGxMc09mTTFnY2pPMDBGTTVKWEtKdTF6LVhkTERhZDdmQ0Y1aERJMXdsM1N6Qy0yMkZlazhyUm9HWDhSbHZn?oc=5",
+              "origin": "google",
+              "title": "수도권 도시정비 새 판 짠다…iH·SH·GH 미래 전략 공유"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:13:00+09:00",
+          "ts": 1797124380.0,
           "group": "gg_agencies",
           "group_label": "경기도 산하기관"
         },
@@ -1948,6 +1993,25 @@
           "group_label": "경기도 산하기관"
         },
         {
+          "title": "[기업人 인터뷰] 전병선 화성산업진흥원장 \"기업이 체감하는 지원으로 ...",
+          "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103101",
+          "snippet": "경기도경제과학진흥원 과학이사를 지냈으며, 2025년 3월부터 화성산업진흥원장을 맡고 있다. 주택도시보증공사(HUG) 평가위원으로도 활동하고 있다. 저서로는 《왜 사람중심경영인가》(2016)가 있으며, 《경기도산업단지...",
+          "source": "newsian.co.kr",
+          "sources": [
+            {
+              "name": "newsian.co.kr",
+              "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103101",
+              "origin": "naver",
+              "title": "[기업人 인터뷰] 전병선 화성산업진흥원장 \"기업이 체감하는 지원으로 ..."
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-12T10:16:00+09:00",
+          "ts": 1797038160.0,
+          "group": "gg_agencies",
+          "group_label": "경기도 산하기관"
+        },
+        {
           "title": "경기도미래세대재단, 성평등가족부 주관 '가족친화인증' 신규 획득",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WV0pJWDUxWUVUNDNwWTd6NE9QdFMzTFpJYmUwRkVfaTVJTU9uTjRNcWJtOHVKUWFlNmZVbTljY3RxRlFkZ3F1THdoZ3Y1SDlkMmNnQTlUY1ZWTjZtZTBDWmMyQ1J2N3Z2Yl9RSkwwdHdXdV9F?oc=5",
           "snippet": "",
@@ -2041,7 +2105,7 @@
       "priority": 11,
       "page": "trends",
       "preview": 3,
-      "count": 419,
+      "count": 435,
       "items": [
         {
           "title": "테스터훈·문호준·팡이요·소니쇼, '메이플스토리 월드' AI 창작 기능 '...",
@@ -2407,91 +2471,6 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "SKT '초개인화' AI 추천 기술, 국제학회서 잇단 성과",
-          "url": "https://www.yna.co.kr/view/AKR20261213014800017?input=1195m",
-          "snippet": "기존에는 고객의 서비스 이용 이력이 없으면 취향을 파악하는 데 한계가 있었지만, 이 기술은 여러 AI 에이전트가 협업해 고객의 상품 선호를 예측하고 이를 토대로 가상의 학습 데이터를 생성할 수 있다....",
-          "source": "연합뉴스",
-          "sources": [
-            {
-              "name": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261213014800017?input=1195m",
-              "origin": "naver",
-              "title": "SKT '초개인화' AI 추천 기술, 국제학회서 잇단 성과"
-            },
-            {
-              "name": "뉴스1",
-              "url": "https://www.news1.kr/it-science/cc-newmedia/6384915",
-              "origin": "naver",
-              "title": "SKT, 세계적 AI 학회서 논문 채택…초개인화 AI 추천 기술 인정"
-            },
-            {
-              "name": "전자신문",
-              "url": "https://www.etnews.com/20261213000010",
-              "origin": "naver",
-              "title": "SKT, 세계3대 AI학회서 '초개인화' 기술 경쟁력 입증"
-            },
-            {
-              "name": "머니투데이",
-              "url": "https://www.mt.co.kr/tech/2026/12/13/2026121309090182738",
-              "origin": "naver",
-              "title": "SKT, 세계적 AI 학회서 잇단 성과…상품 구매 전환율 50% 이상 높여"
-            },
-            {
-              "name": "srtimes.kr",
-              "url": "http://www.srtimes.kr/news/articleView.html?idxno=220158",
-              "origin": "naver",
-              "title": "SK텔레콤, AI 추천 기술 국제학회 잇단 채택…고객 맞춤형 서비스 강화"
-            },
-            {
-              "name": "thefairnews.co.kr",
-              "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97448",
-              "origin": "naver",
-              "title": "SK텔레콤, 세계 3대 AI 학회 'NeurIPS'·'CIKM' 잇단 입성…초개인화 추천..."
-            },
-            {
-              "name": "etoday.co.kr",
-              "url": "https://www.etoday.co.kr/news/view/2660099",
-              "origin": "naver",
-              "title": "이용 이력 적어도 맞춤 추천…SKT, 국제 AI 학회서 기술력 인정"
-            },
-            {
-              "name": "뉴시스",
-              "url": "https://www.newsis.com/view/NISX20261213_0003906600",
-              "origin": "naver",
-              "title": "이용 이력 없어도 맞춤 추천…SKT, 국제 AI 학회 논문 발표"
-            },
-            {
-              "name": "viva100.com",
-              "url": "https://www.viva100.com/article/20261213500059",
-              "origin": "naver",
-              "title": "[통신업계 소식] SKT, 세계적 AI 학회서 성과⋯ “초개인화 AI 추천 기술..."
-            },
-            {
-              "name": "itdaily.kr",
-              "url": "https://www.itdaily.kr/news/articleView.html?idxno=243641",
-              "origin": "naver",
-              "title": "SKT, 세계적 AI 학회서 잇단 연구 성과…초개인화 추천 기술 경쟁력 입증"
-            },
-            {
-              "name": "econonews.co.kr",
-              "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448573",
-              "origin": "naver",
-              "title": "SKT, 초개인화 AI 추천 기술 논문 국제학회 잇따라 채택"
-            },
-            {
-              "name": "popcornnews.net",
-              "url": "http://www.popcornnews.net/news/articleView.html?idxno=143868",
-              "origin": "naver",
-              "title": "\"이용 이력 적은 서비스도 정밀 추천\"… SKT AI 논문, 국제 학회 잇단 채..."
-            }
-          ],
-          "source_count": 12,
-          "published": "2026-12-13T10:03:00+09:00",
-          "ts": 1797123780.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
           "title": "메타 AI 비서 '뮤즈' 국내 출시 첫날 돌풍…27만 명 썼다 > 뉴스포커스",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10MkNnbXZwYXhSaEZTcmZpUGNDeGdDQlhLaVdaZDZWM2RIUFlSdC14UGVQb3E5SXZnMG9aN1l4ZmEwblRJUFlCVkZqRVpMUGZyajVVNzRqQmwxa1hYanVEWjdwV2NIdUhTMWNRR2EtTWJsd0U?oc=5",
           "snippet": "",
@@ -2577,11 +2556,17 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "오픈AI, 'GPT-6.3 아스트라' 공개... 오디오·영상 직접 인식",
-          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283574",
-          "snippet": "오픈AI가 코딩과 시각 디자인, 전문 업무 역량을 대폭 끌어올린 프론티어 모델 'GPT-6.3 아스트라(GPT-6.3 Astra)... 이러한 시각적 추론 능력은 콘텐츠 제작 현장에도 적용된다. 스토리보드에 맞춰 장면을 구성하고...",
-          "source": "테크월드",
+          "title": "오픈AI, 영상·음성 직접 이해하는 ‘GPT-6.3 아스트라’ 공개",
+          "url": "https://biz.chosun.com/it-science/ict/2026/12/13/UPB5LFV5IBFX3E4F62GCV7U3WI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "snippet": "오픈AI는 이러한 기능을 영상·애니메이션 제작과 편집 등에도 활용할 수 있다고 설명했다. 복잡한 작업을 장시간 수행하는 ‘퍼시스턴트 모드(Persistent mode·지속 작업 모드)’도 코덱스와 API에 도입한다. 이용자가...",
+          "source": "조선비즈",
           "sources": [
+            {
+              "name": "조선비즈",
+              "url": "https://biz.chosun.com/it-science/ict/2026/12/13/UPB5LFV5IBFX3E4F62GCV7U3WI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+              "origin": "naver",
+              "title": "오픈AI, 영상·음성 직접 이해하는 ‘GPT-6.3 아스트라’ 공개"
+            },
             {
               "name": "테크월드",
               "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411123",
@@ -2607,6 +2592,12 @@
               "title": "[AI스토리] 음성·영상 직접 인식하고 하루 이상 자율 작업…오픈AI 'GPT-6.3 아스트라' 공개"
             },
             {
+              "name": "뉴스탭",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14eFdfdEFNbVBiWWVwTEdKTkVOdnAzLTUwdTBQb2RkMm9UQmxzdVdzb20ySEw1a3pJV3ZaWl9HNzN6UWdJa2F2Z1REYUJfWXBuMGJPeGE3bXZjamk1RmhjZi1kUFB5OXhDRTdYTg?oc=5",
+              "origin": "google",
+              "title": "오픈AI, 소리와 움직임까지 이해하는 ‘GPT-6.3 아스트라’ 공개…사용량 3배 확대"
+            },
+            {
               "name": "아이티데일리",
               "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KcTY0ck9mZjFJTC0yYzE2OGpGR05sVjB1aHR1d3gyaHE3SC1IU01tdzFndWtyaEFnWVpUSHBQb2FGdl9Idk1vajdLVHFIbjdOcWstZXhXT3BnT1BLLWpDVkt6N09TM1Z5?oc=5",
               "origin": "google",
@@ -2625,12 +2616,6 @@
               "title": "영상과 목소리까지 직접 이해 - 오픈AI, GPT-6.3 아스트라 공개"
             },
             {
-              "name": "지디넷코리아",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWVlFONEtySmZ3SGoza3hrWGRKVXlITTkzemlnc0dzWUpSLXJRWkhZOE9kaDZqZENQODJZOG14ZHBHR0xuY1IxNVNTRzVJMU9pSFAtUl93?oc=5",
-              "origin": "google",
-              "title": "오픈AI, 'GPT-6.3 아스트라' 공개…코딩·전문 업무 평가서 1위"
-            },
-            {
               "name": "유스연합",
               "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PMHFIZW1aSzRxZE1yRGxRalQyS1NxNHRxVTBsVEM2SFB3Ymt1YW1xdUlxSjNudnJaOE9kUmUzTVNZcWpoLXdFX0NIYTM5a2ZwM1BF?oc=5",
               "origin": "google",
@@ -2641,17 +2626,11 @@
               "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQklQaTc4NXNLeC1UVTdDVVZzOXZfTC1sdUhIb2xDTDdLcE5pWWl3YU5MM0hVQzJ1QnpfamFFci15R3BiLWZXcDBJTXJPMDkybGlLOG9XMXB6SDVCVXpDRVhRdFh4ajBCaUh5UzQwYkJvQlRQR0NxMjdLdUNCeGlLdXYtM2JfenZGR00zQ09yOXRReVlCRHE4Qi1MbnVBaUlwT1Q5Mks1LWtkcm9UNzE0QWVOM09wYTZNdDZzcmIxN2xtRDdrT2Rza1N2c2lYT1dRMW5SU0hrVFk?oc=5",
               "origin": "google",
               "title": "오픈AI, GPT-6.3 아스트라 공개…코딩부터 영상 이해까지 강화"
-            },
-            {
-              "name": "데이터넷",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FOFA3X1l3a3BtdXI2cFV5aWhnNXZHUEdjalNXR2tZZm5yNFdvNzdjRUpKVi1vdEhVZTh3RnJNSGFKTjNfM0FMcVVBaVpLZjFMZnU5bXVudU5aa3FYVW4zZzZ1MmlnZ2hrY0pPdA?oc=5",
-              "origin": "google",
-              "title": "오픈AI, ‘GPT-6.3 아스트라’ 공개 ··· 멀티모달·전문 업무 역량 강화"
             }
           ],
           "source_count": 11,
-          "published": "2026-12-13T09:08:00+09:00",
-          "ts": 1797120480.0,
+          "published": "2026-12-13T10:32:00+09:00",
+          "ts": 1797125520.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -2753,6 +2732,12 @@
               "title": "메타 개인 AI 에이전트 '뮤즈', 유럽 27개국 앱 1위"
             },
             {
+              "name": "서울경제TV",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hN1RETVRocU1pUGc5V1l5SmlfWVpPSGgzaDg2TDRXUXc0NV9iZ2hBTjdfX1NSV1pnbTFzMXZ4UzZXNVNiczFlUFA3dVJqRXFMT2o5NndRbkc0NGR5czZlcnlDUVU?oc=5",
+              "origin": "google",
+              "title": "메타 AI 에이전트 '뮤즈', 출시 사흘 만에 EU 27개국 앱스토어 1위"
+            },
+            {
               "name": "싱글리스트",
               "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YOVRUbFo1bDE4NEwzZzFiUEZTbnE1S1JYdnlwQjIzNnpmRC1Rcjc5dVRRT1lyVTVZNXpzQVR1RGdFYmF4cmF4eV9sd2hJSnE5MDk5T0xqcnNfeXd5SUg0V2FuYU5vUQ?oc=5",
               "origin": "google",
@@ -2765,22 +2750,16 @@
               "title": "메타 AI 에이전트 뮤즈, 유럽 27개국 아이폰 무료 앱 1위"
             },
             {
-              "name": "데일리안",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMGxnZXlHc0RDQlJCZW9ITkdtLWJ5T3BrYXBCUFNaVExXOWo0ZU9XdGJUMHRKdF9KNEdPRTFZbUpuNXNVT0xTWkc5YmpOYUxqQlpUcGxPY2xaZE1YS2xieU14Rk1zdC1hN3pjUTRwR0dQU1hnbXY3bmNBa25LazNXeG1VejE5TERNTUcxLXdYZDN1UHdWaXU2SHc3QmZ3bXdBSTJMMmlPODdJY3JQMnJyR2ZNME9mWEtQR1pYQVVYVi1tMlVhcVdoaVhNM3k?oc=5",
-              "origin": "google",
-              "title": "메타 AI 비서 '뮤즈', EU 27개국 앱스토어 1위…출시 사흘 만"
-            },
-            {
               "name": "SBS Biz",
               "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41aWRUVDFCOE96TnFYeEs2a0NPaFY0QlNfZm5KRWxOUnNTcDZXLVNHbm9HR1ZGRFlPX05FUVRsRy1CY3I5cVBSY1JCbFgxc1czRGhv0gFYQVVfeXFMUHMwMFNKbHFsNVc1Q3BWa1FzWVItQjNsVG9QQnBqZHRUSHlyckhpVTAtZFdHWTdPVmJZeVQ0MS1kbFlkaHR5M1BDdE9ENlJGTW5CZTVvcW9Seg?oc=5",
               "origin": "google",
               "title": "메타 AI 비서 '뮤즈', 유럽 27개국 1위 석권"
             },
             {
-              "name": "서울경제TV",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hN1RETVRocU1pUGc5V1l5SmlfWVpPSGgzaDg2TDRXUXc0NV9iZ2hBTjdfX1NSV1pnbTFzMXZ4UzZXNVNiczFlUFA3dVJqRXFMT2o5NndRbkc0NGR5czZlcnlDUVU?oc=5",
+              "name": "데일리안",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMGxnZXlHc0RDQlJCZW9ITkdtLWJ5T3BrYXBCUFNaVExXOWo0ZU9XdGJUMHRKdF9KNEdPRTFZbUpuNXNVT0xTWkc5YmpOYUxqQlpUcGxPY2xaZE1YS2xieU14Rk1zdC1hN3pjUTRwR0dQU1hnbXY3bmNBa25LazNXeG1VejE5TERNTUcxLXdYZDN1UHdWaXU2SHc3QmZ3bXdBSTJMMmlPODdJY3JQMnJyR2ZNME9mWEtQR1pYQVVYVi1tMlVhcVdoaVhNM3k?oc=5",
               "origin": "google",
-              "title": "메타 AI 에이전트 '뮤즈', 출시 사흘 만에 EU 27개국 앱스토어 1위"
+              "title": "메타 AI 비서 '뮤즈', EU 27개국 앱스토어 1위…출시 사흘 만"
             }
           ],
           "source_count": 9,
@@ -2857,6 +2836,67 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "SKT 초개인화 AI, 국제학회 잇단 채택",
+          "url": "https://www.mk.co.kr/article/12232794",
+          "snippet": "이번 신기술은 이를 극복하기 위해 여러 AI 에이전트가 협업한다. 이를 통해 고객의 상품 선호를 예측하고 이를 토대로 가상의 학습 데이터를 생성할 수 있다. SK텔레콤은 지난해 하반기 이 기술을 사내 AI 마케팅...",
+          "source": "매일경제",
+          "sources": [
+            {
+              "name": "매일경제",
+              "url": "https://www.mk.co.kr/article/12232794",
+              "origin": "naver",
+              "title": "SKT 초개인화 AI, 국제학회 잇단 채택"
+            },
+            {
+              "name": "it-b.co.kr",
+              "url": "https://www.it-b.co.kr/news/articleView.html?idxno=91106",
+              "origin": "naver",
+              "title": "SKT, 글로벌 AI 학회서 잇따라 초개인화 AI 추천 기술 논문 채택"
+            },
+            {
+              "name": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213014800017?input=1195m",
+              "origin": "naver",
+              "title": "SKT '초개인화' AI 추천 기술, 국제학회서 잇단 성과"
+            },
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/it-science/cc-newmedia/6384915",
+              "origin": "naver",
+              "title": "SKT, 세계적 AI 학회서 논문 채택…초개인화 AI 추천 기술 인정"
+            },
+            {
+              "name": "srtimes.kr",
+              "url": "http://www.srtimes.kr/news/articleView.html?idxno=220158",
+              "origin": "naver",
+              "title": "SK텔레콤, AI 추천 기술 국제학회 잇단 채택…고객 맞춤형 서비스 강화"
+            },
+            {
+              "name": "itdaily.kr",
+              "url": "https://www.itdaily.kr/news/articleView.html?idxno=243641",
+              "origin": "naver",
+              "title": "SKT, 세계적 AI 학회서 잇단 연구 성과…초개인화 추천 기술 경쟁력 입증"
+            },
+            {
+              "name": "econonews.co.kr",
+              "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448573",
+              "origin": "naver",
+              "title": "SKT, 초개인화 AI 추천 기술 논문 국제학회 잇따라 채택"
+            },
+            {
+              "name": "popcornnews.net",
+              "url": "http://www.popcornnews.net/news/articleView.html?idxno=143868",
+              "origin": "naver",
+              "title": "\"이용 이력 적은 서비스도 정밀 추천\"… SKT AI 논문, 국제 학회 잇단 채..."
+            }
+          ],
+          "source_count": 8,
+          "published": "2026-12-13T10:32:00+09:00",
+          "ts": 1797125520.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "'K-해양 AI 산업 거버넌스' 14일 닻 올린다…부산 해양산업 AI 전환 본격...",
           "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436618",
           "snippet": "이번 협의체 발족은 조선·해운·항만물류·수산·해양에너지 등 전통 주력 해양산업 전반에 AI와 피지컬 AI를 이식해 산업 체질을 근본적으로 혁신하기 위해 마련됐다. 그간 개별 기관과 기업별로 분산돼 있던 역량을...",
@@ -2873,6 +2913,12 @@
               "url": "https://www.yna.co.kr/view/AKR20261210090700051?input=1195m",
               "origin": "naver",
               "title": "해양산업·AI 융합 선도 'K-해양 AI산업 거버넌스' 14일 출범"
+            },
+            {
+              "name": "코리아포스트 한글판",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01bDgwekxNdlFXMDhWQjdUZmd0c2dPaEFfM3lKTElPMGxyWV8tN25zejE5TDNXak5XM2dPWm8xRjVLcmg4M1J4eEptZTJ4SGhGQjQtWUVoRkctSGdEdDlSX0hWV1R3Um15U01lU1Fn?oc=5",
+              "origin": "google",
+              "title": "[미래해양산업] 부산, 해양산업 AI 대전환 추진…‘K-해양 AI 산업 거버넌스’ 출범"
             },
             {
               "name": "재경일보",
@@ -2903,17 +2949,66 @@
               "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9nVUtfSWpnLTN1ODFyTlUwaGk4ZXZSUlg0OFNKREUyd3VYYmRWbzJvU0pURmZPZ1hTMlNLbTgzdTVpTmpCajdBMWNKbjcwbzZoc1V2VEhMeUhRMzRiYU94dEtkcVJ0ZnlINldhNklWU2NZQkdWeVBNallZa9IBf0FVX3lxTE53eUkwTTJld3ZNWEl0V0ZpSFBqMFhfVjN6YWhxeDA0eDgtTmNyT1VnQ3lpcjQwZEpJUnRhUUU0OHpRWHoweS1LRmtKQmMwQVJ6S1I1TldYU1dfSTBEUndzR3lhMmFIWV9Fc05TNG9VcEpFc0VDNGp4c3JwWEVCYUk?oc=5",
               "origin": "google",
               "title": "‘K-해양 AI 산업 거버넌스’ 14일 닻 올린다…부산 해양산업 AI 전환 본격화"
-            },
-            {
-              "name": "코리아포스트 한글판",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01bDgwekxNdlFXMDhWQjdUZmd0c2dPaEFfM3lKTElPMGxyWV8tN25zejE5TDNXak5XM2dPWm8xRjVLcmg4M1J4eEptZTJ4SGhGQjQtWUVoRkctSGdEdDlSX0hWV1R3Um15U01lU1Fn?oc=5",
-              "origin": "google",
-              "title": "[미래해양산업] 부산, 해양산업 AI 대전환 추진…‘K-해양 AI 산업 거버넌스’ 출범"
             }
           ],
           "source_count": 8,
           "published": "2026-12-12T22:58:00+09:00",
           "ts": 1797083880.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "SK하이닉스, 美 'GSA 어워즈' 우수 아태 반도체 기업상 수상… 2년 연속...",
+          "url": "https://www.ajunews.com/view/20261213102933081",
+          "snippet": "이번 수상은 '풀 스택 AI 메모리 크리에이터' 비전 아래 AI 메모리 전반의 경쟁력을 강화해 온 결과다. SK하이닉스는 올해 6세대 제품인 HBM4 공급을 본격화하고 차세대 HBM4E 12단 샘플을 주요 고객사에 전달했다....",
+          "source": "아주경제",
+          "sources": [
+            {
+              "name": "아주경제",
+              "url": "https://www.ajunews.com/view/20261213102933081",
+              "origin": "naver",
+              "title": "SK하이닉스, 美 'GSA 어워즈' 우수 아태 반도체 기업상 수상… 2년 연속..."
+            },
+            {
+              "name": "nextdaily.co.kr",
+              "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255957",
+              "origin": "naver",
+              "title": "SK하이닉스, GSA 어워즈 '우수 아시아 태평양 반도체 기업상' 2년 연속 수..."
+            },
+            {
+              "name": "전자신문",
+              "url": "https://www.etnews.com/20261213000039",
+              "origin": "naver",
+              "title": "SK하이닉스, 'GSA 어워즈' 아시아태평양 부문 2년 연속 수상"
+            },
+            {
+              "name": "파이낸셜뉴스",
+              "url": "https://www.fnnews.com/news/202612131001232321",
+              "origin": "naver",
+              "title": "'AI 메모리 선도' SK하이닉스, 'GSA 어워즈' 2년 연속 수상"
+            },
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/industry/general-industry/6384920",
+              "origin": "naver",
+              "title": "SK하이닉스, GSA 어워즈 2년 연속 수상…AI 메모리 경쟁력 인정"
+            },
+            {
+              "name": "ddaily.co.kr",
+              "url": "https://www.ddaily.co.kr/page/view/2026121309171867610",
+              "origin": "naver",
+              "title": "SK하이닉스, 美 'GSA 어워즈' 2년 연속 수상… HBM4·분기 매출 100조원 돌..."
+            },
+            {
+              "name": "PRESS9",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BZm96dTdmcE1CSC1nVS1pVEJfcmZYWXJIeEFTSF9TdWJ1UHM0UFh2ZWRwVGpVT3BqZ045bjBvejYxZnR5RnJwbVRNM00wN2tXQTJIN3lnY2tNcFI5YjkxRUxJNGw?oc=5",
+              "origin": "google",
+              "title": "SK하이닉스, HBM 넘어 AI 메모리 확장…국제 반도체상 2년 연속 수상"
+            }
+          ],
+          "source_count": 7,
+          "published": "2026-12-13T10:36:00+09:00",
+          "ts": 1797125760.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -2974,16 +3069,10 @@
         },
         {
           "title": "AI '연성 국유화' 노리는 미국…연구진 보안인가부터 걸림돌",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Ccjh1SmY0WlZicUdtc25KYWtUTEl6QnhhNmgxNkhWQ2p0SFY4TG9NSTNJMzBCWl8welNXbnVKd3kwRGpURmUtenlUQmlDRnRzbmc?oc=5",
+          "url": "https://www.yna.co.kr/view/AKR20261212025400075?input=1195m",
           "snippet": "",
-          "source": "매일경제 마켓",
+          "source": "연합뉴스",
           "sources": [
-            {
-              "name": "매일경제 마켓",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Ccjh1SmY0WlZicUdtc25KYWtUTEl6QnhhNmgxNkhWQ2p0SFY4TG9NSTNJMzBCWl8welNXbnVKd3kwRGpURmUtenlUQmlDRnRzbmc?oc=5",
-              "origin": "google",
-              "title": "AI '연성 국유화' 노리는 미국…연구진 보안인가부터 걸림돌"
-            },
             {
               "name": "연합뉴스",
               "url": "https://www.yna.co.kr/view/AKR20261212025400075?input=1195m",
@@ -2991,8 +3080,8 @@
               "title": "AI '연성 국유화' 노리는 미국…연구진 보안인가부터 걸림돌"
             },
             {
-              "name": "파이낸셜뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BT2NKSTZhblBZeDdjb05TOFBhbjA3VC1DV2tUeTBMYVBxbXNsT0hUNDA0dmxOMnlXMFBLWEJsMlJjc3pTUTZrdXNyZ25IWUM0X0xaRlNQZkhiQQ?oc=5",
+              "name": "매일경제 마켓",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Ccjh1SmY0WlZicUdtc25KYWtUTEl6QnhhNmgxNkhWQ2p0SFY4TG9NSTNJMzBCWl8welNXbnVKd3kwRGpURmUtenlUQmlDRnRzbmc?oc=5",
               "origin": "google",
               "title": "AI '연성 국유화' 노리는 미국…연구진 보안인가부터 걸림돌"
             },
@@ -3019,6 +3108,12 @@
               "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMkdhZkltdUNRMXVoTGZuOWFEb180WnhRWWpEcWppaVNQajJwMVFIU2lnRVhHZnRfTzFXN0xLQUpUTmJ1RHhaclFaSDBXYkVrWkNCd1Q5dEZ3QUVhRm1IUms3clRYWnUtN3NMdm9fSWc2aUVweDdNbTMtVFBFR3VKbXlKS2NBcUltQ2FCaXgwWWRidlBjdnVR?oc=5",
               "origin": "google",
               "title": "보안 인가 난항 속 미국 당국자들, AI ‘연성 국유화’ 논의"
+            },
+            {
+              "name": "파이낸셜뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BT2NKSTZhblBZeDdjb05TOFBhbjA3VC1DV2tUeTBMYVBxbXNsT0hUNDA0dmxOMnlXMFBLWEJsMlJjc3pTUTZrdXNyZ25IWUM0X0xaRlNQZkhiQQ?oc=5",
+              "origin": "google",
+              "title": "AI '연성 국유화' 노리는 미국…연구진 보안인가부터 걸림돌"
             }
           ],
           "source_count": 7,
@@ -3138,6 +3233,55 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "SK텔레콤, AI 추천 기술 2종, 글로벌 학회서 연이어 채택",
+          "url": "https://www.businessplus.kr/news/articleView.html?idxno=121376",
+          "snippet": "큐어는 다수의 AI 에이전트가 상호 협업해 이용자의 선호도를 추론하고, 이를 바탕으로 가상의 학습 데이터를 생성해 데이터 공백을 보완하는 방식으로 설계됐다. SKT이 지난해 하반기 사내 AI 마케팅 시스템에...",
+          "source": "businessplus.kr",
+          "sources": [
+            {
+              "name": "businessplus.kr",
+              "url": "https://www.businessplus.kr/news/articleView.html?idxno=121376",
+              "origin": "naver",
+              "title": "SK텔레콤, AI 추천 기술 2종, 글로벌 학회서 연이어 채택"
+            },
+            {
+              "name": "worktoday.co.kr",
+              "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93687",
+              "origin": "naver",
+              "title": "SK텔레콤, 글로벌 AI 학회서 추천 기술 잇단 성과 … 초개인화 서비스 경..."
+            },
+            {
+              "name": "머니투데이",
+              "url": "https://www.mt.co.kr/tech/2026/12/13/2026121309090182738",
+              "origin": "naver",
+              "title": "SKT, 세계적 AI 학회서 잇단 성과…상품 구매 전환율 50% 이상 높여"
+            },
+            {
+              "name": "thefairnews.co.kr",
+              "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97448",
+              "origin": "naver",
+              "title": "SK텔레콤, 세계 3대 AI 학회 'NeurIPS'·'CIKM' 잇단 입성…초개인화 추천..."
+            },
+            {
+              "name": "etoday.co.kr",
+              "url": "https://www.etoday.co.kr/news/view/2660099",
+              "origin": "naver",
+              "title": "이용 이력 적어도 맞춤 추천…SKT, 국제 AI 학회서 기술력 인정"
+            },
+            {
+              "name": "viva100.com",
+              "url": "https://www.viva100.com/article/20261213500059",
+              "origin": "naver",
+              "title": "[통신업계 소식] SKT, 세계적 AI 학회서 성과⋯ “초개인화 AI 추천 기술..."
+            }
+          ],
+          "source_count": 6,
+          "published": "2026-12-13T10:30:00+09:00",
+          "ts": 1797125400.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "AI가 대신하는 금융 거래, 누가 허락했나…아톤, 보안 해법 제시",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HdlNNd1FuT21sRG0zUE5WY25JMkxpNS1KUXNhbVZHSWZpd3I3cmVIOFEwY0JuaTlaQ0RmS1Z5c204RHhWM3ZOV3h3Q21CSWQ1RFgyaGI3cnZKR0JkS2lrVWNsemZVNWvSAWxBVV95cUxOaHlkeFdqdmc4VE50WGhONFBhRmhObzEzQ2lyeWw3alZLQXdseHo5ZDdNOG04aV9NbGYtcUpJRU5acjc0VzZ2amxyd2ktbEswdlE1TFZHNi1iRXRscDFzOVZMaVVKNFo0RFlxVDU?oc=5",
           "snippet": "",
@@ -3232,6 +3376,55 @@
           "source_count": 6,
           "published": "2026-12-12T14:00:00+09:00",
           "ts": 1797051600.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "[취재] 에이전트 각성과 용 조련! 펄어비스 ‘검은사막’ 칼페온 연회 ...",
+          "url": "https://game.donga.com/125571/",
+          "snippet": "",
+          "source": "동아일보",
+          "sources": [
+            {
+              "name": "동아일보",
+              "url": "https://game.donga.com/125571/",
+              "origin": "naver",
+              "title": "[취재] 에이전트 각성과 용 조련! 펄어비스 ‘검은사막’ 칼페온 연회 ..."
+            },
+            {
+              "name": "디스이즈게임",
+              "url": "https://www.thisisgame.com/articles/434236",
+              "origin": "naver",
+              "title": "[종합] 검은사막, 망자의 혼을 힘으로! '각성 에이전트' 등장"
+            },
+            {
+              "name": "game.dailyesports.com",
+              "url": "http://game.dailyesports.com/view.php?ud=202612121617383746da2c546b3a_26",
+              "origin": "naver",
+              "title": "펄어비스, '검은사막 칼페온 연회' 수원서 성황리 개최…내년엔 日 도쿄..."
+            },
+            {
+              "name": "인벤",
+              "url": "https://www.inven.co.kr/webzine/news/?news=324525",
+              "origin": "naver",
+              "title": "[종합] 다음 이야기는 과거로! '2026 검은사막 칼페온 연회'"
+            },
+            {
+              "name": "gamevu.co.kr",
+              "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63154",
+              "origin": "naver",
+              "title": "[현장] 펄어비스 '검은사막', 각성 에이전트와 과거 크론 왕국 공개"
+            },
+            {
+              "name": "ftoday.co.kr",
+              "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371876",
+              "origin": "naver",
+              "title": "'2026 칼페온 연회', 검은사막 모험가들을 위한 펄어비스의 특별한 겨울..."
+            }
+          ],
+          "source_count": 6,
+          "published": "2026-12-12T12:30:00+09:00",
+          "ts": 1797046200.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -3410,49 +3603,6 @@
           "source_count": 5,
           "published": "2026-12-12T14:49:00+09:00",
           "ts": 1797054540.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "[취재] 에이전트 각성과 용 조련! 펄어비스 ‘검은사막’ 칼페온 연회 ...",
-          "url": "https://game.donga.com/125571/",
-          "snippet": "",
-          "source": "동아일보",
-          "sources": [
-            {
-              "name": "동아일보",
-              "url": "https://game.donga.com/125571/",
-              "origin": "naver",
-              "title": "[취재] 에이전트 각성과 용 조련! 펄어비스 ‘검은사막’ 칼페온 연회 ..."
-            },
-            {
-              "name": "gamevu.co.kr",
-              "url": "https://www.gamevu.co.kr/news/articleView.html?idxno=63154",
-              "origin": "naver",
-              "title": "[현장] 펄어비스 '검은사막', 각성 에이전트와 과거 크론 왕국 공개"
-            },
-            {
-              "name": "인벤",
-              "url": "https://www.inven.co.kr/webzine/news/?news=324525",
-              "origin": "naver",
-              "title": "[종합] 다음 이야기는 과거로! '2026 검은사막 칼페온 연회'"
-            },
-            {
-              "name": "game.dailyesports.com",
-              "url": "http://game.dailyesports.com/view.php?ud=202612121617383746da2c546b3a_26",
-              "origin": "naver",
-              "title": "펄어비스, '검은사막 칼페온 연회' 수원서 성황리 개최…내년엔 日 도쿄..."
-            },
-            {
-              "name": "ftoday.co.kr",
-              "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=371876",
-              "origin": "naver",
-              "title": "'2026 칼페온 연회', 검은사막 모험가들을 위한 펄어비스의 특별한 겨울..."
-            }
-          ],
-          "source_count": 5,
-          "published": "2026-12-12T12:30:00+09:00",
-          "ts": 1797046200.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -3679,37 +3829,6 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "SK하이닉스, GSA 어워즈 2년 연속 수상…AI 메모리 경쟁력 인정",
-          "url": "https://www.news1.kr/industry/general-industry/6384920",
-          "snippet": "SK하이닉스는 올해 '풀 스택 AI 메모리 크리에이터'(Full Stack AI Memory Creator) 비전을 바탕으로 인공지능(AI) 메모리 전반의 경쟁력을 강화했다. 6세대 고대역폭메모리(HBM)인 HBM4 공급을 본격화하고 차세대 제품인 HBM4E...",
-          "source": "뉴스1",
-          "sources": [
-            {
-              "name": "뉴스1",
-              "url": "https://www.news1.kr/industry/general-industry/6384920",
-              "origin": "naver",
-              "title": "SK하이닉스, GSA 어워즈 2년 연속 수상…AI 메모리 경쟁력 인정"
-            },
-            {
-              "name": "ddaily.co.kr",
-              "url": "https://www.ddaily.co.kr/page/view/2026121309171867610",
-              "origin": "naver",
-              "title": "SK하이닉스, 美 'GSA 어워즈' 2년 연속 수상… HBM4·분기 매출 100조원 돌..."
-            },
-            {
-              "name": "PRESS9",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BZm96dTdmcE1CSC1nVS1pVEJfcmZYWXJIeEFTSF9TdWJ1UHM0UFh2ZWRwVGpVT3BqZ045bjBvejYxZnR5RnJwbVRNM00wN2tXQTJIN3lnY2tNcFI5YjkxRUxJNGw?oc=5",
-              "origin": "google",
-              "title": "SK하이닉스, HBM 넘어 AI 메모리 확장…국제 반도체상 2년 연속 수상"
-            }
-          ],
-          "source_count": 3,
-          "published": "2026-12-13T10:01:00+09:00",
-          "ts": 1797123660.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
           "title": "(이번주 법조 일정) 12월 14일~12월 18일",
           "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231030",
           "snippet": "전략부터 AI 에이전트까지' 웨비나(오후 2시, 온라인 유튜브 생중계) -법무법인 태평양, 'AI 관련 규제와 최신 이슈, 그리고 기업의 대응전략' 세미나(오후 2시, 서울 공평동 법무법인 태평양 25층 세미나실) -서울고법...",
@@ -3768,6 +3887,37 @@
           "source_count": 3,
           "published": "2026-12-13T06:26:00+09:00",
           "ts": 1797110760.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "네이버, 통합 AI 에이전트 버드 출시 임박",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HWGZ6MS1ONnNDb2UtX3JVSVhOSGFsRDYxa3FMbDlkT016ejNHX05EcUxhYnFzSlVmc3VTaUg0NUhoRHpGcHI3ektYYmM4ZVk?oc=5",
+          "snippet": "",
+          "source": "아이보스",
+          "sources": [
+            {
+              "name": "아이보스",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HWGZ6MS1ONnNDb2UtX3JVSVhOSGFsRDYxa3FMbDlkT016ejNHX05EcUxhYnFzSlVmc3VTaUg0NUhoRHpGcHI3ektYYmM4ZVk?oc=5",
+              "origin": "google",
+              "title": "네이버, 통합 AI 에이전트 버드 출시 임박"
+            },
+            {
+              "name": "iminju.net",
+              "url": "http://www.iminju.net/news/articleView.html?idxno=174023",
+              "origin": "naver",
+              "title": "네이버, 에이전틱 AI '버드' 조만간 출시…쇼핑·예약 등 대행"
+            },
+            {
+              "name": "공감신문",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZdWR6QU9TRU9QTnNtUDZhV3JjSjBfUlh4eXU3bkpOMzg5YTFfbUIyeFp3RkpyVVZZUkQ3ZDNRTU1aNUhhb0dyNjc0ZTN6RnN0cV9selRLX2I5czVtOGdDcmpSMUpNZDhH?oc=5",
+              "origin": "google",
+              "title": "네이버, AI 에이전트 '버드' 연내 출시…'피클·뮤즈'와 맞대결"
+            }
+          ],
+          "source_count": 3,
+          "published": "2026-12-12T22:10:31+09:00",
+          "ts": 1797081031.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -4020,33 +4170,52 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "아침 운동 루틴도, 옷 쇼핑도, 맛집 예약까지…AI 비서에 맡겨본 하루[춘...",
-          "url": "https://www.newsis.com/view/NISX20261211_0003905946",
-          "snippet": "네이버는 앞서 다른 AI 에이전트인 '피클'을 통한 계정 로그인을 제한한 바 있다. 대안으로 기자는 평소 쓰던 '크롬' 브라우저에 뮤즈 확장 프로그램을 설치했다. 뮤즈는 이 브라우저에서 기자의 네이버 계정으로 예약을...",
-          "source": "뉴시스",
+          "title": "KOSA, AI 산업 변화 맞춘 직업계고 교과개편안 마련…AI 시대 미래인재 ...",
+          "url": "https://www.etnews.com/20261213000043",
+          "snippet": "먼저 서울인공지능고등학교 AI컴퓨터과의 '지능형 사물인터넷(AIoT) 클라우드 서비스 구축'과 'AI 에이전트 엔지니어링' 교과개편을 지원했다. AIoT 클라우드, 생성형 AI의 확산에 대응해 학생들이 개념 이해를 넘어...",
+          "source": "전자신문",
           "sources": [
             {
+              "name": "전자신문",
+              "url": "https://www.etnews.com/20261213000043",
+              "origin": "naver",
+              "title": "KOSA, AI 산업 변화 맞춘 직업계고 교과개편안 마련…AI 시대 미래인재 ..."
+            },
+            {
               "name": "뉴시스",
-              "url": "https://www.newsis.com/view/NISX20261211_0003905946",
+              "url": "https://www.newsis.com/view/NISX20261213_0003906610",
               "origin": "naver",
-              "title": "아침 운동 루틴도, 옷 쇼핑도, 맛집 예약까지…AI 비서에 맡겨본 하루[춘..."
-            },
-            {
-              "name": "iminju.net",
-              "url": "http://www.iminju.net/news/articleView.html?idxno=174023",
-              "origin": "naver",
-              "title": "네이버, 에이전틱 AI '버드' 조만간 출시…쇼핑·예약 등 대행"
-            },
-            {
-              "name": "인사이트",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zckt6TFR4Z0pXRWxXWDJNRkRmR1lhV2hPeHBQU1dwUnFWeWJJaDlla0xkbVBubmNNY0tCZWFMZUVodzAxdHhKSHMxaV9idw?oc=5",
-              "origin": "google",
-              "title": "맛집 예약부터 쇼핑·결제까지 알아서... 네이버 AI 비서 ‘버드’ 나온다"
+              "title": "KOSA, AI 시대 맞춘 직업계고 교과 개편안 제시"
             }
           ],
-          "source_count": 3,
-          "published": "2026-12-12T06:00:00+09:00",
-          "ts": 1797022800.0,
+          "source_count": 2,
+          "published": "2026-12-13T10:33:00+09:00",
+          "ts": 1797125580.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "TestMu AI Builds Venus, an In-House Voice LLM That Gives Voice Agents Realistic Callers to Test Against",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51THBCS1BGeVBDODA3SFZQTGl2X25rTVR3QmhVeDJfQTdRVDBOU0NyT0pVM2E5UUlSSGxzRngxRDczR2kxdl9rREdub2ppdXhsMW05MDhUMURESGJNYnQ4?oc=5",
+          "snippet": "",
+          "source": "뉴스와이어",
+          "sources": [
+            {
+              "name": "뉴스와이어",
+              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51THBCS1BGeVBDODA3SFZQTGl2X25rTVR3QmhVeDJfQTdRVDBOU0NyT0pVM2E5UUlSSGxzRngxRDczR2kxdl9rREdub2ppdXhsMW05MDhUMURESGJNYnQ4?oc=5",
+              "origin": "google",
+              "title": "TestMu AI Builds Venus, an In-House Voice LLM That Gives Voice Agents Realistic Callers to Test Against"
+            },
+            {
+              "name": "TIKR.com",
+              "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT3RCampycUdqV1oxaUdCUU1MN0dzNGc4SXFaTUVWdWRFQnotbXBSVFR3aE1IV2hXb1c0VXNvWWRQcVR2X3hYTjhpTnpVRzZ3VGR4THVfMHJwWGc5a1gtMU82Ylp2cmZNNW1LanVfa1phNngtMGRDZTdvZG9pamxPS2ZxelVaRnVGVmNpX0x4SEVLYUM5WnJLZHBJWHlQZWhaZTRKOEVnaUI5Y3BENkI5OExYQWZ0dw?oc=5",
+              "origin": "google",
+              "title": "AI Agents Drive “5x the Amount of Bandwidth,” Says AT&T’s CEO. That’s AT&T’s Answer to Starlink"
+            }
+          ],
+          "source_count": 2,
+          "published": "2026-12-13T10:30:00+09:00",
+          "ts": 1797125400.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -4072,6 +4241,31 @@
           "source_count": 2,
           "published": "2026-12-13T10:04:00+09:00",
           "ts": 1797123840.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "최태원·신현송 첫 대담…'AI 수요 문제없다' 한목소리",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xQ3Y4WkRpV2lfeVJoSktFa3FFYkQ1N1ZFVmF6VTVVQVNfSEpUWlhodnltSHVEclVwTzF4M3NOY0RqQWZNNXVCOVpvU3JrZ0U2MUxRWDdkZEpSOUV6NHNKd2tYNWJGYzBY?oc=5",
+          "snippet": "",
+          "source": "자본시장뉴스",
+          "sources": [
+            {
+              "name": "자본시장뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xQ3Y4WkRpV2lfeVJoSktFa3FFYkQ1N1ZFVmF6VTVVQVNfSEpUWlhodnltSHVEclVwTzF4M3NOY0RqQWZNNXVCOVpvU3JrZ0U2MUxRWDdkZEpSOUV6NHNKd2tYNWJGYzBY?oc=5",
+              "origin": "google",
+              "title": "최태원·신현송 첫 대담…'AI 수요 문제없다' 한목소리"
+            },
+            {
+              "name": "파이낸스뉴스 I 파이낸스뉴스TV",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNMXlBaUdWRDJubjFBX0lwUW9UemM1MFFQUmFvVFdJcVJDX3IzTE1kNEpDckZZZlM0aU1ZVDJ2RVl4RW1qelVkd0xMS1piUTlZN3pJZE1YblNmRGZGTjV6blQyUDdIUDk4WEHSAW5BVV95cUxNUXJNVUk1RnN0T25JRnpSVlpOU0x4RG44Q3dVRGJLUVd2R0VDQzkxRlEybHRJeGZLdXdvM2ZPZ2g1Xy1yX3I5UUg1aHRCVWlfUnZvSHkyTmhRcDl5cVRtVkNRNmtYUlU4dm1OM182Zw?oc=5",
+              "origin": "google",
+              "title": "신현송·최태원 경제 대담...통화정책 선제 대응과 AI 산업 전망"
+            }
+          ],
+          "source_count": 2,
+          "published": "2026-12-13T09:56:49+09:00",
+          "ts": 1797123409.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -4122,6 +4316,31 @@
           "source_count": 2,
           "published": "2026-12-13T09:36:00+09:00",
           "ts": 1797122160.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "[AI위클리] 'AI 비서' 경쟁 가속화…AI 접목 산업·보안으로 확산",
+          "url": "https://www.yna.co.kr/view/AKR20261211080900017?input=1195m",
+          "snippet": "AI 에이전트 경쟁 본격화…일상·업무 대행 서비스 확대 메타는 지난 10일 개인용 AI 에이전트 '뮤즈'를 한국에 정식 출시했다. 뮤즈는 웹사이트와 앱을 활용해 이메일 작성이나 여행 예약, 쇼핑 등 이용자가 요청한...",
+          "source": "연합뉴스",
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261211080900017?input=1195m",
+              "origin": "naver",
+              "title": "[AI위클리] 'AI 비서' 경쟁 가속화…AI 접목 산업·보안으로 확산"
+            },
+            {
+              "name": "매일경제 마켓",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XUXZwbHUwcmxwcGhldWhWRGVqeEJScmdtbGhVLU1ORnBKd1NpNFlYU0xweHh5ZmRiaE5lWEJjUHpLZkhwT1FpMFVueC16N2JQa3c?oc=5",
+              "origin": "google",
+              "title": "[AI위클리] 'AI 비서' 경쟁 가속화…AI 접목 산업·보안으로 확산"
+            }
+          ],
+          "source_count": 2,
+          "published": "2026-12-13T09:30:00+09:00",
+          "ts": 1797121800.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -4376,31 +4595,6 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "[요즘 테크+/⑯]'뮤즈' 등장에 본격화된 AI 비서 경쟁…승부처는 서비스...",
-          "url": "https://www.businessplus.kr/news/articleView.html?idxno=121369",
-          "snippet": "업계 관계자는 \"AI 에이전트가 더 많은 일을 맡을수록 이용자 정보 접근 범위와 작업 내용은 중요할 것\"이라며 \"이용자는 민감 정보를 직접 확인할 수 있어야 한다\"고 말했다.",
-          "source": "businessplus.kr",
-          "sources": [
-            {
-              "name": "businessplus.kr",
-              "url": "https://www.businessplus.kr/news/articleView.html?idxno=121369",
-              "origin": "naver",
-              "title": "[요즘 테크+/⑯]'뮤즈' 등장에 본격화된 AI 비서 경쟁…승부처는 서비스..."
-            },
-            {
-              "name": "비즈니스플러스",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WUlI5Z1lZMXBDQ0xKd193djBHWEdWcFNuSUxORHd0RGE5cm1TWmNNS1JqZ1M2dEhMa0JhV05Mb0Q0OVA2QXQ5NHpJV01fTkx6a19qYzVxbm9NR19zVmRsYWQ2ZV9VVlZtcmIzeF9R?oc=5",
-              "origin": "google",
-              "title": "[요즘 테크+/⑯]'뮤즈' 등장에 본격화된 AI 비서 경쟁…승부처는 서비스 연결망"
-            }
-          ],
-          "source_count": 2,
-          "published": "2026-12-12T23:02:00+09:00",
-          "ts": 1797084120.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
           "title": "오픈AI·아이브 첫 기기, 소비자 공개 2027년으로 밀렸다…판매 일정은...",
           "url": "https://www.wikitree.co.kr/articles/1182729",
           "snippet": "블룸버그는 하키 퍽처럼 생긴 가정용 스피커라고 보도했고, 이달에는 이 기기가 오픈AI의 에이전트형 비서(스스로 작업을 수행하는 AI) ‘Dots’를 중심으로 만들어진다고 전했다.Dots는 9월 말 챗GPT 프로 이용자에게...",
@@ -4422,31 +4616,6 @@
           "source_count": 2,
           "published": "2026-12-12T22:38:00+09:00",
           "ts": 1797082680.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "네이버, 통합 AI 에이전트 버드 출시 임박",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HWGZ6MS1ONnNDb2UtX3JVSVhOSGFsRDYxa3FMbDlkT016ejNHX05EcUxhYnFzSlVmc3VTaUg0NUhoRHpGcHI3ektYYmM4ZVk?oc=5",
-          "snippet": "",
-          "source": "아이보스",
-          "sources": [
-            {
-              "name": "아이보스",
-              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HWGZ6MS1ONnNDb2UtX3JVSVhOSGFsRDYxa3FMbDlkT016ejNHX05EcUxhYnFzSlVmc3VTaUg0NUhoRHpGcHI3ektYYmM4ZVk?oc=5",
-              "origin": "google",
-              "title": "네이버, 통합 AI 에이전트 버드 출시 임박"
-            },
-            {
-              "name": "공감신문",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZdWR6QU9TRU9QTnNtUDZhV3JjSjBfUlh4eXU3bkpOMzg5YTFfbUIyeFp3RkpyVVZZUkQ3ZDNRTU1aNUhhb0dyNjc0ZTN6RnN0cV9selRLX2I5czVtOGdDcmpSMUpNZDhH?oc=5",
-              "origin": "google",
-              "title": "네이버, AI 에이전트 '버드' 연내 출시…'피클·뮤즈'와 맞대결"
-            }
-          ],
-          "source_count": 2,
-          "published": "2026-12-12T22:10:31+09:00",
-          "ts": 1797081031.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -4672,31 +4841,6 @@
           "source_count": 2,
           "published": "2026-12-12T14:28:00+09:00",
           "ts": 1797053280.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "최태원 금리 인상 질문에 신현송 \"선제 대응으로 정책 여력 확보\"",
-          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198586",
-          "snippet": "◇ 최태원 \"무궁무진한 수요 계속될 것\"…AI 시대 고용 변화 최 회장은 AI 에이전트 확산에 따른 데이터 처리량 증가를 근거로 메모리 반도체 수요가 지속될 것으로 내다봤다. 최 회장은 \"지난 2분기 AI 에이전트가...",
-          "source": "weekly.hankooki.com",
-          "sources": [
-            {
-              "name": "weekly.hankooki.com",
-              "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198586",
-              "origin": "naver",
-              "title": "최태원 금리 인상 질문에 신현송 \"선제 대응으로 정책 여력 확보\""
-            },
-            {
-              "name": "파이낸스뉴스 I 파이낸스뉴스TV",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNMXlBaUdWRDJubjFBX0lwUW9UemM1MFFQUmFvVFdJcVJDX3IzTE1kNEpDckZZZlM0aU1ZVDJ2RVl4RW1qelVkd0xMS1piUTlZN3pJZE1YblNmRGZGTjV6blQyUDdIUDk4WEHSAW5BVV95cUxNUXJNVUk1RnN0T25JRnpSVlpOU0x4RG44Q3dVRGJLUVd2R0VDQzkxRlEybHRJeGZLdXdvM2ZPZ2g1Xy1yX3I5UUg1aHRCVWlfUnZvSHkyTmhRcDl5cVRtVkNRNmtYUlU4dm1OM182Zw?oc=5",
-              "origin": "google",
-              "title": "신현송·최태원 경제 대담...통화정책 선제 대응과 AI 산업 전망"
-            }
-          ],
-          "source_count": 2,
-          "published": "2026-12-12T13:44:00+09:00",
-          "ts": 1797050640.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -4951,6 +5095,31 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "오픈AI, 'GPT-6.3 아스트라' 공개 ··· 멀티모달·전문 업무 역량 강화",
+          "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301172",
+          "snippet": "오픈AI는 챗GPT(ChatGPT), 코덱스(Codex), API를 통해 소프트웨어 개발부터 하드웨어 설계, 콘텐츠 제작, 업무 분석까지 다양한 활용 사례를 지원한다. GPT-6.3 아스트라는 애플리케이션 개발 및 기존 프로그램 개선, 재무...",
+          "source": "지디넷코리아",
+          "sources": [
+            {
+              "name": "지디넷코리아",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWVlFONEtySmZ3SGoza3hrWGRKVXlITTkzemlnc0dzWUpSLXJRWkhZOE9kaDZqZENQODJZOG14ZHBHR0xuY1IxNVNTRzVJMU9pSFAtUl93?oc=5",
+              "origin": "google",
+              "title": "오픈AI, 'GPT-6.3 아스트라' 공개…코딩·전문 업무 평가서 1위"
+            },
+            {
+              "name": "데이터넷",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FOFA3X1l3a3BtdXI2cFV5aWhnNXZHUEdjalNXR2tZZm5yNFdvNzdjRUpKVi1vdEhVZTh3RnJNSGFKTjNfM0FMcVVBaVpLZjFMZnU5bXVudU5aa3FYVW4zZzZ1MmlnZ2hrY0pPdA?oc=5",
+              "origin": "google",
+              "title": "오픈AI, ‘GPT-6.3 아스트라’ 공개 ··· 멀티모달·전문 업무 역량 강화"
+            }
+          ],
+          "source_count": 2,
+          "published": "2026-12-12T10:42:00+09:00",
+          "ts": 1797039720.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "Power BI 서버 제로데이로 AI 에이전트 공격, MS 수정 미확인",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YMGh4c055b2NhV1RyQTJBMnNxb215MmRJand6aF9RcFNyZlUtQkF1OXViSy1RX2ozb29faWFkdmxlQmxUdzI0WmZzX0lzdkZWRlpMZk92d0hwbV9iRU9CWTNTcldlUUlKTnkyUm5UR1U?oc=5",
           "snippet": "",
@@ -4972,31 +5141,6 @@
           "source_count": 2,
           "published": "2026-12-12T10:08:36+09:00",
           "ts": 1797037716.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "[서울데이터랩]나스닥 1%대 상승 마감…반도체 급등에 기술주 강세",
-          "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/12/20261212500008?wlog_tag3=naver",
-          "snippet": "다우존스30산업평균지수는 약세로 거래를 마쳤다. 이날 다우존스 지수는 전장보다 154.71포인트(0.31... 중심의 수급 개선을 보여주는 신호로 해석된다. [서울신문과 MetaVX의 생성형 AI가 함께 작성한 기사입니다]",
-          "source": "서울신문",
-          "sources": [
-            {
-              "name": "서울신문",
-              "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/12/20261212500008?wlog_tag3=naver",
-              "origin": "naver",
-              "title": "[서울데이터랩]나스닥 1%대 상승 마감…반도체 급등에 기술주 강세"
-            },
-            {
-              "name": "seoulfn.com",
-              "url": "https://www.seoulfn.com/news/articleView.html?idxno=645627",
-              "origin": "naver",
-              "title": "[뉴욕증시] 기술주 반등 '혼조', 반도체지수 4% 급등···유가 '뚝'·항..."
-            }
-          ],
-          "source_count": 2,
-          "published": "2026-12-12T10:08:00+09:00",
-          "ts": 1797037680.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -5076,27 +5220,27 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "강릉과학산업진흥원, 강원지역 소상공인 대상 ‘마케팅 AI교육’ 진행",
-          "url": "https://www.kbsm.net/news/view.php?idx=545597",
-          "snippet": "교육은 AI를 활용한 매장 홍보글 작성, 온라인 마케팅 콘텐츠 제작, 사업장별 맞춤형 AI 활용 전략 수립 등을 중심으로 이뤄졌다. 특히 네이버플레이스와 당근 등 소상공인들이 주로 활용하는 온라인 플랫폼을 기반으로...",
-          "source": "kbsm.net",
+          "title": "맛집 예약부터 쇼핑·결제까지 알아서... 네이버 AI 비서 '버드' 나온다",
+          "url": "https://www.insight.co.kr/news/585869",
+          "snippet": "네이버가 검색·쇼핑·지도·결제 등 자사의 주요 서비스를 하나로 연결한 개인형 AI 비서 '버드'를 이르면 다음 주 선보인다.12일 업계에 따르면 네이버는 연내 출시를 목표로 개발해 온 개인형 AI 에이전트의 서비스명을...",
+          "source": "뉴시스",
           "sources": [
             {
-              "name": "kbsm.net",
-              "url": "https://www.kbsm.net/news/view.php?idx=545597",
+              "name": "뉴시스",
+              "url": "https://www.newsis.com/view/NISX20261211_0003905946",
               "origin": "naver",
-              "title": "강릉과학산업진흥원, 강원지역 소상공인 대상 ‘마케팅 AI교육’ 진행"
+              "title": "아침 운동 루틴도, 옷 쇼핑도, 맛집 예약까지…AI 비서에 맡겨본 하루[춘..."
             },
             {
-              "name": "굿타임즈",
-              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSOFIySnB3dk1CWUxSRmJpZ1daVUhjWXFuM3JLNkFwRVM2dENiaS1zTjFZeEFzZUxjRTItZVlKaHJTZ1RmM0gyVkF5Q2xKMTd4R3RhRER1WjA2TUp5aG8wUGs3QmxoMGFrRmJTZTJmWQ?oc=5",
+              "name": "인사이트",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zckt6TFR4Z0pXRWxXWDJNRkRmR1lhV2hPeHBQU1dwUnFWeWJJaDlla0xkbVBubmNNY0tCZWFMZUVodzAxdHhKSHMxaV9idw?oc=5",
               "origin": "google",
-              "title": "광주시, 중소기업·소상공인 대상 인공지능 활용 온라인 마케팅 교육 실시"
+              "title": "맛집 예약부터 쇼핑·결제까지 알아서... 네이버 AI 비서 ‘버드’ 나온다"
             }
           ],
           "source_count": 2,
-          "published": "2026-12-12T09:00:00+09:00",
-          "ts": 1797033600.0,
+          "published": "2026-12-12T09:24:00+09:00",
+          "ts": 1797035040.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -5251,15 +5395,300 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "원스토어, K콘텐츠 유통 창구로 보폭 확대",
+          "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408534",
+          "snippet": "13일 관련업계에 따르면 원스토어는 최근 AI 전환(AX) 시대를 맞아 콘텐츠 현지화 및 창작 · 유통 인프라를... 게임 부문에 있어서도 AI 창작물의 제작부터 유통 · 출시까지 이어지는 지원 체계를 갖추고 있다....",
+          "source": "tgdaily.co.kr",
+          "sources": [
+            {
+              "name": "tgdaily.co.kr",
+              "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408534",
+              "origin": "naver",
+              "title": "원스토어, K콘텐츠 유통 창구로 보폭 확대"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:36:00+09:00",
+          "ts": 1797125760.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "금오공대·구미시, 산업 대전환 대응 성장전략 모색",
+          "url": "https://www.kbmaeil.com/article/20261213500089",
+          "snippet": "산업단지의 탄소중립과 에너지 자립, 피지컬 AI 기반 휴머노이드 산업 육성을 위한 정책 과제가 제시됐다. 종합토론에서는 연구 성과를 실제 시정에 반영하기 위한 실행 방안과 지역 산업의 경쟁력 강화 방안을 논의했다....",
+          "source": "kbmaeil.com",
+          "sources": [
+            {
+              "name": "kbmaeil.com",
+              "url": "https://www.kbmaeil.com/article/20261213500089",
+              "origin": "naver",
+              "title": "금오공대·구미시, 산업 대전환 대응 성장전략 모색"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:36:00+09:00",
+          "ts": 1797125760.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "배재대 '판타지웹소설 창작과정' 교육생 5명, 웹툰작가로",
+          "url": "https://www.newsis.com/view/NISX20261213_0003906675",
+          "snippet": "배재대는 기존 웹소설 창작 교육을 확대, 올해 'AI스토리메이커창작전공'을 신설, 내년부터 운영할 예정이다. 콘텐츠의 원천 IP(지식재산)를 창출하는 데서 나아가 인공지능 기술을 활용한 영상화 및 특수영상 제작 등 2차...",
+          "source": "뉴시스",
+          "sources": [
+            {
+              "name": "뉴시스",
+              "url": "https://www.newsis.com/view/NISX20261213_0003906675",
+              "origin": "naver",
+              "title": "배재대 '판타지웹소설 창작과정' 교육생 5명, 웹툰작가로"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:32:00+09:00",
+          "ts": 1797125520.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "제주4·3 기록물 국내 순회전시, 서울서 마지막 전시 개막",
+          "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603763",
+          "snippet": "전시는 기록물과 문학, 영상 등 다양한 콘텐츠를 통해 제주4·3의 역사와 희생자 및 유족들의 삶을... 인공지능(AI)을 활용해 제작한 영상도 함께 선보인다. 제주4·3의 상징인 동백나무를 활용한 전시 공간 연출로...",
+          "source": "headlinejeju.co.kr",
+          "sources": [
+            {
+              "name": "headlinejeju.co.kr",
+              "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603763",
+              "origin": "naver",
+              "title": "제주4·3 기록물 국내 순회전시, 서울서 마지막 전시 개막"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:30:00+09:00",
+          "ts": 1797125400.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "집만 잘 지어선 부족하다···대형 건설사, 입주민 일상까지 설계",
+          "url": "https://www.seoulfn.com/news/articleView.html?idxno=645617",
+          "snippet": "포스코이앤씨 관계자는 \"다음 단계 주거 혁신으로 입주민이 대화하듯 집을 다루고 집이 먼저 생활 패턴에 맞는 제안을 건네는 'AI 에이전트 기반 초개인화 서비스'를 건설사 최초로 개발 완료했다\"며 \"내년 1월 신반포 21차...",
+          "source": "seoulfn.com",
+          "sources": [
+            {
+              "name": "seoulfn.com",
+              "url": "https://www.seoulfn.com/news/articleView.html?idxno=645617",
+              "origin": "naver",
+              "title": "집만 잘 지어선 부족하다···대형 건설사, 입주민 일상까지 설계"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:30:00+09:00",
+          "ts": 1797125400.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "대경대 남양주 한류캠퍼스, ‘더 킹페스티벌’ 성황…공연예술과 첨단...",
+          "url": "https://www.kbsm.net/news/view.php?idx=545659",
+          "snippet": "더킹엔터테인먼트의 제작 지원으로 진행됐으며, 각 학과의 전공 역량을 하나의 공연 콘텐츠로 완성했다는... 특수분장 작품 전시와 AI 스포츠 분석 장비 체험, 아동발달 관련 동화책 퀴즈, 지역상생 및 창업 성과를...",
+          "source": "kbsm.net",
+          "sources": [
+            {
+              "name": "kbsm.net",
+              "url": "https://www.kbsm.net/news/view.php?idx=545659",
+              "origin": "naver",
+              "title": "대경대 남양주 한류캠퍼스, ‘더 킹페스티벌’ 성황…공연예술과 첨단..."
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:28:00+09:00",
+          "ts": 1797125280.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "AI 에이전트 시장 각축…빅테크 국내 상륙",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43YjlELUJzdnVaRDV3RG1UNlRET0FfUFlackg1SFdMby1JNGdmN3lGa3VzZEVrNDN3UUI3S0NHRU5jNFMyWVk2YUlLanB2QXFPZ3V2WFdDa9IBXEFVX3lxTE9qM1h5Qldyd1pYZlhqaWxQNmM4VUVpOUVGcVM4ZkNVRnZ6SHM5bE9ad1E0THRhWU1ibFF0RDA4Z1pYaVYzbEx4OWpaNE5ZaWF4ZGR4QjEyMV9LQjNr?oc=5",
+          "snippet": "",
+          "source": "기독일보",
+          "sources": [
+            {
+              "name": "기독일보",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43YjlELUJzdnVaRDV3RG1UNlRET0FfUFlackg1SFdMby1JNGdmN3lGa3VzZEVrNDN3UUI3S0NHRU5jNFMyWVk2YUlLanB2QXFPZ3V2WFdDa9IBXEFVX3lxTE9qM1h5Qldyd1pYZlhqaWxQNmM4VUVpOUVGcVM4ZkNVRnZ6SHM5bE9ad1E0THRhWU1ibFF0RDA4Z1pYaVYzbEx4OWpaNE5ZaWF4ZGR4QjEyMV9LQjNr?oc=5",
+              "origin": "google",
+              "title": "AI 에이전트 시장 각축…빅테크 국내 상륙"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:24:50+09:00",
+          "ts": 1797125090.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "[단독]뮤즈, 한국선 통장·카드내역 못 본다…금융정보 접근 차단",
+          "url": "https://www.news1.kr/it-science/internet-platform/6384925",
+          "snippet": "AI 에이전트는 이용자가 부여한 권한을 바탕으로 외부 서비스에 접근해 정보를 수집하고 작업을 수행할 수 있다. 메타의 한국 전용 규정은 금융정보에 대해서는 이용자 요청 여부뿐 아니라 정보에 접근하는 경로까지...",
+          "source": "뉴스1",
+          "sources": [
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/it-science/internet-platform/6384925",
+              "origin": "naver",
+              "title": "[단독]뮤즈, 한국선 통장·카드내역 못 본다…금융정보 접근 차단"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:23:00+09:00",
+          "ts": 1797124980.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "[전력망의 승부수]③ 송전부터 배전까지…가온전선, 북미 전력망 기업 ...",
+          "url": "https://www.asiatime.co.kr/article/20261213500032",
+          "snippet": "인공지능(AI) 산업의 급성장으로 전력 인프라 시장이 새로운 성장 국면을 맞았다. 대규모 데이터센터 건설과... (사진=생성형AI) 13일 관련 업계에 따르면 가온전선은 미국 생산법인 LSCUS를 통해 가공선 생산설비 투자를...",
+          "source": "asiatime.co.kr",
+          "sources": [
+            {
+              "name": "asiatime.co.kr",
+              "url": "https://www.asiatime.co.kr/article/20261213500032",
+              "origin": "naver",
+              "title": "[전력망의 승부수]③ 송전부터 배전까지…가온전선, 북미 전력망 기업 ..."
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:18:00+09:00",
+          "ts": 1797124680.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "[전력망의 승부수]① AI 데이터센터가 바꾼 가온전선…북미 수주 1조원...",
+          "url": "https://www.asiatime.co.kr/article/20261213500024",
+          "snippet": "인공지능(AI) 산업의 급성장으로 전력 인프라 시장이 새로운 성장 국면을 맞았다. 대규모 데이터센터 건설과... 가온전선이 인공지능(AI) 데이터센터 시장의 급성장에 힘입어 새로운 도약기를 맞고 있다. (사진=생성형 AI)...",
+          "source": "asiatime.co.kr",
+          "sources": [
+            {
+              "name": "asiatime.co.kr",
+              "url": "https://www.asiatime.co.kr/article/20261213500024",
+              "origin": "naver",
+              "title": "[전력망의 승부수]① AI 데이터센터가 바꾼 가온전선…북미 수주 1조원..."
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:18:00+09:00",
+          "ts": 1797124680.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "[전력망의 승부수]② 미국에 뿌리내린 가온전선…현지 생산으로 성장 가...",
+          "url": "https://www.asiatime.co.kr/article/20261213500029",
+          "snippet": "5배 수준 현지 생산으로 관세 부담 완화…공급망 경쟁력 강화 인공지능(AI) 산업의 급성장으로 전력 인프라... (사진=생성형AI) 13일 업계에 따르면 가온전선의 미국 생산법인 LSCUS는 배전케이블 생산라인 증설을 추진하고...",
+          "source": "asiatime.co.kr",
+          "sources": [
+            {
+              "name": "asiatime.co.kr",
+              "url": "https://www.asiatime.co.kr/article/20261213500029",
+              "origin": "naver",
+              "title": "[전력망의 승부수]② 미국에 뿌리내린 가온전선…현지 생산으로 성장 가..."
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:18:00+09:00",
+          "ts": 1797124680.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "AI도 놀랄 장한별 화력…벌써 365만뷰 넘었다",
+          "url": "https://www.ajunews.com/view/20261213095412054",
+          "snippet": "영상은 공개 한 달도 채 되지 않아 장한별의 공식 유튜브 채널에서 가장 높은 조회수를 기록한 콘텐츠가... 생성형 AI 음악 서비스 수노(Suno)를 활용해 멜로디와 가창 등을 구현했으며 편집과 편곡, 믹싱 등 후반...",
+          "source": "아주경제",
+          "sources": [
+            {
+              "name": "아주경제",
+              "url": "https://www.ajunews.com/view/20261213095412054",
+              "origin": "naver",
+              "title": "AI도 놀랄 장한별 화력…벌써 365만뷰 넘었다"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:12:00+09:00",
+          "ts": 1797124320.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "우리동네 숨은 달인, ‘선생님’ 된다···금천구의 특별한 평생학습",
+          "url": "https://www.khan.co.kr/article/202612131009001",
+          "snippet": "반려견 수제 간식 만들기, 인공지능(AI)을 활용한 영상 제작 등 생활 속 경험과 기술을 공유하는 수업도 모두 주민이 주도한다. 겨울방학에는 학생들을 대상으로 비보잉 강좌도 진행할 예정이다. 구는 향후 역량 있는...",
+          "source": "경향신문",
+          "sources": [
+            {
+              "name": "경향신문",
+              "url": "https://www.khan.co.kr/article/202612131009001",
+              "origin": "naver",
+              "title": "우리동네 숨은 달인, ‘선생님’ 된다···금천구의 특별한 평생학습"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:09:00+09:00",
+          "ts": 1797124140.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "3년 만에 돌아온 고양시 명물 '고양고양이' 굿즈 출시…구매 방법은?",
+          "url": "https://www.wikitree.co.kr/articles/1182021",
+          "snippet": "/ 고양시 유튜브 채널 캡처고양시는 고양고양이를 활용한 나만의 우표와 그림엽서를 제작해 오는 14일부터... 인공지능(AI) 기술과 온라인 유행 콘텐츠를 접목한 짧은 영상은 지난 10월 기준 누적 조회수 300만회를...",
+          "source": "wikitree.co.kr",
+          "sources": [
+            {
+              "name": "wikitree.co.kr",
+              "url": "https://www.wikitree.co.kr/articles/1182021",
+              "origin": "naver",
+              "title": "3년 만에 돌아온 고양시 명물 '고양고양이' 굿즈 출시…구매 방법은?"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:08:00+09:00",
+          "ts": 1797124080.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vMzItQXQyeDVxU0ZXX3YtMGpxbFJnTWdNQ3lHaUR1b1ctSjhTMVlFcTBvbkZJS21uNEI5NTJVWDZ5VGNTV1dmbEgwcy1ISmpjWGtlMVZSLTJzdw?oc=5",
+          "snippet": "",
+          "source": "요즘IT",
+          "sources": [
+            {
+              "name": "요즘IT",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vMzItQXQyeDVxU0ZXX3YtMGpxbFJnTWdNQ3lHaUR1b1ctSjhTMVlFcTBvbkZJS21uNEI5NTJVWDZ5VGNTV1dmbEgwcy1ISmpjWGtlMVZSLTJzdw?oc=5",
+              "origin": "google",
+              "title": "코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:07:41+09:00",
+          "ts": 1797124061.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "따능스쿨, 경기대 미디어영상학과서 ‘AI 크리스마스 캠페인’ 특강",
           "url": "https://www.metroseoul.co.kr/article/20261213500058",
           "snippet": "강의 후 진행한 만족도 조사에서 학생들은 직접 콘텐츠를 제작하는 실습과 따능AI 체험을 긍정적으로 평가했다. 한 참가 학생은 “릴스에서만 보던 영상을 내 손으로 만드니 너무 재밌었다”고 답했다. 또 다른 학생은...",
-          "source": "metroseoul.co.kr",
+          "source": "메트로신문",
           "sources": [
             {
-              "name": "metroseoul.co.kr",
-              "url": "https://www.metroseoul.co.kr/article/20261213500058",
-              "origin": "naver",
+              "name": "메트로신문",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZZ3l6RVRZQVlSUl9KQUdoejJ1UEV4SEdXZ3JPdEhjdVlua2t3dlE5dGE5WTNqaTZRa283Njd1c0xPQlpQeEIyQmliMTMyNnBYU254eVF1VFJsMmFpSlRjbw?oc=5",
+              "origin": "google",
               "title": "따능스쿨, 경기대 미디어영상학과서 ‘AI 크리스마스 캠페인’ 특강"
             }
           ],
@@ -5280,25 +5709,6 @@
               "url": "https://www.etnews.com/20261213000032",
               "origin": "naver",
               "title": "스마트인재원, 'KDT AI활용 헬스케어 서비스 개발자 과정' 취업률 100% 달..."
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T10:02:00+09:00",
-          "ts": 1797123720.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "충남도립대, 대학 진학부터 취업까지 산업 맞춤형 인재 양성",
-          "url": "https://www.joongdo.co.kr/web/view.php?key=20261213010004318",
-          "snippet": "미래 산업의 변화와 생성형 AI 활용을 주제로 전문가 특강을 열고 대학 입학전형과 첨단기술융합학부 계약학과의 교육과정도 안내했다. 이번 박람회의 특징은 대학 진학을 앞둔 고교생에게 산업현장의 직무와 기업이...",
-          "source": "joongdo.co.kr",
-          "sources": [
-            {
-              "name": "joongdo.co.kr",
-              "url": "https://www.joongdo.co.kr/web/view.php?key=20261213010004318",
-              "origin": "naver",
-              "title": "충남도립대, 대학 진학부터 취업까지 산업 맞춤형 인재 양성"
             }
           ],
           "source_count": 1,
@@ -5572,310 +5982,6 @@
           "ts": 1797121860.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "AI 창작물 상업화 속도… 소비자 알 권리는",
-          "url": "https://www.mediapen.com/news/view/1144410",
-          "snippet": "AI(인공지능)를 활용한 콘텐츠가 문화산업 전반으로 확산하고 있지만 소비자가 제작 과정에서의 AI 활용... ◆ AI 기본법 시행 1년 눈앞… 제작·유통 단계 표시 기준은 내년 1월 시행 1년을 맞는 AI 기본법은 생성형 AI 또는...",
-          "source": "mediapen.com",
-          "sources": [
-            {
-              "name": "mediapen.com",
-              "url": "https://www.mediapen.com/news/view/1144410",
-              "origin": "naver",
-              "title": "AI 창작물 상업화 속도… 소비자 알 권리는"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:30:00+09:00",
-          "ts": 1797121800.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "[팹리스 돋보기] 칩스앤미디어, 피지컬 AI 공략…로열티·中 JV 관건",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XOTN1aUozVWZOdk9JdS16S2hsZWVKd3Njdkl0ZTBkYVVyS0k2SXVaVENidnkza1FFc3pKTjFTVk42UWF1NlJXTVBHM2xqWmJyajNaQkRha0dFWEU4R0NDTWpCWWFhMER60gFsQVVfeXFMTXZuSVFRUE1RRFFzMzdETjNDSDJVQ2tnNE9hYTM3RkVtNTIzckcybDl1X3NJWEhocFpYVzJKZ0xKOFZrZEZLamVFTDBqcHNzUlNqYURtbnBtaXNMMUtuczVsT1N0M1VvczNBRE94?oc=5",
-          "snippet": "",
-          "source": "블로터",
-          "sources": [
-            {
-              "name": "블로터",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XOTN1aUozVWZOdk9JdS16S2hsZWVKd3Njdkl0ZTBkYVVyS0k2SXVaVENidnkza1FFc3pKTjFTVk42UWF1NlJXTVBHM2xqWmJyajNaQkRha0dFWEU4R0NDTWpCWWFhMER60gFsQVVfeXFMTXZuSVFRUE1RRFFzMzdETjNDSDJVQ2tnNE9hYTM3RkVtNTIzckcybDl1X3NJWEhocFpYVzJKZ0xKOFZrZEZLamVFTDBqcHNzUlNqYURtbnBtaXNMMUtuczVsT1N0M1VvczNBRE94?oc=5",
-              "origin": "google",
-              "title": "[팹리스 돋보기] 칩스앤미디어, 피지컬 AI 공략…로열티·中 JV 관건"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:30:00+09:00",
-          "ts": 1797121800.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "KOSA, AI 시대 맞춘 직업계고 교과 개편안 제시",
-          "url": "https://www.newsis.com/view/NISX20261213_0003906610",
-          "snippet": "한국인공지능·소프트웨어산업협회(KOSA)가 생성형 인공지능(AI)과 AI 에이전트 확산에 맞춰 직업계고 교육과정 개편안을 내놨다. KOSA는 올해 '직업계고 교과편성 지원 사업'으로 서울인공지능고등학교와...",
-          "source": "뉴시스",
-          "sources": [
-            {
-              "name": "뉴시스",
-              "url": "https://www.newsis.com/view/NISX20261213_0003906610",
-              "origin": "naver",
-              "title": "KOSA, AI 시대 맞춘 직업계고 교과 개편안 제시"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:20:00+09:00",
-          "ts": 1797121200.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "경기도, 고위험 화재현장에 AI 진압로봇 도입 추진",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218332",
-          "snippet": "경기도가 물류창고와 지하 공간 등 소방관의 접근이 위험한 화재현장에 피지컬 AI 기반 화재진압 로봇과 무인 진압차량 도입을 추진한다. 2030년까지 AI를 활용한 현장지휘 안전관리 지원시스템도 구축할 계획이다....",
-          "source": "AI타임스",
-          "sources": [
-            {
-              "name": "AI타임스",
-              "url": "https://www.aitimes.com/news/articleView.html?idxno=218332",
-              "origin": "naver",
-              "title": "경기도, 고위험 화재현장에 AI 진압로봇 도입 추진"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:16:00+09:00",
-          "ts": 1797120960.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "항만 자율하역장비 AI 실증사업 공모... 해수부, ALV AI전환 실증 73억 지...",
-          "url": "http://www.newskr.kr/news/articleView.html?idxno=108813",
-          "snippet": "사업은 지난 7월과 8월 관계부처가 합동으로 내놓은 '피지컬 AI 항만 전략'과 '8대 핵심분야 피지컬 AI 실증 추진방안'에 따라 추진된다. 국내 물리적 인공지능 기술로 항만 장비를 만들어 실제 항만 현장에서 성능과...",
-          "source": "newskr.kr",
-          "sources": [
-            {
-              "name": "newskr.kr",
-              "url": "http://www.newskr.kr/news/articleView.html?idxno=108813",
-              "origin": "naver",
-              "title": "항만 자율하역장비 AI 실증사업 공모... 해수부, ALV AI전환 실증 73억 지..."
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:10:00+09:00",
-          "ts": 1797120600.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "AI는 3시간 만에 해킹...5개월 뒤에야 파악하는 '뒤처진 방패'",
-          "url": "https://www.newsverse.kr/news/articleView.html?idxno=12236",
-          "snippet": "과거에는 해커가 일일이 취약점을 찾고 침투 코드를 짜야 했지만, 이제는 중국어 기반 오픈소스 AI 자율 침투테스트 도구 '아르텍스(ARTEX)'처럼 여러 AI 에이전트가 역할을 나눠 표적 탐색부터 취약점 검증, API 반복 호출...",
-          "source": "newsverse.kr",
-          "sources": [
-            {
-              "name": "newsverse.kr",
-              "url": "https://www.newsverse.kr/news/articleView.html?idxno=12236",
-              "origin": "naver",
-              "title": "AI는 3시간 만에 해킹...5개월 뒤에야 파악하는 '뒤처진 방패'"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:10:00+09:00",
-          "ts": 1797120600.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "대기업 줄줄이 뚫렸다…AI가 바꾸는 해킹의 경제학",
-          "url": "https://www.betanews.net/article/view/beta202612130001",
-          "snippet": "특히 AI 에이전트와 휴머노이드 로봇이 산업 현장에 대거 도입되면 사이버 보안은 정보 보호를 넘어 생산시설의 안정적인 운영을 좌우하는 핵심 인프라가 될 것으로 보인다. 기업의 보안 경쟁력을 평가하는 기준도...",
-          "source": "betanews.net",
-          "sources": [
-            {
-              "name": "betanews.net",
-              "url": "https://www.betanews.net/article/view/beta202612130001",
-              "origin": "naver",
-              "title": "대기업 줄줄이 뚫렸다…AI가 바꾸는 해킹의 경제학"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:10:00+09:00",
-          "ts": 1797120600.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "세미나허브, 자료 요약부터 업무 앱 제작까지 ChatGPT 실무 교육 연다",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513241",
-          "snippet": "생성형 인공지능(AI)의 업무 활용 범위가 문서 작성과 자료 요약을 넘어 데이터 분석, 영상 제작, 업무용 애플리케이션 구현으로 넓어지는 가운데 이를 업무에 활용하는 교육이 진행된다. 세미나허브는 직장인을...",
-          "source": "pinpointnews.co.kr",
-          "sources": [
-            {
-              "name": "pinpointnews.co.kr",
-              "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513241",
-              "origin": "naver",
-              "title": "세미나허브, 자료 요약부터 업무 앱 제작까지 ChatGPT 실무 교육 연다"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:06:00+09:00",
-          "ts": 1797120360.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "‘재혼 황후’ 다음은 ‘하렘의 남자들’?…넷플릭스 손잡은 스튜디오...",
-          "url": "https://www.mk.co.kr/article/12232000",
-          "snippet": "제작비 효율화·판매 확대에 내년 실적 회복 전망 스튜디오드래곤이 넷플릭스와 대형 오리지널 콘텐츠... 인공지능(AI) 기술을 도입해 연간 제작비를 8%가량 효율화했다. 중장기적으로는 30% 효율화를 목표로 하고 있다....",
-          "source": "매일경제",
-          "sources": [
-            {
-              "name": "매일경제",
-              "url": "https://www.mk.co.kr/article/12232000",
-              "origin": "naver",
-              "title": "‘재혼 황후’ 다음은 ‘하렘의 남자들’?…넷플릭스 손잡은 스튜디오..."
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:01:00+09:00",
-          "ts": 1797120060.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "[TF초점] AI 음악 저작권, 답이 보여도 '방법'이 없다",
-          "url": "https://news.tf.co.kr/read/entertain/2400067.htm",
-          "snippet": "AI 음악의 저작권 등록 기준 마련을 촉구하는 목소리는 한음저협뿐만 아니다. 한국대중음악산업협회(이하... 권리 단체는 생성형 AI의 학습에 사용된 음악의 정당한 이용 대가와 AI 음악의 유통 수익 일부를 기존...",
-          "source": "더팩트",
-          "sources": [
-            {
-              "name": "더팩트",
-              "url": "https://news.tf.co.kr/read/entertain/2400067.htm",
-              "origin": "naver",
-              "title": "[TF초점] AI 음악 저작권, 답이 보여도 '방법'이 없다"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:01:00+09:00",
-          "ts": 1797120060.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "[AI프리뷰] 13일 KBL KCC-한국가스공사전, 연승 가스공사 KCC전 고비",
-          "url": "https://www.newspim.com/news/view/20261212000069",
-          "snippet": "상단의 'AI MY 뉴스' 로그인을 통해 뉴스핌의 차세대 AI 콘텐츠 서비스를 활용해보기 바랍니다. 부산 KCC가... *위 내용은 생성형 AI로 예측한 경기 분석입니다. [명령어: 2026년 12월 13일 부산 KCC-대구 한국가스공사...",
-          "source": "뉴스핌",
-          "sources": [
-            {
-              "name": "뉴스핌",
-              "url": "https://www.newspim.com/news/view/20261212000069",
-              "origin": "naver",
-              "title": "[AI프리뷰] 13일 KBL KCC-한국가스공사전, 연승 가스공사 KCC전 고비"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:00:00+09:00",
-          "ts": 1797120000.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "[AI프리뷰] 13일 KBL 현대모비스-KT전, 이우석·베즐리 복귀 현대모비스...",
-          "url": "https://www.newspim.com/news/view/20261212000093",
-          "snippet": "상단의 'AI MY 뉴스' 로그인을 통해 뉴스핌의 차세대 AI 콘텐츠 서비스를 활용해보기 바랍니다. 5연패에... *위 내용은 생성형 AI로 예측한 경기 분석입니다. [명령어: 2026년 12월 13일 울산 현대모비스-수원 KT 경기를...",
-          "source": "뉴스핌",
-          "sources": [
-            {
-              "name": "뉴스핌",
-              "url": "https://www.newspim.com/news/view/20261212000093",
-              "origin": "naver",
-              "title": "[AI프리뷰] 13일 KBL 현대모비스-KT전, 이우석·베즐리 복귀 현대모비스..."
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:00:00+09:00",
-          "ts": 1797120000.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "[AI프리뷰] 13일 KBL SK-정관장전, 톨렌티노 돌아온 SK…정관장 4연승 막...",
-          "url": "https://www.newspim.com/news/view/20261212000101",
-          "snippet": "상단의 'AI MY 뉴스' 로그인을 통해 뉴스핌의 차세대 AI 콘텐츠 서비스를 활용해보기 바랍니다. 부상으로... *위 내용은 생성형 AI로 예측한 경기 분석입니다. [명령어: 2026년 12월 13일 서울 SK-안양 정관장 경기를...",
-          "source": "뉴스핌",
-          "sources": [
-            {
-              "name": "뉴스핌",
-              "url": "https://www.newspim.com/news/view/20261212000101",
-              "origin": "naver",
-              "title": "[AI프리뷰] 13일 KBL SK-정관장전, 톨렌티노 돌아온 SK…정관장 4연승 막..."
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:00:00+09:00",
-          "ts": 1797120000.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "[AI프리뷰] 13일 KOVO 인천 대한항공-OK저축은행전...임동혁 vs 러셀, 거포...",
-          "url": "https://www.newspim.com/news/view/20261212000083",
-          "snippet": "상단의 'AI MY 뉴스' 로그인을 통해 뉴스핌의 차세대 AI 콘텐츠 서비스를 활용해보기 바랍니다. 나란히... *위 내용은 생성형 AI로 예측한 경기 분석 [명령어 : 12월 13일 인천 대한항공-OK저축은행 경기를 분석해줘=CHAT...",
-          "source": "뉴스핌",
-          "sources": [
-            {
-              "name": "뉴스핌",
-              "url": "https://www.newspim.com/news/view/20261212000083",
-              "origin": "naver",
-              "title": "[AI프리뷰] 13일 KOVO 인천 대한항공-OK저축은행전...임동혁 vs 러셀, 거포..."
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:00:00+09:00",
-          "ts": 1797120000.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "[AI프리뷰] 13일 KOVO 대전 정관장-GS칼텍스전...부키리치 '5연패' 정관장...",
-          "url": "https://www.newspim.com/news/view/20261212000086",
-          "snippet": "상단의 'AI MY 뉴스' 로그인을 통해 뉴스핌의 차세대 AI 콘텐츠 서비스를 활용해보기 바랍니다. 5연패의... *위 내용은 생성형 AI로 예측한 경기 분석 [명령어 : 12월 13일 대전 정관장-GS칼텍스 경기를 분석해줘=CHAT GPT]",
-          "source": "뉴스핌",
-          "sources": [
-            {
-              "name": "뉴스핌",
-              "url": "https://www.newspim.com/news/view/20261212000086",
-              "origin": "naver",
-              "title": "[AI프리뷰] 13일 KOVO 대전 정관장-GS칼텍스전...부키리치 '5연패' 정관장..."
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:00:00+09:00",
-          "ts": 1797120000.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "[강소Tech 위클리] 에이직랜드, 디노티시아와 218억원 계약···AI 반도체...",
-          "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425725",
-          "snippet": "◇딥엑스, CES 2027서 차세대 2나노 AI 반도체 공개···피지컬 AI 시장 공략 딥엑스는 내년 1월 미국 라스베이거스에서 열리는 'CES 2027'에서 차세대 초저전력 AI 반도체와 피지컬 AI 상용화 기술을 대거 선보인다는 소식을...",
-          "source": "시사저널e",
-          "sources": [
-            {
-              "name": "시사저널e",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JVmFpTzFaTS14UDFlTElSZFBRWU5QdmN6Z0E2d1pYQ19vZmdPU25SNHdHcTFQWFlfRzJpOF9ESDZnX2kxdk5MVjhjZEpMTWdGcUVxZG5VeU4yOGtvNjJ5OWxVWXNkQThVUDVCa0hGaDNoZ9IBdkFVX3lxTE5KbWJLdG9hZThBTjcyMjVBQ0ZsRS1zX3c0Skk4SU9sVnBmaXFKWmg3YUNWalV2TjN4X1paSzlqWkNMMGNIVEx1bHpta19BWWpmTENIYnRmbWtzT0g3ZFNMTGYwcEFoZ0RKN3BNTUU2OW9DQ1JaSlE?oc=5",
-              "origin": "google",
-              "title": "[강소Tech 위클리] 에이직랜드, 디노티시아와 218억원 계약···AI 반도체 수주 ‘순항’ 등"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T09:00:00+09:00",
-          "ts": 1797120000.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
         }
       ]
     },
@@ -5885,7 +5991,7 @@
       "priority": 12,
       "page": "trends",
       "preview": 3,
-      "count": 40,
+      "count": 39,
       "items": [
         {
           "title": "서울숲서 만나는 '운빨존많겜' 블롭…슈퍼패스트, 성수 사옥 IP 상설 거...",
@@ -6651,25 +6757,6 @@
           "ts": 1797021389.0,
           "group": "trend_content",
           "group_label": "콘텐츠 · 크리에이터"
-        },
-        {
-          "title": "넷플릭스, 월드컵 중계권 확보…유료 OTT '시청 장벽' 논란",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaFhqelZmTEhHZlYwdTBnbkFsTk0ySjVpOUcyV0NBblNoMENYZlhzN05ZRU1rUXRZTFFBQjZrRUkyM0F1SFYyXzF1VURheHgyTFNzbGNLdzZKbFU3Z1hLS2pleWZnSzVXZ2pfNzdIcEt6Q3lHZXUwOWIzaURIcFpLb3dCNVpYQU5wUXhhOURLUQ?oc=5",
-          "snippet": "",
-          "source": "SBS",
-          "sources": [
-            {
-              "name": "SBS",
-              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaFhqelZmTEhHZlYwdTBnbkFsTk0ySjVpOUcyV0NBblNoMENYZlhzN05ZRU1rUXRZTFFBQjZrRUkyM0F1SFYyXzF1VURheHgyTFNzbGNLdzZKbFU3Z1hLS2pleWZnSzVXZ2pfNzdIcEt6Q3lHZXUwOWIzaURIcFpLb3dCNVpYQU5wUXhhOURLUQ?oc=5",
-              "origin": "google",
-              "title": "넷플릭스, 월드컵 중계권 확보…유료 OTT '시청 장벽' 논란"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T04:28:01+09:00",
-          "ts": 1797017281.0,
-          "group": "trend_content",
-          "group_label": "콘텐츠 · 크리에이터"
         }
       ]
     },
@@ -6679,7 +6766,7 @@
       "priority": 13,
       "page": "trends",
       "preview": 3,
-      "count": 88,
+      "count": 86,
       "items": [
         {
           "title": "넥슨 ‘낙원’ 2027년 3월 글로벌 베타, 엔씨 ‘신더시티’와 폐허 서울...",
@@ -7278,6 +7365,31 @@
           "group_label": "게임 · e스포츠"
         },
         {
+          "title": "프랭크 웨스트의 귀환, 데드라이징 신작 10년 만에 발표",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxRV9xMmhlaGdOY1NUVXdaQkVtWkU3amJJa083SDlYUlJ3RFV2V0xvRXd4VnhnbGJpSFNqWmVmYjJzQ0thOFFwTDFfNjhLRzRzN29PdTdDeWUzWTNOQ1NQaElJeFcxYjJBX2lFQjlLNlRlZzg?oc=5",
+          "snippet": "",
+          "source": "갤러리",
+          "sources": [
+            {
+              "name": "갤러리",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxRV9xMmhlaGdOY1NUVXdaQkVtWkU3amJJa083SDlYUlJ3RFV2V0xvRXd4VnhnbGJpSFNqWmVmYjJzQ0thOFFwTDFfNjhLRzRzN29PdTdDeWUzWTNOQ1NQaElJeFcxYjJBX2lFQjlLNlRlZzg?oc=5",
+              "origin": "google",
+              "title": "프랭크 웨스트의 귀환, 데드라이징 신작 10년 만에 발표"
+            },
+            {
+              "name": "재경일보",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3dTBRZEhSZ3pRVHJ2Y0tmY1dobGFhTnJYdjkwSGpBSG52MGR0bWlhMFE5SjlBVXBRNE9BUjk0cmdfM3k3UlFSOG02WQ?oc=5",
+              "origin": "google",
+              "title": "역전재판 신작 공개…타쿠미 슈 10년 만에 복귀"
+            }
+          ],
+          "source_count": 2,
+          "published": "2026-12-12T23:17:48+09:00",
+          "ts": 1797085068.0,
+          "group": "trend_game",
+          "group_label": "게임 · e스포츠"
+        },
+        {
           "title": "카카오게임즈 ‘패스 오브 엑자일 2’, 정식 출시 3시간 만에 동접 57만...",
           "url": "https://sateconomy.co.kr/news/view/1065615993166759",
           "snippet": "다만 스팀 동시접속자는 자체 클라이언트와 콘솔 이용자를 제외한 글로벌 수치로, 전체 서비스 이용자 규모나 카카오게임즈의 국내 매출과는 구분해야 한다. 토요경제 / 황세림 기자",
@@ -7418,6 +7530,25 @@
           "source_count": 1,
           "published": "2026-12-13T10:02:00+09:00",
           "ts": 1797123720.0,
+          "group": "trend_game",
+          "group_label": "게임 · e스포츠"
+        },
+        {
+          "title": "[게임리뷰] 새 옷 입은 고전 〈닌자베이스볼리그맨 - 베이시스로디드〉",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YRklpVDdaQ1FmMW5INmpJYkoyNTgzb2JOOExtc05YdldzY1JHQjNlQVN6TVpQSmZWbG43Wnp2UUFzUkZlUC1hRzVxaEs5VHVsZF9BYkJBSXMwcmNXZFkwNWZsRzI1NEtNZS1v0gFvQVVfeXFMUElrZ05MOWxOQWJqdUExRUlabjZ3RFB5Tkh5dEkyZ2tFc3NvQ0F1S01weU9qckQzUnR3dWdkODJyamFuNURNdXlVVndGbE5vNFVGNXVkdGw1cGhCX01nVWtfUE11MGFaWjJhN19ic0Yw?oc=5",
+          "snippet": "",
+          "source": "글로벌E",
+          "sources": [
+            {
+              "name": "글로벌E",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YRklpVDdaQ1FmMW5INmpJYkoyNTgzb2JOOExtc05YdldzY1JHQjNlQVN6TVpQSmZWbG43Wnp2UUFzUkZlUC1hRzVxaEs5VHVsZF9BYkJBSXMwcmNXZFkwNWZsRzI1NEtNZS1v0gFvQVVfeXFMUElrZ05MOWxOQWJqdUExRUlabjZ3RFB5Tkh5dEkyZ2tFc3NvQ0F1S01weU9qckQzUnR3dWdkODJyamFuNURNdXlVVndGbE5vNFVGNXVkdGw1cGhCX01nVWtfUE11MGFaWjJhN19ic0Yw?oc=5",
+              "origin": "google",
+              "title": "[게임리뷰] 새 옷 입은 고전 〈닌자베이스볼리그맨 - 베이시스로디드〉"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T09:48:49+09:00",
+          "ts": 1797122929.0,
           "group": "trend_game",
           "group_label": "게임 · e스포츠"
         },
@@ -7631,25 +7762,6 @@
           "group_label": "게임 · e스포츠"
         },
         {
-          "title": "프랭크 웨스트의 귀환, 데드라이징 신작 10년 만에 발표",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxRV9xMmhlaGdOY1NUVXdaQkVtWkU3amJJa083SDlYUlJ3RFV2V0xvRXd4VnhnbGJpSFNqWmVmYjJzQ0thOFFwTDFfNjhLRzRzN29PdTdDeWUzWTNOQ1NQaElJeFcxYjJBX2lFQjlLNlRlZzg?oc=5",
-          "snippet": "",
-          "source": "갤러리",
-          "sources": [
-            {
-              "name": "갤러리",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxRV9xMmhlaGdOY1NUVXdaQkVtWkU3amJJa083SDlYUlJ3RFV2V0xvRXd4VnhnbGJpSFNqWmVmYjJzQ0thOFFwTDFfNjhLRzRzN29PdTdDeWUzWTNOQ1NQaElJeFcxYjJBX2lFQjlLNlRlZzg?oc=5",
-              "origin": "google",
-              "title": "프랭크 웨스트의 귀환, 데드라이징 신작 10년 만에 발표"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T23:17:48+09:00",
-          "ts": 1797085068.0,
-          "group": "trend_game",
-          "group_label": "게임 · e스포츠"
-        },
-        {
           "title": "가평 주니어 테니스 챌린지 리그에서 발견한 새로운 육성 철학",
           "url": "http://www.tennispeople.kr/news/articleView.html?idxno=19985",
           "snippet": "아이들에게 더 많은 게임 수를 제공하고 경험을 쌓게 하기 위한 대회입니다.\" 이것이 중요하다. 1등을 할 수... 토너먼트에서 탈락한 선수들에게도 콘솔레이션 경기를 제공해 한 경기라도 더 뛸 수 있도록 한 것도 같은...",
@@ -7840,25 +7952,6 @@
           "group_label": "게임 · e스포츠"
         },
         {
-          "title": "[종합] 검은사막, 망자의 혼을 힘으로! '각성 에이전트' 등장",
-          "url": "https://www.thisisgame.com/articles/434236",
-          "snippet": "과연 현장에선 어떤 소식들이 전해졌는지, 그 내용을 전해드리려 한다./수원=디스이즈게임 김승준 기자 # 낫... '각성 에이전트’는 글로벌 전역에 12월 16일 업데이트 예정이며, 콘솔의 경우 일주일 뒤인 12월 24일에...",
-          "source": "디스이즈게임",
-          "sources": [
-            {
-              "name": "디스이즈게임",
-              "url": "https://www.thisisgame.com/articles/434236",
-              "origin": "naver",
-              "title": "[종합] 검은사막, 망자의 혼을 힘으로! '각성 에이전트' 등장"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T17:43:00+09:00",
-          "ts": 1797064980.0,
-          "group": "trend_game",
-          "group_label": "게임 · e스포츠"
-        },
-        {
           "title": "[이번 주 게임 업계 최전선] PUKEY 100만 장 돌파! 현역 게임 디렉터 & 프로듀서가 분석하는 주목 뉴스 TOP 10",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02cFhSR1pXemFPOHlhckxTTFVzM1Q1cE9vMzNRTjBoOVJmYjBSQjZfWnZzOEtTYy1lRURsRkpmYlFHODViTW5ROHJOUzFnTlY4cTNqS2xobHJjSGg3S2c?oc=5",
           "snippet": "",
@@ -7912,25 +8005,6 @@
           "source_count": 1,
           "published": "2026-12-12T16:33:03+09:00",
           "ts": 1797060783.0,
-          "group": "trend_game",
-          "group_label": "게임 · e스포츠"
-        },
-        {
-          "title": "화제작 '쁘띠 플래닛' ... 별바다 속 새 일상 그대로~",
-          "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408533",
-          "snippet": "호요버스가 최근 RPG와 액션을 뛰어 넘는, 새 타깃층을 겨냥한 신작 '쁘띠 플래닛'을 내놓고 보폭을 넓히고 있다. 잘 나간다는 장르를 내려놓고 새롭게 달려들어 선보인 '쁘띠 플래닛'은 과연 어떤 게임인가. 이 작품은...",
-          "source": "tgdaily.co.kr",
-          "sources": [
-            {
-              "name": "tgdaily.co.kr",
-              "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408533",
-              "origin": "naver",
-              "title": "화제작 '쁘띠 플래닛' ... 별바다 속 새 일상 그대로~"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T16:20:00+09:00",
-          "ts": 1797060000.0,
           "group": "trend_game",
           "group_label": "게임 · e스포츠"
         },
@@ -8693,25 +8767,6 @@
           "ts": 1797019200.0,
           "group": "trend_game",
           "group_label": "게임 · e스포츠"
-        },
-        {
-          "title": "허술한 미국 수출 통제에 엔비디아 첨단 AI 칩 중국 유입",
-          "url": "https://www.tokenpost.kr/news/economy/453561",
-          "snippet": "미국의 첨단 AI 칩이 수출 통제의 허점을 뚫고 중국 기업에 넘어가고 있다는 진단이 나왔다. 12월 11일... 싱가포르 기업 메가스피드는 2023년 국영 투자자의 지원을 받는 중국 게임업체에서 분사했다. 같은 해 말 보유...",
-          "source": "토큰포스트",
-          "sources": [
-            {
-              "name": "토큰포스트",
-              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZUHFCd2JNSXJvMWdOOWo3cGxtdkJGdURjbmxMXzNRRG03cExDVXlLOVZDcUhvbEE3bFdCOVg2dl9DcUltai1jdmRkcjFPVTRLSVRQdzAwZ9IBXEFVX3lxTE81YndoOTZkLUlmRGExRHN3U1J6dHgxMUVqRkhOQlBCcl9TeTZNRmNRb3ExejBYeVZkdGZxMlBoQnAweUpWWUYyVFRXYVVubWdiblA4NWNiUGFDbG9P?oc=5",
-              "origin": "google",
-              "title": "허술한 미국 수출 통제에 엔비디아 첨단 AI 칩 중국 유입"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T04:24:00+09:00",
-          "ts": 1797017040.0,
-          "group": "trend_game",
-          "group_label": "게임 · e스포츠"
         }
       ]
     },
@@ -8721,7 +8776,7 @@
       "priority": 14,
       "page": "trends",
       "preview": 3,
-      "count": 20,
+      "count": 21,
       "items": [
         {
           "title": "중국 AI 반도체 스타트업, 5년 뒤 두세 곳만 생존 전망",
@@ -8745,6 +8800,44 @@
           "source_count": 2,
           "published": "2026-12-12T10:47:47+09:00",
           "ts": 1797040067.0,
+          "group": "trend_insight",
+          "group_label": "전망 · 심층분석"
+        },
+        {
+          "title": "화웨이, AI 칩 출하량 100만개 돌파...공급 부족에도 5년 내 10배 전망",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJZEZtdEN4Tk9ZcjB1aGlCb2ZvdWI5M1pnTWFJWGxwYk12czFtY1ZZQkE5QmZnR2NIeWJfeThkWVg0aXhhdVptelBVUFdfUWcyLVNFNEdrUENoY0NvdEh6UThRR21NQ2VLLVE?oc=5",
+          "snippet": "",
+          "source": "AI타임스",
+          "sources": [
+            {
+              "name": "AI타임스",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJZEZtdEN4Tk9ZcjB1aGlCb2ZvdWI5M1pnTWFJWGxwYk12czFtY1ZZQkE5QmZnR2NIeWJfeThkWVg0aXhhdVptelBVUFdfUWcyLVNFNEdrUENoY0NvdEh6UThRR21NQ2VLLVE?oc=5",
+              "origin": "google",
+              "title": "화웨이, AI 칩 출하량 100만개 돌파...공급 부족에도 5년 내 10배 전망"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:11:49+09:00",
+          "ts": 1797124309.0,
+          "group": "trend_insight",
+          "group_label": "전망 · 심층분석"
+        },
+        {
+          "title": "[전망] 내년 세계경제 3%대 저성장…'AI·高금리' 변수",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwUXJuUnJyajM0TjVPeFBYU3M5RTBHMm9sNkxRWkh2MWt0MXBVRTNDYlhEaDZ2T1NnZlh1ZERBbXFEZnJ4Vm5yNmdoOTNjRXBnZnBV?oc=5",
+          "snippet": "",
+          "source": "경제타임스",
+          "sources": [
+            {
+              "name": "경제타임스",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwUXJuUnJyajM0TjVPeFBYU3M5RTBHMm9sNkxRWkh2MWt0MXBVRTNDYlhEaDZ2T1NnZlh1ZERBbXFEZnJ4Vm5yNmdoOTNjRXBnZnBV?oc=5",
+              "origin": "google",
+              "title": "[전망] 내년 세계경제 3%대 저성장…'AI·高금리' 변수"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:03:56+09:00",
+          "ts": 1797123836.0,
           "group": "trend_insight",
           "group_label": "전망 · 심층분석"
         },
@@ -9089,25 +9182,6 @@
           "ts": 1797026400.0,
           "group": "trend_insight",
           "group_label": "전망 · 심층분석"
-        },
-        {
-          "title": "[분석] 11일 만에 복귀한 젠슨 황… 초거대 AI 네트워크 전력 위기와 광통신 전환의 기로",
-          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOMDROdU0wQXdrVXllWV96bU9VNmlCdkRzb21aLWFmenY5dVh4YXhCVWlhT1k1dk9Gb0hXQ0NpX0VtcGlnMG9SeVExUTlSTFR3VmVUU1BiN1ZKcVlHY3JfNWo0NEVCLWZ6NXFveVk3QlN0X2Q3bVliaV9vN1NVVzNvU0czN0RNQklXSktIRWgyeWJwaXJmS29YYXFDZzhBUW1udEIxOEwxZGNMenVvREtUZU04RzEzSnNhV3lBUWtXODVsZUp5aFB6a29UbVd3c0toTnNGYmNSWFVJR3VTeUZ4NTg1aUM3T0VobDBDWl90YkVHaVVVbndMeUlQd0xMSTRrLU1Dd0x5LUNNSnhpSjhPQjdMZHFEXzR4cXQzRlJlY04wSGd6b0NOQmpaQQ?oc=5",
-          "snippet": "",
-          "source": "아이씨엔매거진",
-          "sources": [
-            {
-              "name": "아이씨엔매거진",
-              "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOMDROdU0wQXdrVXllWV96bU9VNmlCdkRzb21aLWFmenY5dVh4YXhCVWlhT1k1dk9Gb0hXQ0NpX0VtcGlnMG9SeVExUTlSTFR3VmVUU1BiN1ZKcVlHY3JfNWo0NEVCLWZ6NXFveVk3QlN0X2Q3bVliaV9vN1NVVzNvU0czN0RNQklXSktIRWgyeWJwaXJmS29YYXFDZzhBUW1udEIxOEwxZGNMenVvREtUZU04RzEzSnNhV3lBUWtXODVsZUp5aFB6a29UbVd3c0toTnNGYmNSWFVJR3VTeUZ4NTg1aUM3T0VobDBDWl90YkVHaVVVbndMeUlQd0xMSTRrLU1Dd0x5LUNNSnhpSjhPQjdMZHFEXzR4cXQzRlJlY04wSGd6b0NOQmpaQQ?oc=5",
-              "origin": "google",
-              "title": "[분석] 11일 만에 복귀한 젠슨 황… 초거대 AI 네트워크 전력 위기와 광통신 전환의 기로"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T04:34:51+09:00",
-          "ts": 1797017691.0,
-          "group": "trend_insight",
-          "group_label": "전망 · 심층분석"
         }
       ]
     },
@@ -9117,33 +9191,8 @@
       "priority": 15,
       "page": "trends",
       "preview": 3,
-      "count": 22,
+      "count": 21,
       "items": [
-        {
-          "title": "2026 제23회 글로벌미디어콘텐츠대회, 시상식 가져",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0MFZUUWNlZVhLcjZTam9QVTJuLVlEbWhiaS1UUTRPaVZDY3JIT3pzOF83VWkwUkIyVFI5d3hUeGpONUZYaGF6alZqaEtSRGRaYWRYN0lPWEpLS0NucmlF?oc=5",
-          "snippet": "",
-          "source": "저스트 이코노믹스",
-          "sources": [
-            {
-              "name": "저스트 이코노믹스",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0MFZUUWNlZVhLcjZTam9QVTJuLVlEbWhiaS1UUTRPaVZDY3JIT3pzOF83VWkwUkIyVFI5d3hUeGpONUZYaGF6alZqaEtSRGRaYWRYN0lPWEpLS0NucmlF?oc=5",
-              "origin": "google",
-              "title": "2026 제23회 글로벌미디어콘텐츠대회, 시상식 가져"
-            },
-            {
-              "name": "코리아플러스",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQT0Y4NmNqdlo4bHJIN2luNVpYSkktVXlfbmtUMTEwVFNEdnI4MUZubTFjcmczd1pqN19pcXI0dnVDRE5talh5a1k1R21hN1o5M3FjdFBYM3hFUS1SZi0xcGJwdUdSdw?oc=5",
-              "origin": "google",
-              "title": "한국평생학습지원협회, 창립 26주년 총회 가져 ... 기념행사, 2026 제23회 글로벌미디어콘텐츠대회 개최"
-            }
-          ],
-          "source_count": 2,
-          "published": "2026-12-13T07:40:00+09:00",
-          "ts": 1797115200.0,
-          "group": "trend_global",
-          "group_label": "글로벌 동향"
-        },
         {
           "title": "[산업 Pick] ㈜두산·한화시스템, 글로벌 AI 소재 생산기지 확장과 투명...",
           "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212973",
@@ -9241,6 +9290,44 @@
           "source_count": 2,
           "published": "2026-12-12T06:18:53+09:00",
           "ts": 1797023933.0,
+          "group": "trend_global",
+          "group_label": "글로벌 동향"
+        },
+        {
+          "title": "LG전자, 조선왕실 이어 인도 문화까지…TV 글로벌 아트 콘텐츠 확대",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00bXZSMTdEaXlHZUx2MTYxSlpCSGFFNi1lLTkxNTBrcVh0bWtEb2c0X1JVRXo5UzR0YXViQjREdmNTZmpHWjBvTXhRQnhkTlFQaWVWYjk4a1ptMGNPbHNtUQ?oc=5",
+          "snippet": "",
+          "source": "아시아경제",
+          "sources": [
+            {
+              "name": "아시아경제",
+              "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00bXZSMTdEaXlHZUx2MTYxSlpCSGFFNi1lLTkxNTBrcVh0bWtEb2c0X1JVRXo5UzR0YXViQjREdmNTZmpHWjBvTXhRQnhkTlFQaWVWYjk4a1ptMGNPbHNtUQ?oc=5",
+              "origin": "google",
+              "title": "LG전자, 조선왕실 이어 인도 문화까지…TV 글로벌 아트 콘텐츠 확대"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:25:03+09:00",
+          "ts": 1797125103.0,
+          "group": "trend_global",
+          "group_label": "글로벌 동향"
+        },
+        {
+          "title": "삼성전자, 16일 글로벌 전략회의…'에이전틱 AI'로 실적 반등 모색",
+          "url": "https://www.news1.kr/industry/general-industry/6384955",
+          "snippet": "삼성전자는 2027년 1월 4일(현지시간) 미국 라스베이거스에서 세계 최대 가전·정보기술(IT) 전시회 'CES 2027' 사전 행사인 '더 퍼스트룩'(The First Look)을 열고 AI 기반 신제품을 공개할 예정이다. 삼성전자는 올해 초...",
+          "source": "뉴스1",
+          "sources": [
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/industry/general-industry/6384955",
+              "origin": "naver",
+              "title": "삼성전자, 16일 글로벌 전략회의…'에이전틱 AI'로 실적 반등 모색"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:19:00+09:00",
+          "ts": 1797124740.0,
           "group": "trend_global",
           "group_label": "글로벌 동향"
         },
@@ -9526,44 +9613,6 @@
           "source_count": 1,
           "published": "2026-12-12T07:00:00+09:00",
           "ts": 1797026400.0,
-          "group": "trend_global",
-          "group_label": "글로벌 동향"
-        },
-        {
-          "title": "오픈AI, 중국 상하이에 첫 자회사 출범…샘 올트먼 AI 기기 사업 본격화",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hUlUtRXNXV1lUdzdObV9DM0lTSkFhN1lkWThZRE5uRFFOMVVsOGJ2R3V4b1ZPT1hmbHB6cDQ2MWtobnpxY3V3UnlJUlZmakNscmJTMjFoYmFWTG1mbmllYi1LWGtzQQ?oc=5",
-          "snippet": "",
-          "source": "제민일보",
-          "sources": [
-            {
-              "name": "제민일보",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hUlUtRXNXV1lUdzdObV9DM0lTSkFhN1lkWThZRE5uRFFOMVVsOGJ2R3V4b1ZPT1hmbHB6cDQ2MWtobnpxY3V3UnlJUlZmakNscmJTMjFoYmFWTG1mbmllYi1LWGtzQQ?oc=5",
-              "origin": "google",
-              "title": "오픈AI, 중국 상하이에 첫 자회사 출범…샘 올트먼 AI 기기 사업 본격화"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T04:38:00+09:00",
-          "ts": 1797017880.0,
-          "group": "trend_global",
-          "group_label": "글로벌 동향"
-        },
-        {
-          "title": "오픈AI, 중국에 첫 현지 법인 설립…하드웨어 협력 '중점'",
-          "url": "https://www.ajunews.com/view/20261211164947429",
-          "snippet": "",
-          "source": "아주경제",
-          "sources": [
-            {
-              "name": "아주경제",
-              "url": "https://www.ajunews.com/view/20261211164947429",
-              "origin": "naver",
-              "title": "오픈AI, 중국에 첫 현지 법인 설립…하드웨어 협력 '중점'"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T04:38:00+09:00",
-          "ts": 1797017880.0,
           "group": "trend_global",
           "group_label": "글로벌 동향"
         }
