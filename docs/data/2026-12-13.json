@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T13:09:35.955827+09:00",
+  "generated_at": "2026-12-13T13:39:16.245359+09:00",
   "window_hours": 30,
   "sources": [
     "네이버뉴스(API HUB)",
@@ -9,11 +9,11 @@
   "use_naver": true,
   "preview_items": 5,
   "counts": {
-    "collected": 3767,
-    "kept": 1355,
-    "excluded": 2412,
-    "consolidated": 696,
-    "multi": 162
+    "collected": 3847,
+    "kept": 1368,
+    "excluded": 2479,
+    "consolidated": 702,
+    "multi": 161
   },
   "groups": [
     {
@@ -282,6 +282,26 @@
           "source_count": 2,
           "published": "2026-12-12T10:06:01+09:00",
           "ts": 1797037561.0,
+          "group": "governor",
+          "group_label": "경기도지사",
+          "flag": "예산"
+        },
+        {
+          "title": "경기도 전국체전 500억원 투입…개최 이후 재정 부담까지 검증해야",
+          "url": "https://www.joongdo.co.kr/web/view.php?key=20261213010004266",
+          "snippet": "추미애 지사는 11일 주경기장인 화성종합경기타운을 방문해 준비 상황을 점검하면서 추가적인 재정 지원 필요성을 언급했다. 문제는 부족한 예산을 지방비로 보충하는 방식이 반복될 경우 다른 지역 현안 사업과의 재원...",
+          "source": "joongdo.co.kr",
+          "sources": [
+            {
+              "name": "joongdo.co.kr",
+              "url": "https://www.joongdo.co.kr/web/view.php?key=20261213010004266",
+              "origin": "naver",
+              "title": "경기도 전국체전 500억원 투입…개최 이후 재정 부담까지 검증해야"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T10:34:00+09:00",
+          "ts": 1797125640.0,
           "group": "governor",
           "group_label": "경기도지사",
           "flag": "예산"
@@ -595,25 +615,6 @@
           "group_label": "경기도지사"
         },
         {
-          "title": "화성시, 체육 인프라·기업 승계 동시 추진…도시 성장 역량 시험대",
-          "url": "https://www.joongdo.co.kr/web/view.php?key=20261213010004283",
-          "snippet": "정명근 시장은 11일 추미애 경기도지사와 화성종합경기타운을 방문해 제108회 전국체육대회와 제47회 전국장애인체육대회 준비 상황을 점검했다. 주경기장의 전광판과 음향 설비, 관람석, 육상트랙, 잔디 등 주요 시설의...",
-          "source": "joongdo.co.kr",
-          "sources": [
-            {
-              "name": "joongdo.co.kr",
-              "url": "https://www.joongdo.co.kr/web/view.php?key=20261213010004283",
-              "origin": "naver",
-              "title": "화성시, 체육 인프라·기업 승계 동시 추진…도시 성장 역량 시험대"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T10:34:00+09:00",
-          "ts": 1797125640.0,
-          "group": "governor",
-          "group_label": "경기도지사"
-        },
-        {
           "title": "[강대웅의 정문일침(頂門一鍼)] 추미애호 경기도, 조직의 슬림화 미래동...",
           "url": "https://www.ajunews.com/view/20261212230006005",
           "snippet": "앞으로 적재적소 불편부당 현장 중심 인사 기대 경기도 조직 26실·국 5담당관 142과 개편 확정 추미애표 정책, 각종 핵심과제 속도감 있게 추진 아주경제=수원=강대웅 기자 dwkang@ajunews.com 추미애 경기도지사. [사진=경기도]...",
@@ -882,25 +883,6 @@
           "group_label": "경기도의회(문체·미래위·예산)"
         },
         {
-          "title": "안계명 경기도의원, 평택호 수질개선사업 점검",
-          "url": "http://www.breaknews.com/1259275",
-          "snippet": "경기도의회 안계명 의원이 평택호 유역 수질개선사업과 평택시 공공하수도 정비사업의 추진 현황을 점검했다. 안계명 의원은 11일 행정사무감사에서 지적한...",
-          "source": "breaknews.com",
-          "sources": [
-            {
-              "name": "breaknews.com",
-              "url": "http://www.breaknews.com/1259275",
-              "origin": "naver",
-              "title": "안계명 경기도의원, 평택호 수질개선사업 점검"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T07:58:00+09:00",
-          "ts": 1797029880.0,
-          "group": "gg_council",
-          "group_label": "경기도의회(문체·미래위·예산)"
-        },
-        {
           "title": "박은경 경기도의원, 경기형 직업교육 모델 구축 제안",
           "url": "http://www.breaknews.com/1259274",
           "snippet": "경기도의회 박은경 의원이 지역과 산업이 함께하는 지속가능한 경기형 직업교육 모델 구축을 제안했다. 박은경 의원은 11일 제395회 정례회 제6차 본회의 5분...",
@@ -918,6 +900,25 @@
           "ts": 1797029880.0,
           "group": "gg_council",
           "group_label": "경기도의회(문체·미래위·예산)"
+        },
+        {
+          "title": "안계명 경기도의원, 평택호 수질개선사업 점검",
+          "url": "http://www.breaknews.com/1259275",
+          "snippet": "경기도의회 안계명 의원이 평택호 유역 수질개선사업과 평택시 공공하수도 정비사업의 추진 현황을 점검했다. 안계명 의원은 11일 행정사무감사에서 지적한...",
+          "source": "breaknews.com",
+          "sources": [
+            {
+              "name": "breaknews.com",
+              "url": "http://www.breaknews.com/1259275",
+              "origin": "naver",
+              "title": "안계명 경기도의원, 평택호 수질개선사업 점검"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-12T07:58:00+09:00",
+          "ts": 1797029880.0,
+          "group": "gg_council",
+          "group_label": "경기도의회(문체·미래위·예산)"
         }
       ]
     },
@@ -927,7 +928,7 @@
       "priority": 4,
       "page": "main",
       "preview": null,
-      "count": 5,
+      "count": 4,
       "items": [
         {
           "title": "경기북부 대표 캐릭터, 양주 장흥관광지서 교외선 관광홍보",
@@ -972,16 +973,16 @@
               "title": "경기북부 캐릭터 6종, 교외선 타고 관광홍보 나서"
             },
             {
-              "name": "내외뉴스통신",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UalpZQnN4R0JkeGtpZUFVbGVGcDNTZzRFMGFVMjY3Q3R2Qk9NY0hXR08tbXhXX0JmVGlCaVdWM3Rnb2o3bHZkWEtuc0t4OFFzV3BGdlhkOUVTaHhfUGVJLTVxVUY3emZpWFdpQ9IBcEFVX3lxTE9mM0EtZXFhTzRubkxyTml0cXYxWTZUU3RGb1lCdk9WSGRzSFFaSXdwekxKX2tRendhY01lMzROMmx3MjlQLWp2RThfc2JzdkhMc1hXZzgzdWRielVIUHUyazMwS3JoS1lYdkMtend6c1U?oc=5",
-              "origin": "google",
-              "title": "양주시, 경기북부 대표 캐릭터 6종과 교외선 관광홍보 나서"
-            },
-            {
               "name": "브릿지경제",
               "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DWnFrYnJYQzFXZVhmNktQaW8wcUlIUVBSdHNmbG9SQi1mT1IwYzR2X180cmRzYkZETloza1I0UEY4eko2N29qZWxmZUJBSlZwLWtIUDBFbHlkQQ?oc=5",
               "origin": "google",
               "title": "양주시, 지자체·코레일 캐릭터 6종 총출동…교외선·장흥관광지 공동 홍보 시동"
+            },
+            {
+              "name": "내외뉴스통신",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UalpZQnN4R0JkeGtpZUFVbGVGcDNTZzRFMGFVMjY3Q3R2Qk9NY0hXR08tbXhXX0JmVGlCaVdWM3Rnb2o3bHZkWEtuc0t4OFFzV3BGdlhkOUVTaHhfUGVJLTVxVUY3emZpWFdpQ9IBcEFVX3lxTE9mM0EtZXFhTzRubkxyTml0cXYxWTZUU3RGb1lCdk9WSGRzSFFaSXdwekxKX2tRendhY01lMzROMmx3MjlQLWp2RThfc2JzdkhMc1hXZzgzdWRielVIUHUyazMwS3JoS1lYdkMtend6c1U?oc=5",
+              "origin": "google",
+              "title": "양주시, 경기북부 대표 캐릭터 6종과 교외선 관광홍보 나서"
             },
             {
               "name": "경기도정신문",
@@ -1062,6 +1063,12 @@
               "title": "양주시, 경기북부 대표 캐릭터 한자리에… 교외선 관광홍보 나서"
             },
             {
+              "name": "문화저널21",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iM0JFaDA5RDR5ZE1RSXpGN21jSVg1UjhpR1ozV3NLUUV3MWJWR0ppeTZsY1VCWS10Ulp5eUw3MDhyNGZJVE16NnI3VHJRVzY1Y0NzUFM5b3c1SFE2ZTRxNXVJMlBNRG8?oc=5",
+              "origin": "google",
+              "title": "경기북부 캐릭터 장흥에 다 모였다"
+            },
+            {
               "name": "인사이트코리아",
               "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBXzdtakp3LV85YjdCYzZxOEQ1anNLeVYzOUVWS3NmVm5kamotX2lJZGFuZzBRcFpOdDRHa2I2XzcyLVEzQkxBXzBJS2RaOHZuc3hQVWJHY1puMEhvWnJWMmRVVlY5emhWQ1FrZHBJN2F0dHk4bWUw0gF3QVVfeXFMUEFfN21qSnctXzliN0JjNnE4RDVqc0t5VjM5RVZLc2ZWbmRqai1faUlkYW5nMFFwWk50NEdrYjZfNzItUTNCTEFfMElLZFo4dm5zeFBVYkdjWm4wSG9aclYyZFVWVjl6aFZDUWtkcEk3YXR0eThtZTA?oc=5",
               "origin": "google",
@@ -1086,7 +1093,7 @@
               "title": "포천시 '포우리', 경기북부 대표 캐릭터들과 관광홍보 나서"
             }
           ],
-          "source_count": 25,
+          "source_count": 26,
           "published": "2026-12-13T09:35:53+09:00",
           "ts": 1797122153.0,
           "group": "province",
@@ -1166,25 +1173,6 @@
           "ts": 1797038040.0,
           "group": "province",
           "group_label": "경기도(콘텐츠 관련)"
-        },
-        {
-          "title": "경기북부 캐릭터 장흥에 다 모였다",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iM0JFaDA5RDR5ZE1RSXpGN21jSVg1UjhpR1ozV3NLUUV3MWJWR0ppeTZsY1VCWS10Ulp5eUw3MDhyNGZJVE16NnI3VHJRVzY1Y0NzUFM5b3c1SFE2ZTRxNXVJMlBNRG8?oc=5",
-          "snippet": "",
-          "source": "문화저널21",
-          "sources": [
-            {
-              "name": "문화저널21",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iM0JFaDA5RDR5ZE1RSXpGN21jSVg1UjhpR1ozV3NLUUV3MWJWR0ppeTZsY1VCWS10Ulp5eUw3MDhyNGZJVE16NnI3VHJRVzY1Y0NzUFM5b3c1SFE2ZTRxNXVJMlBNRG8?oc=5",
-              "origin": "google",
-              "title": "경기북부 캐릭터 장흥에 다 모였다"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T14:44:38+09:00",
-          "ts": 1797054278.0,
-          "group": "province",
-          "group_label": "경기도(콘텐츠 관련)"
         }
       ]
     },
@@ -1207,6 +1195,12 @@
               "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55XzJFS1owZDNKYUZMZFJEZWhhN1d4Sjl4bC1NWGc1MlpGbXQyS2lLTjhyNWxIaW5JdTNObm5vNldmYnNyT1pQMUJCQnhJUVlZYlJmZThpRmY3djBsNTJfS0Znbl9aY25wRnc?oc=5",
               "origin": "google",
               "title": "경기도사회적경제원, 3년 연속 지역사회공헌 인정기관 선정"
+            },
+            {
+              "name": "경기종합뉴스",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YZncwRHVSVllyTjF1YkNGR2RvOVV2WUp4SklSYW5rUXhoQXJMQ1BtLWhMRXpTTVd0N0pmQUM5VWNMbmZVY0U3RUJXMUtKMHduYVo3b1JzcDRhbzJQVnNETzJwblFveU1YYk9PNHUtMF9YM3Az?oc=5",
+              "origin": "google",
+              "title": "경기도사회적경제원, 3년 연속 지역사회공헌인정 기관 선정"
             },
             {
               "name": "뉴스타운",
@@ -1285,12 +1279,6 @@
               "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmVU5fY1dPRjVTaVdzdGRkUW5vV2hJZzB5dnJIRWtKb0UyTS1xWnFqd0ZTN3VIeHhmaW9iVGxHazdfVkxqeWV6ZGlmWUVsaTdlZ09GNWdYd1BTTC1u?oc=5",
               "origin": "google",
               "title": "경기도사회적경제원, 3년 연속 지역사회공헌 인정기관 선정 'A+' 획득"
-            },
-            {
-              "name": "경기종합뉴스",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YZncwRHVSVllyTjF1YkNGR2RvOVV2WUp4SklSYW5rUXhoQXJMQ1BtLWhMRXpTTVd0N0pmQUM5VWNMbmZVY0U3RUJXMUtKMHduYVo3b1JzcDRhbzJQVnNETzJwblFveU1YYk9PNHUtMF9YM3Az?oc=5",
-              "origin": "google",
-              "title": "경기도사회적경제원, 3년 연속 지역사회공헌인정 기관 선정"
             },
             {
               "name": "국민기자뉴스",
@@ -2233,7 +2221,7 @@
       "priority": 11,
       "page": "trends",
       "preview": 3,
-      "count": 455,
+      "count": 459,
       "items": [
         {
           "title": "테스터훈·문호준·팡이요·소니쇼, '메이플스토리 월드' AI 창작 기능 '...",
@@ -2423,6 +2411,127 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "SKT '초개인화' AI 추천 기술, 국제학회 잇딴 인정",
+          "url": "https://www.fnnews.com/news/202612131331487893",
+          "snippet": "기존에는 고객의 서비스 이용 이력이 없으면 취향을 파악하는 데 한계가 있었지만, 이 기술은 여러 AI 에이전트가 협업해 고객의 상품 선호를 예측하고 이를 토대로 가상의 학습 데이터를 생성할 수 있다....",
+          "source": "파이낸셜뉴스",
+          "sources": [
+            {
+              "name": "파이낸셜뉴스",
+              "url": "https://www.fnnews.com/news/202612131331487893",
+              "origin": "naver",
+              "title": "SKT '초개인화' AI 추천 기술, 국제학회 잇딴 인정"
+            },
+            {
+              "name": "koreaittimes.com",
+              "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160078",
+              "origin": "naver",
+              "title": "SKT, 글로벌 AI 학회서 추천 기술 잇단 성과… 초개인화 경쟁력 강화"
+            },
+            {
+              "name": "newsinside.kr",
+              "url": "https://www.newsinside.kr/news/articleView.html?idxno=5070444",
+              "origin": "naver",
+              "title": "SKT, 세계적 AI 학회서 추천 기술 인정…구매 전환율 50% 이상 향상"
+            },
+            {
+              "name": "delighti.co.kr",
+              "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126697",
+              "origin": "naver",
+              "title": "SKT, 세계 3대 AI 학회 등 국제학회 4곳서 추천 기술 인정"
+            },
+            {
+              "name": "mbnmoney.mbn.co.kr",
+              "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005982760",
+              "origin": "naver",
+              "title": "SKT, 초개인화 AI 추천 기술 국제학회서 잇단 채택"
+            },
+            {
+              "name": "nextdaily.co.kr",
+              "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255961",
+              "origin": "naver",
+              "title": "SKT, 초개인화 AI 추천 기술 올해 국제 AI 학회 4곳서 성과"
+            },
+            {
+              "name": "asiatime.co.kr",
+              "url": "https://www.asiatime.co.kr/article/20261213500030",
+              "origin": "naver",
+              "title": "SKT, AI 추천 기술 세계 학회서 잇단 성과…초개인화 경쟁력 입증"
+            },
+            {
+              "name": "매일경제",
+              "url": "https://www.mk.co.kr/article/12232794",
+              "origin": "naver",
+              "title": "SKT 초개인화 AI, 국제학회 잇단 채택"
+            },
+            {
+              "name": "it-b.co.kr",
+              "url": "https://www.it-b.co.kr/news/articleView.html?idxno=91106",
+              "origin": "naver",
+              "title": "SKT, 글로벌 AI 학회서 잇따라 초개인화 AI 추천 기술 논문 채택"
+            },
+            {
+              "name": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213014800017?input=1195m",
+              "origin": "naver",
+              "title": "SKT '초개인화' AI 추천 기술, 국제학회서 잇단 성과"
+            },
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/it-science/cc-newmedia/6384915",
+              "origin": "naver",
+              "title": "SKT, 세계적 AI 학회서 논문 채택…초개인화 AI 추천 기술 인정"
+            },
+            {
+              "name": "ziksir.com",
+              "url": "https://www.ziksir.com/news/articleView.html?idxno=156764",
+              "origin": "naver",
+              "title": "SKT, AI 추천 기술 논문 2건 국제학회 채택…구매 전환율 50% 이상 향상"
+            },
+            {
+              "name": "etoday.co.kr",
+              "url": "https://www.etoday.co.kr/news/view/2660099",
+              "origin": "naver",
+              "title": "이용 이력 적어도 맞춤 추천…SKT, 국제 AI 학회서 기술력 인정"
+            },
+            {
+              "name": "뉴시스",
+              "url": "https://www.newsis.com/view/NISX20261213_0003906600",
+              "origin": "naver",
+              "title": "이용 이력 없어도 맞춤 추천…SKT, 국제 AI 학회 논문 발표"
+            },
+            {
+              "name": "viva100.com",
+              "url": "https://www.viva100.com/article/20261213500059",
+              "origin": "naver",
+              "title": "[통신업계 소식] SKT, 세계적 AI 학회서 성과⋯ “초개인화 AI 추천 기술..."
+            },
+            {
+              "name": "itdaily.kr",
+              "url": "https://www.itdaily.kr/news/articleView.html?idxno=243641",
+              "origin": "naver",
+              "title": "SKT, 세계적 AI 학회서 잇단 연구 성과…초개인화 추천 기술 경쟁력 입증"
+            },
+            {
+              "name": "econonews.co.kr",
+              "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448573",
+              "origin": "naver",
+              "title": "SKT, 초개인화 AI 추천 기술 논문 국제학회 잇따라 채택"
+            },
+            {
+              "name": "popcornnews.net",
+              "url": "http://www.popcornnews.net/news/articleView.html?idxno=143868",
+              "origin": "naver",
+              "title": "\"이용 이력 적은 서비스도 정밀 추천\"… SKT AI 논문, 국제 학회 잇단 채..."
+            }
+          ],
+          "source_count": 18,
+          "published": "2026-12-13T13:35:00+09:00",
+          "ts": 1797136500.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "SK하이닉스, 'GSA 어워즈' 아시아 태평양 부문 2년 연속 수상",
           "url": "https://www.nocutnews.co.kr/news/6620875?utm_source=naver&utm_medium=article&utm_campaign=20261213130049",
           "snippet": "SK하이닉스는 '풀 스택 AI 메모리 크리에이터' 비전을 바탕으로 올해 AI 메모리 전반의 경쟁력을 높이는 데 힘써 왔다. 미래 AI 메모리 시장을 개척하기 위한 기술 개발과 글로벌 협력을 위한 노력도 이어가고 있다....",
@@ -2489,6 +2598,12 @@
               "title": "SK하이닉스, 美 'GSA 어워즈' 2년 연속 수상… HBM4·분기 매출 100조원 돌..."
             },
             {
+              "name": "Korea IT Times",
+              "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oRGdyTWIzMlRUMWN2ZzdMUGlMQm5fdzJXdjJVcEtZcWF5NmFQLTNZXzdmLVJ0QVI2cy1DSzRPcllIN0J3YVVIUU11b0hHTlBFWDdRYUFhc0lGWE1xYkQ4RWdZcG9yUnlmYVF5UVJ4Yw?oc=5",
+              "origin": "google",
+              "title": "SK하이닉스, GSA 어워즈 2년 연속 수상… AI 메모리 리더십 세계가 인정"
+            },
+            {
               "name": "파이낸셜투데이",
               "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KSVhPRVZTOHpkam54YXA5eUVTbWJXR28wZTQ1Y0s0UWdkYTJNSVBYajBWY3dSQ0JPdGdCRThpTGZWRnBPQnFLUUVvN1pHR0gwcC1idjhhOHdCUDQzZmVQdHVnWjVVUWtPdkQ3V1h30gFuQVVfeXFMTkpJWE9FVlM4emRqbnhhcDl5RVNtYldHbzBlNDVjSzRRZ2RhMk1JUFhqMFZjd1JDQk90Z0JFOGlMZlZGcE9CcUtRRW83WkdHSDBwLWJ2OGE4d0JQNDNmZVB0dWdaNVVRa092RDdXWHc?oc=5",
               "origin": "google",
@@ -2519,7 +2634,7 @@
               "title": "SK하이닉스, HBM 넘어 AI 메모리 확장…국제 반도체상 2년 연속 수상"
             }
           ],
-          "source_count": 15,
+          "source_count": 16,
           "published": "2026-12-13T13:01:00+09:00",
           "ts": 1797134460.0,
           "group": "trend_ai",
@@ -2720,97 +2835,6 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "메타 AI 비서 '뮤즈', EU 27개국 앱스토어 1위…출시 사흘 만",
-          "url": "https://www.dailian.co.kr/news/view/1726564/?sc=Naver",
-          "snippet": "메타플랫폼의 개인용 AI 에이전트 '뮤즈'가 유럽연합(EU) 27개국 아이폰 앱스토어 무료 앱 순위에서 모두 1위에 올랐다. 애플 앱스토어에서 뮤즈가 지난 8일 EU 26개국에서 무료 앱 다운로드 순위 1위에 오른 데 이어...",
-          "source": "sateconomy.co.kr",
-          "sources": [
-            {
-              "name": "sateconomy.co.kr",
-              "url": "http://sateconomy.co.kr/news/view/1065579112791233",
-              "origin": "naver",
-              "title": "메타 AI비서 '뮤즈', EU 27개국 아이폰 앱스토어 앱 순위 1위 돌풍"
-            },
-            {
-              "name": "SBS",
-              "url": "https://biz.sbs.co.kr/article_hub/20000352359?division=NAVER",
-              "origin": "naver",
-              "title": "메타 AI 비서 '뮤즈', 유럽 27개국 1위 석권"
-            },
-            {
-              "name": "jnilbo.com",
-              "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000092591",
-              "origin": "naver",
-              "title": "메타 '뮤즈' 돌풍…유럽 27개국 아이폰 앱 다운로드 1위"
-            },
-            {
-              "name": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261212019000009?input=1195m",
-              "origin": "naver",
-              "title": "메타 개인 AI 에이전트 '뮤즈', 유럽 27개국 앱 1위"
-            },
-            {
-              "name": "TV조선",
-              "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/10/2026121090216.html",
-              "origin": "naver",
-              "title": "메타, 개인 AI 에이전트 '뮤즈' 한국 상륙…일상 업무 대신 수행"
-            },
-            {
-              "name": "jasm.co.kr",
-              "url": "https://www.jasm.co.kr/news/view/327959/?sc=Naver",
-              "origin": "naver",
-              "title": "\"안녕하세요, 한국\"…메타, 개인 AI 에이전트 '뮤즈' 상륙"
-            },
-            {
-              "name": "연합뉴스TV",
-              "url": "http://www.yonhapnewstv.co.kr/news/AKR20261210095753Goo",
-              "origin": "naver",
-              "title": "메타, 개인 AI 에이전트 '뮤즈' 한국 상륙…일상 업무 대신 수행"
-            },
-            {
-              "name": "데일리안",
-              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMGxnZXlHc0RDQlJCZW9ITkdtLWJ5T3BrYXBCUFNaVExXOWo0ZU9XdGJUMHRKdF9KNEdPRTFZbUpuNXNVT0xTWkc5YmpOYUxqQlpUcGxPY2xaZE1YS2xieU14Rk1zdC1hN3pjUTRwR0dQU1hnbXY3bmNBa25LazNXeG1VejE5TERNTUcxLXdYZDN1UHdWaXU2SHc3QmZ3bXdBSTJMMmlPODdJY3JQMnJyR2ZNME9mWEtQR1pYQVVYVi1tMlVhcVdoaVhNM3k?oc=5",
-              "origin": "google",
-              "title": "메타 AI 비서 '뮤즈', EU 27개국 앱스토어 1위…출시 사흘 만"
-            },
-            {
-              "name": "서울경제TV",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hN1RETVRocU1pUGc5V1l5SmlfWVpPSGgzaDg2TDRXUXc0NV9iZ2hBTjdfX1NSV1pnbTFzMXZ4UzZXNVNiczFlUFA3dVJqRXFMT2o5NndRbkc0NGR5czZlcnlDUVU?oc=5",
-              "origin": "google",
-              "title": "메타 AI 에이전트 '뮤즈', 출시 사흘 만에 EU 27개국 앱스토어 1위"
-            },
-            {
-              "name": "싱글리스트",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YOVRUbFo1bDE4NEwzZzFiUEZTbnE1S1JYdnlwQjIzNnpmRC1Rcjc5dVRRT1lyVTVZNXpzQVR1RGdFYmF4cmF4eV9sd2hJSnE5MDk5T0xqcnNfeXd5SUg0V2FuYU5vUQ?oc=5",
-              "origin": "google",
-              "title": "메타 AI 에이전트 '뮤즈', EU 27개국 아이폰 무료 앱 1위"
-            },
-            {
-              "name": "데일리바이트",
-              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVVRNOWFEWmZlQVdvRVRza3hqTFZ3Q0tCZFJ3UTc4cTkyd1k1bnpTZkJaaXhkTkIySE15VXNxbjNWRDgzYXMxZ0ktWm85cmljd2hhYTdGeGVrY21JbjNBV1dER1ZNSHA1b0d4ZlpWSkhyclVqZElQQW5GVk9yVE9SS09IVFk3d0hCMUdibHVvckQ2SHc?oc=5",
-              "origin": "google",
-              "title": "메타 AI 에이전트 뮤즈, 유럽 27개국 아이폰 무료 앱 1위"
-            },
-            {
-              "name": "SBS Biz",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41aWRUVDFCOE96TnFYeEs2a0NPaFY0QlNfZm5KRWxOUnNTcDZXLVNHbm9HR1ZGRFlPX05FUVRsRy1CY3I5cVBSY1JCbFgxc1czRGhv0gFYQVVfeXFMUHMwMFNKbHFsNVc1Q3BWa1FzWVItQjNsVG9QQnBqZHRUSHlyckhpVTAtZFdHWTdPVmJZeVQ0MS1kbFlkaHR5M1BDdE9ENlJGTW5CZTVvcW9Seg?oc=5",
-              "origin": "google",
-              "title": "메타 AI 비서 '뮤즈', 유럽 27개국 1위 석권"
-            },
-            {
-              "name": "매드타임스",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GTGQ1Y0Fqa2xIMDNPZE9VanBmNF9QRFVFWUtUTGNFZmhHbTRMMkQ4cUJ6ZnhMalBJY2VBUW1hbHYzem1DeHpmZl9zRWdZNkIxZFdEbHA1bE83X1J6SnV5bFVOQ0xOSVlfS3p6cg?oc=5",
-              "origin": "google",
-              "title": "\"계획부터 실행까지 스스로…일상을 돕는 새로운 AI 경험 제공\" 메타, 개인 AI 에이전트 ‘뮤즈(Muse)’ 국내 정식 출시"
-            }
-          ],
-          "source_count": 13,
-          "published": "2026-12-12T11:45:00+09:00",
-          "ts": 1797043500.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
           "title": "이재용 장녀 이원주, 美 구글 본사 입사 … 글로벌 빅테크서 경력 쌓는...",
           "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/12/2026121250038.html",
           "snippet": "또 인공지능(AI) 산업이 성장하면서 2024년부터는 갤럭시 AI에 구글의 생성형 AI 모델 제미나이를 적용했다. 지난해에는 구글·퀄컴과 공동 개발한 안드로이드 XR 플랫폼을 기반으로 '갤럭시 XR'을 출시했으며, 올해 12월에는...",
@@ -2890,6 +2914,152 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성",
+          "url": "https://www.yna.co.kr/view/AKR20261213029000054?input=1195m",
+          "snippet": "연계해 AI 산업 핵심 거점으로 육성하겠다\"는 구상을 밝혔다. 개별적으로 추진 중인 반도체 생산시설과 AI... 국가 AI 컴퓨팅센터는 대규모 그래픽처리장치(GPU)를 기반으로 초거대 AI 모델의 학습과 추론, 생성형 AI...",
+          "source": "연합뉴스",
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261213029000054?input=1195m",
+              "origin": "naver",
+              "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성"
+            },
+            {
+              "name": "mhns.co.kr",
+              "url": "https://www.mhns.co.kr/news/articleView.html?idxno=772538",
+              "origin": "naver",
+              "title": "전남광주특별시, 반도체·데이터센터·냉각장비 연계 육성"
+            },
+            {
+              "name": "노컷뉴스",
+              "url": "https://www.nocutnews.co.kr/news/6620863?utm_source=naver&utm_medium=article&utm_campaign=20261213112548",
+              "origin": "naver",
+              "title": "전남광주, 반도체부터 냉각장비까지…AI 산업 거점 육성"
+            },
+            {
+              "name": "더팩트",
+              "url": "https://news.tf.co.kr/read/national/2400358.htm",
+              "origin": "naver",
+              "title": "전남광주시 반도체·AI데이터센터·첨단냉각장비 제조…'대한민국 AI산업..."
+            },
+            {
+              "name": "m.thepowernews.co.kr",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBBOXczNDRIZDV2eUhXWmpzcThiMHk4a2h0Yl9ab3pQLVlRRjZkYzM3d1hRQVczMVFNYmJONnVNYXQzR0d3SGdlUk9PR3ZtQXVmQUxrY0NZYmYyM1dYV000SGtteTBnbERlRi1nd01RbkFGaGdzX2tGWXNLYjQ?oc=5",
+              "origin": "google",
+              "title": "전남광주, 반도체 팹 4기 구상에 AI·냉각산업 연계 추진"
+            },
+            {
+              "name": "재경일보",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zSnBXUjNmNzdOVFBSa3pEb01ESjlyWDMyVmJCbF9fWng0NUo2VDhFaTB4T1I0RFZfRmxNMUs0ZnZBbkNMNDJabHZSUQ?oc=5",
+              "origin": "google",
+              "title": "전남광주, 반도체·데이터센터 연계 AI 생태계 육성"
+            },
+            {
+              "name": "매일경제 마켓",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwZXd0ZjVhWC1PeGowZ0syVXNLNkVqQWh3dHU5anJ2MkN5WWtvLXI2WWNxSGRxQllqUjVrNHNoY3huOW1qOWc5YUZWXzNoa2VtT3c?oc=5",
+              "origin": "google",
+              "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성"
+            },
+            {
+              "name": "브레이크뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE11QUFXVDZ5Rldxb2RSR1ZFUFAwdW5YZkZTSXV4eFBxSzNoTm1CcFFkOG9CeGUxc1poTjJfbTlyYVZOQQ?oc=5",
+              "origin": "google",
+              "title": "전남광주, 반도체·데이터센터·냉각설비 집적… ‘AI 풀 패키지’ 핵심 거점 도약"
+            },
+            {
+              "name": "광역행정신문",
+              "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE15TDhIcXZWX3FYOF8yS1hBOXh3UWd5TDUwRlFYYUR5Z1Z5VEVYQ3pxbFBaZm5tM3hEMmJ6Y09OUnlPY2VR?oc=5",
+              "origin": "google",
+              "title": "전남광주, 반도체와 AI데이터센터, 냉각장비 한 권역에 모아 AI산업 거점으로"
+            },
+            {
+              "name": "전남타임스",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ROFptT0hieHlXeXlxYjJLLXZYclFnbDVGaEtiQmV5eDVEWEJJZktGSEtCTmNmNmJPUnZyc3l4ZldKRmVycWQ4c2RIRUlXMWNDMTctclgxSk9hNVNMR0xYTk9fdkVFQQ?oc=5",
+              "origin": "google",
+              "title": "‘AI산업 핵심권역’ 전남광주, 반도체·데이터센터·냉각기술 한곳에..."
+            }
+          ],
+          "source_count": 10,
+          "published": "2026-12-13T12:51:00+09:00",
+          "ts": 1797133860.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "메타 AI 비서 '뮤즈', EU 27개국 앱스토어 1위…출시 사흘 만",
+          "url": "https://www.dailian.co.kr/news/view/1726564/?sc=Naver",
+          "snippet": "메타플랫폼의 개인용 AI 에이전트 '뮤즈'가 유럽연합(EU) 27개국 아이폰 앱스토어 무료 앱 순위에서 모두 1위에 올랐다. 애플 앱스토어에서 뮤즈가 지난 8일 EU 26개국에서 무료 앱 다운로드 순위 1위에 오른 데 이어...",
+          "source": "sateconomy.co.kr",
+          "sources": [
+            {
+              "name": "sateconomy.co.kr",
+              "url": "http://sateconomy.co.kr/news/view/1065579112791233",
+              "origin": "naver",
+              "title": "메타 AI비서 '뮤즈', EU 27개국 아이폰 앱스토어 앱 순위 1위 돌풍"
+            },
+            {
+              "name": "SBS",
+              "url": "https://biz.sbs.co.kr/article_hub/20000352359?division=NAVER",
+              "origin": "naver",
+              "title": "메타 AI 비서 '뮤즈', 유럽 27개국 1위 석권"
+            },
+            {
+              "name": "jnilbo.com",
+              "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000092591",
+              "origin": "naver",
+              "title": "메타 '뮤즈' 돌풍…유럽 27개국 아이폰 앱 다운로드 1위"
+            },
+            {
+              "name": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212019000009?input=1195m",
+              "origin": "naver",
+              "title": "메타 개인 AI 에이전트 '뮤즈', 유럽 27개국 앱 1위"
+            },
+            {
+              "name": "데일리안",
+              "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMGxnZXlHc0RDQlJCZW9ITkdtLWJ5T3BrYXBCUFNaVExXOWo0ZU9XdGJUMHRKdF9KNEdPRTFZbUpuNXNVT0xTWkc5YmpOYUxqQlpUcGxPY2xaZE1YS2xieU14Rk1zdC1hN3pjUTRwR0dQU1hnbXY3bmNBa25LazNXeG1VejE5TERNTUcxLXdYZDN1UHdWaXU2SHc3QmZ3bXdBSTJMMmlPODdJY3JQMnJyR2ZNME9mWEtQR1pYQVVYVi1tMlVhcVdoaVhNM3k?oc=5",
+              "origin": "google",
+              "title": "메타 AI 비서 '뮤즈', EU 27개국 앱스토어 1위…출시 사흘 만"
+            },
+            {
+              "name": "서울경제TV",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hN1RETVRocU1pUGc5V1l5SmlfWVpPSGgzaDg2TDRXUXc0NV9iZ2hBTjdfX1NSV1pnbTFzMXZ4UzZXNVNiczFlUFA3dVJqRXFMT2o5NndRbkc0NGR5czZlcnlDUVU?oc=5",
+              "origin": "google",
+              "title": "메타 AI 에이전트 '뮤즈', 출시 사흘 만에 EU 27개국 앱스토어 1위"
+            },
+            {
+              "name": "싱글리스트",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YOVRUbFo1bDE4NEwzZzFiUEZTbnE1S1JYdnlwQjIzNnpmRC1Rcjc5dVRRT1lyVTVZNXpzQVR1RGdFYmF4cmF4eV9sd2hJSnE5MDk5T0xqcnNfeXd5SUg0V2FuYU5vUQ?oc=5",
+              "origin": "google",
+              "title": "메타 AI 에이전트 '뮤즈', EU 27개국 아이폰 무료 앱 1위"
+            },
+            {
+              "name": "데일리바이트",
+              "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVVRNOWFEWmZlQVdvRVRza3hqTFZ3Q0tCZFJ3UTc4cTkyd1k1bnpTZkJaaXhkTkIySE15VXNxbjNWRDgzYXMxZ0ktWm85cmljd2hhYTdGeGVrY21JbjNBV1dER1ZNSHA1b0d4ZlpWSkhyclVqZElQQW5GVk9yVE9SS09IVFk3d0hCMUdibHVvckQ2SHc?oc=5",
+              "origin": "google",
+              "title": "메타 AI 에이전트 뮤즈, 유럽 27개국 아이폰 무료 앱 1위"
+            },
+            {
+              "name": "SBS Biz",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41aWRUVDFCOE96TnFYeEs2a0NPaFY0QlNfZm5KRWxOUnNTcDZXLVNHbm9HR1ZGRFlPX05FUVRsRy1CY3I5cVBSY1JCbFgxc1czRGhv0gFYQVVfeXFMUHMwMFNKbHFsNVc1Q3BWa1FzWVItQjNsVG9QQnBqZHRUSHlyckhpVTAtZFdHWTdPVmJZeVQ0MS1kbFlkaHR5M1BDdE9ENlJGTW5CZTVvcW9Seg?oc=5",
+              "origin": "google",
+              "title": "메타 AI 비서 '뮤즈', 유럽 27개국 1위 석권"
+            },
+            {
+              "name": "매드타임스",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GTGQ1Y0Fqa2xIMDNPZE9VanBmNF9QRFVFWUtUTGNFZmhHbTRMMkQ4cUJ6ZnhMalBJY2VBUW1hbHYzem1DeHpmZl9zRWdZNkIxZFdEbHA1bE83X1J6SnV5bFVOQ0xOSVlfS3p6cg?oc=5",
+              "origin": "google",
+              "title": "\"계획부터 실행까지 스스로…일상을 돕는 새로운 AI 경험 제공\" 메타, 개인 AI 에이전트 ‘뮤즈(Muse)’ 국내 정식 출시"
+            }
+          ],
+          "source_count": 10,
+          "published": "2026-12-12T11:45:00+09:00",
+          "ts": 1797043500.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "마이크론, 차량용 LPDDR6 샘플 출하…주가 6.6% 반등",
           "url": "https://www.dailian.co.kr/news/view/1726561/?sc=Naver",
           "snippet": "마이크론은 이 제품이 첨단운전자보조시스템(ADAS)과 로보택시, 차량 내 인공지능(AI) 기능은 물론 범용 로봇과 휴머노이드 같은 '피지컬 AI' 시스템의 기반이 될 것이라고 밝혔다. 삼성전자와 SK하이닉스는 이보다...",
@@ -2926,12 +3096,6 @@
               "title": "마이크론, 차량용 저전력 AI용 D램 샘플 출하…주가 6.6% 급등"
             },
             {
-              "name": "gokorea.kr",
-              "url": "https://www.gokorea.kr/news/articleView.html?idxno=889020",
-              "origin": "naver",
-              "title": "마이크론, 차량용 LPDDR6 샘플 출하…주가 6.6%↑"
-            },
-            {
               "name": "글로벌경제신문",
               "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNZTFIX3dZYWtaQWw1Q1JFbzNUN3VRV0FIcWhDeTZYRmM0OVVDQmtGN1hLVW9mS1I3QVBMWHhJeGZNTlBBNGFfTS03ODhJWlhERE41LW5iQm82X1RRR0M3aFJHamJJV25nR2tnbXJ1dUjSAXBBVV95cUxQTWUxSF93WWFrWkFsNUNSRW8zVDd1UVdBSHFoQ3k2WEZjNDlVQ0JrRjdYS1VvZktSN0FQTFh4SXhmTU5QQTRhX00tNzg4SVpYRERONS1uYkJvNl9UUUdDN2hSR2piSVduZ0drZ21ydXVI?oc=5",
               "origin": "google",
@@ -2962,149 +3126,9 @@
               "title": "마이크론, 피지컬 AI용 D램 샘플 출하…주가 6.6%↑"
             }
           ],
-          "source_count": 11,
+          "source_count": 10,
           "published": "2026-12-12T11:36:00+09:00",
           "ts": 1797042960.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "SKT, AI로 고객 취향 읽는다…세계적 학회서 기술력 인정",
-          "url": "https://www.ddaily.co.kr/page/view/2026121312333950355",
-          "snippet": "SK텔레콤은 여러 AI 에이전트가 협업해 고객의 상품 선호도를 예측하고 가상의 학습 데이터를 생성하도록 했다. 여기에 실제 이용 이력도 함께 학습시켜 추천의 정확도를 높였다. 지난해 하반기 내부 AI 마케팅...",
-          "source": "노컷뉴스",
-          "sources": [
-            {
-              "name": "노컷뉴스",
-              "url": "https://www.nocutnews.co.kr/news/6620877?utm_source=naver&utm_medium=article&utm_campaign=20261213130149",
-              "origin": "naver",
-              "title": "SKT, 세계적 AI 학회서 연이어 연구 성과…초개인화 AI 기술"
-            },
-            {
-              "name": "newsinside.kr",
-              "url": "https://www.newsinside.kr/news/articleView.html?idxno=5070444",
-              "origin": "naver",
-              "title": "SKT, 세계적 AI 학회서 추천 기술 인정…구매 전환율 50% 이상 향상"
-            },
-            {
-              "name": "delighti.co.kr",
-              "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126697",
-              "origin": "naver",
-              "title": "SKT, 세계 3대 AI 학회 등 국제학회 4곳서 추천 기술 인정"
-            },
-            {
-              "name": "asiatime.co.kr",
-              "url": "https://www.asiatime.co.kr/article/20261213500030",
-              "origin": "naver",
-              "title": "SKT, AI 추천 기술 세계 학회서 잇단 성과…초개인화 경쟁력 입증"
-            },
-            {
-              "name": "뉴스1",
-              "url": "https://www.news1.kr/it-science/cc-newmedia/6384915",
-              "origin": "naver",
-              "title": "SKT, 세계적 AI 학회서 논문 채택…초개인화 AI 추천 기술 인정"
-            },
-            {
-              "name": "digitaltoday.co.kr",
-              "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722259",
-              "origin": "naver",
-              "title": "SKT, 세계적 AI 학회서 잇단 연구 성과…초개인화 추천 기술 고도화"
-            },
-            {
-              "name": "etoday.co.kr",
-              "url": "https://www.etoday.co.kr/news/view/2660099",
-              "origin": "naver",
-              "title": "이용 이력 적어도 맞춤 추천…SKT, 국제 AI 학회서 기술력 인정"
-            },
-            {
-              "name": "viva100.com",
-              "url": "https://www.viva100.com/article/20261213500059",
-              "origin": "naver",
-              "title": "[통신업계 소식] SKT, 세계적 AI 학회서 성과⋯ “초개인화 AI 추천 기술..."
-            },
-            {
-              "name": "itdaily.kr",
-              "url": "https://www.itdaily.kr/news/articleView.html?idxno=243641",
-              "origin": "naver",
-              "title": "SKT, 세계적 AI 학회서 잇단 연구 성과…초개인화 추천 기술 경쟁력 입증"
-            },
-            {
-              "name": "디지털데일리",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqb3hrcVJzMVBXOVdlNk5VS0prZzFLVHZtTnJ6WUVtWTcwa253bGlFb3U3ZHNGOFV5S3lvaEY0QnVRbGcyOURvLVQxT2I1SFpEOTZraTJJX21GOXhqY3k3QTRHdV8?oc=5",
-              "origin": "google",
-              "title": "SKT, AI로 고객 취향 읽는다…세계적 학회서 기술력 인정"
-            }
-          ],
-          "source_count": 10,
-          "published": "2026-12-13T13:02:00+09:00",
-          "ts": 1797134520.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "SK텔레콤 'AI 추천 논문' 세계적 학회 잇단 채택, 실제 서비스 클릭률도...",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454352",
-          "snippet": "SK텔레콤은 여러 AI 에이전트가 협업해 고객이 다른 서비스에서 선호할 상품을 예측하고 가상의 학습 데이터를 생성하는 방식을 도입했다. 여기에 고객의 실제 이용 이력까지 함께 학습시켜 추천의 신뢰도와...",
-          "source": "businesspost.co.kr",
-          "sources": [
-            {
-              "name": "businesspost.co.kr",
-              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454352",
-              "origin": "naver",
-              "title": "SK텔레콤 'AI 추천 논문' 세계적 학회 잇단 채택, 실제 서비스 클릭률도..."
-            },
-            {
-              "name": "mbnmoney.mbn.co.kr",
-              "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005982760",
-              "origin": "naver",
-              "title": "SKT, 초개인화 AI 추천 기술 국제학회서 잇단 채택"
-            },
-            {
-              "name": "businessplus.kr",
-              "url": "https://www.businessplus.kr/news/articleView.html?idxno=121376",
-              "origin": "naver",
-              "title": "SK텔레콤, AI 추천 기술 2종, 글로벌 학회서 연이어 채택"
-            },
-            {
-              "name": "it-b.co.kr",
-              "url": "https://www.it-b.co.kr/news/articleView.html?idxno=91106",
-              "origin": "naver",
-              "title": "SKT, 글로벌 AI 학회서 잇따라 초개인화 AI 추천 기술 논문 채택"
-            },
-            {
-              "name": "worktoday.co.kr",
-              "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93687",
-              "origin": "naver",
-              "title": "SK텔레콤, 글로벌 AI 학회서 추천 기술 잇단 성과 … 초개인화 서비스 경..."
-            },
-            {
-              "name": "srtimes.kr",
-              "url": "http://www.srtimes.kr/news/articleView.html?idxno=220158",
-              "origin": "naver",
-              "title": "SK텔레콤, AI 추천 기술 국제학회 잇단 채택…고객 맞춤형 서비스 강화"
-            },
-            {
-              "name": "thefairnews.co.kr",
-              "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97448",
-              "origin": "naver",
-              "title": "SK텔레콤, 세계 3대 AI 학회 'NeurIPS'·'CIKM' 잇단 입성…초개인화 추천..."
-            },
-            {
-              "name": "econonews.co.kr",
-              "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448573",
-              "origin": "naver",
-              "title": "SKT, 초개인화 AI 추천 기술 논문 국제학회 잇따라 채택"
-            },
-            {
-              "name": "popcornnews.net",
-              "url": "http://www.popcornnews.net/news/articleView.html?idxno=143868",
-              "origin": "naver",
-              "title": "\"이용 이력 적은 서비스도 정밀 추천\"… SKT AI 논문, 국제 학회 잇단 채..."
-            }
-          ],
-          "source_count": 9,
-          "published": "2026-12-13T11:52:00+09:00",
-          "ts": 1797130320.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -3310,6 +3334,67 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "LG엔솔·NHN클라우드 해킹 비상…메타 '뮤즈' 한국 상륙[뉴스잇(IT)쥬]",
+          "url": "https://www.news1.kr/it-science/general-it/6385013",
+          "snippet": "뮤즈는 이메일 발송부터 쇼핑·예약까지 이용자를 대신해 다양한 업무를 처리하는 AI 에이전트다. 글로벌 시장에서 출시 13일 만에 누적 다운로드 250만 건을 돌파하며 오픈AI 챗GPT의 기록을 제쳤다. 메타가 뮤즈 출시...",
+          "source": "뉴스1",
+          "sources": [
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/it-science/general-it/6385013",
+              "origin": "naver",
+              "title": "LG엔솔·NHN클라우드 해킹 비상…메타 '뮤즈' 한국 상륙[뉴스잇(IT)쥬]"
+            },
+            {
+              "name": "한겨레",
+              "url": "https://www.hani.co.kr/arti/economy/it/1291429.html",
+              "origin": "naver",
+              "title": "메타 ‘뮤즈’ 한국 상륙…인공지능 비서 경쟁 달아오른다"
+            },
+            {
+              "name": "huffingtonpost.kr",
+              "url": "https://www.huffingtonpost.kr/article/262823",
+              "origin": "naver",
+              "title": "메타 AI 에이전트 '뮤즈' 한국 상륙 : 쇼핑 플랫폼·여행업계·공공기관..."
+            },
+            {
+              "name": "TV조선",
+              "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/10/2026121090216.html",
+              "origin": "naver",
+              "title": "메타, 개인 AI 에이전트 '뮤즈' 한국 상륙…일상 업무 대신 수행"
+            },
+            {
+              "name": "jasm.co.kr",
+              "url": "https://www.jasm.co.kr/news/view/327959/?sc=Naver",
+              "origin": "naver",
+              "title": "\"안녕하세요, 한국\"…메타, 개인 AI 에이전트 '뮤즈' 상륙"
+            },
+            {
+              "name": "연합뉴스TV",
+              "url": "http://www.yonhapnewstv.co.kr/news/AKR20261210095753Goo",
+              "origin": "naver",
+              "title": "메타, 개인 AI 에이전트 '뮤즈' 한국 상륙…일상 업무 대신 수행"
+            },
+            {
+              "name": "비즈니스포스트",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03YXViaG1YT3kyc1AxZGFKU043NzFteUloNzUxZ05sWFpYNFl3b3oxRjkyTFdKT1VobndlVC1NQ3JDb1RVZjJJdEdkX2QzS0JxdE1uQUVrNTJRaFJHWm5YQlQ3UlFaNXV3bEdlM1JRX01wT1k?oc=5",
+              "origin": "google",
+              "title": "메타 AI 에이전트 '뮤즈' 어설픈 한국 상륙, 승차권 예매 요청에 \"진행할 수 없게 됐어요\""
+            },
+            {
+              "name": "디지털투데이",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQMTg2XzkxblJQOWxCODFrQXlYVmJESFhjdzY0YWpwYkxISG0yUnhLYUlXdU1hQkVCMkx4RzhpbklsdG54VmV4dDJ1Q2dUV2VBWHhPa1NzeXVHZVF6cmRRVjZmUzg2cFplUW85RlRHbWxJZW8?oc=5",
+              "origin": "google",
+              "title": "메타 '뮤즈' 한국 상륙…AI 에이전트 경쟁 격화"
+            }
+          ],
+          "source_count": 8,
+          "published": "2026-12-13T11:48:00+09:00",
+          "ts": 1797130080.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "'K-해양 AI 산업 거버넌스' 14일 닻 올린다…부산 해양산업 AI 전환 본격...",
           "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436618",
           "snippet": "이번 협의체 발족은 조선·해운·항만물류·수산·해양에너지 등 전통 주력 해양산업 전반에 AI와 피지컬 AI를 이식해 산업 체질을 근본적으로 혁신하기 위해 마련됐다. 그간 개별 기관과 기업별로 분산돼 있던 역량을...",
@@ -3432,61 +3517,6 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성",
-          "url": "https://www.yna.co.kr/view/AKR20261213029000054?input=1195m",
-          "snippet": "연계해 AI 산업 핵심 거점으로 육성하겠다\"는 구상을 밝혔다. 개별적으로 추진 중인 반도체 생산시설과 AI... 국가 AI 컴퓨팅센터는 대규모 그래픽처리장치(GPU)를 기반으로 초거대 AI 모델의 학습과 추론, 생성형 AI...",
-          "source": "연합뉴스",
-          "sources": [
-            {
-              "name": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261213029000054?input=1195m",
-              "origin": "naver",
-              "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성"
-            },
-            {
-              "name": "mhns.co.kr",
-              "url": "https://www.mhns.co.kr/news/articleView.html?idxno=772538",
-              "origin": "naver",
-              "title": "전남광주특별시, 반도체·데이터센터·냉각장비 연계 육성"
-            },
-            {
-              "name": "노컷뉴스",
-              "url": "https://www.nocutnews.co.kr/news/6620863?utm_source=naver&utm_medium=article&utm_campaign=20261213112548",
-              "origin": "naver",
-              "title": "전남광주, 반도체부터 냉각장비까지…AI 산업 거점 육성"
-            },
-            {
-              "name": "더팩트",
-              "url": "https://news.tf.co.kr/read/national/2400358.htm",
-              "origin": "naver",
-              "title": "전남광주시 반도체·AI데이터센터·첨단냉각장비 제조…'대한민국 AI산업..."
-            },
-            {
-              "name": "광역행정신문",
-              "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE15TDhIcXZWX3FYOF8yS1hBOXh3UWd5TDUwRlFYYUR5Z1Z5VEVYQ3pxbFBaZm5tM3hEMmJ6Y09OUnlPY2VR?oc=5",
-              "origin": "google",
-              "title": "전남광주, 반도체와 AI데이터센터, 냉각장비 한 권역에 모아 AI산업 거점으로"
-            },
-            {
-              "name": "브레이크뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE11QUFXVDZ5Rldxb2RSR1ZFUFAwdW5YZkZTSXV4eFBxSzNoTm1CcFFkOG9CeGUxc1poTjJfbTlyYVZOQQ?oc=5",
-              "origin": "google",
-              "title": "전남광주, 반도체·데이터센터·냉각설비 집적… ‘AI 풀 패키지’ 핵심 거점 도약"
-            },
-            {
-              "name": "전남타임스",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ROFptT0hieHlXeXlxYjJLLXZYclFnbDVGaEtiQmV5eDVEWEJJZktGSEtCTmNmNmJPUnZyc3l4ZldKRmVycWQ4c2RIRUlXMWNDMTctclgxSk9hNVNMR0xYTk9fdkVFQQ?oc=5",
-              "origin": "google",
-              "title": "‘AI산업 핵심권역’ 전남광주, 반도체·데이터센터·냉각기술 한곳에..."
-            }
-          ],
-          "source_count": 7,
-          "published": "2026-12-13T12:51:00+09:00",
-          "ts": 1797133860.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
           "title": "내년엔 피지컬 AI가 핵심… 국민성장펀드 40兆 투입한다",
           "url": "https://www.fnnews.com/news/202612101828223079",
           "snippet": "",
@@ -3593,6 +3623,55 @@
           "source_count": 7,
           "published": "2026-12-12T10:31:15+09:00",
           "ts": 1797039075.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "SKT, 세계적 AI 학회서 연이어 연구 성과…초개인화 AI 기술",
+          "url": "https://www.nocutnews.co.kr/news/6620877?utm_source=naver&utm_medium=article&utm_campaign=20261213130149",
+          "snippet": "SKT는 이를 해결하기 위해 여러 AI 에이전트가 협업해 고객이 다른 서비스에서 어떤 상품을 선호할지 예측하고, 이를 바탕으로 가상의 학습 데이터를 생성하도록 했다. 또 AI가 가상의 데이터뿐 아니라 고객의 실제...",
+          "source": "노컷뉴스",
+          "sources": [
+            {
+              "name": "노컷뉴스",
+              "url": "https://www.nocutnews.co.kr/news/6620877?utm_source=naver&utm_medium=article&utm_campaign=20261213130149",
+              "origin": "naver",
+              "title": "SKT, 세계적 AI 학회서 연이어 연구 성과…초개인화 AI 기술"
+            },
+            {
+              "name": "businessplus.kr",
+              "url": "https://www.businessplus.kr/news/articleView.html?idxno=121376",
+              "origin": "naver",
+              "title": "SK텔레콤, AI 추천 기술 2종 글로벌 학회서 연이어 채택"
+            },
+            {
+              "name": "worktoday.co.kr",
+              "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93687",
+              "origin": "naver",
+              "title": "SK텔레콤, 글로벌 AI 학회서 추천 기술 잇단 성과 … 초개인화 서비스 경..."
+            },
+            {
+              "name": "머니투데이",
+              "url": "https://www.mt.co.kr/tech/2026/12/13/2026121309090182738",
+              "origin": "naver",
+              "title": "SKT, 세계적 AI 학회서 잇단 성과…상품 구매 전환율 50% 이상 높여"
+            },
+            {
+              "name": "thefairnews.co.kr",
+              "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97448",
+              "origin": "naver",
+              "title": "SK텔레콤, 세계 3대 AI 학회 'NeurIPS'·'CIKM' 잇단 입성…초개인화 추천..."
+            },
+            {
+              "name": "디지털데일리",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqb3hrcVJzMVBXOVdlNk5VS0prZzFLVHZtTnJ6WUVtWTcwa253bGlFb3U3ZHNGOFV5S3lvaEY0QnVRbGcyOURvLVQxT2I1SFpEOTZraTJJX21GOXhqY3k3QTRHdV8?oc=5",
+              "origin": "google",
+              "title": "SKT, AI로 고객 취향 읽는다…세계적 학회서 기술력 인정"
+            }
+          ],
+          "source_count": 6,
+          "published": "2026-12-13T13:02:00+09:00",
+          "ts": 1797134520.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -3793,88 +3872,45 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "LG엔솔·NHN클라우드 해킹 비상…메타 '뮤즈' 한국 상륙[뉴스잇(IT)쥬]",
-          "url": "https://www.news1.kr/it-science/general-it/6385013",
-          "snippet": "뮤즈는 이메일 발송부터 쇼핑·예약까지 이용자를 대신해 다양한 업무를 처리하는 AI 에이전트다. 글로벌 시장에서 출시 13일 만에 누적 다운로드 250만 건을 돌파하며 오픈AI 챗GPT의 기록을 제쳤다. 메타가 뮤즈 출시...",
-          "source": "뉴스1",
+          "title": "오픈AI, 연내 AI 기기 출시 무산...\"애플 방해로 공급망 차질\" 주장",
+          "url": "https://www.livebiz.today/news/articleView.html?idxno=207548",
+          "snippet": "일각에서는 이번 기기가 오픈AI의 첫 하드웨어인 만큼 경험 부족 때문에 개발 일정이 늦어지고 있을 가능성과 에 에이전트 기능 관련 요금제 전략을 다듬기 위한 구상 때문에 출시가 지연되는 것일 수 있다는 해석도...",
+          "source": "livebiz.today",
           "sources": [
             {
-              "name": "뉴스1",
-              "url": "https://www.news1.kr/it-science/general-it/6385013",
+              "name": "livebiz.today",
+              "url": "https://www.livebiz.today/news/articleView.html?idxno=207548",
               "origin": "naver",
-              "title": "LG엔솔·NHN클라우드 해킹 비상…메타 '뮤즈' 한국 상륙[뉴스잇(IT)쥬]"
+              "title": "오픈AI, 연내 AI 기기 출시 무산...\"애플 방해로 공급망 차질\" 주장"
             },
             {
-              "name": "한겨레",
-              "url": "https://www.hani.co.kr/arti/economy/it/1291429.html",
-              "origin": "naver",
-              "title": "메타 ‘뮤즈’ 한국 상륙…인공지능 비서 경쟁 달아오른다"
-            },
-            {
-              "name": "huffingtonpost.kr",
-              "url": "https://www.huffingtonpost.kr/article/262823",
-              "origin": "naver",
-              "title": "메타 AI 에이전트 '뮤즈' 한국 상륙 : 쇼핑 플랫폼·여행업계·공공기관..."
-            },
-            {
-              "name": "비즈니스포스트",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03YXViaG1YT3kyc1AxZGFKU043NzFteUloNzUxZ05sWFpYNFl3b3oxRjkyTFdKT1VobndlVC1NQ3JDb1RVZjJJdEdkX2QzS0JxdE1uQUVrNTJRaFJHWm5YQlQ3UlFaNXV3bEdlM1JRX01wT1k?oc=5",
+              "name": "AI타임스",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBleTZWc0pOdEh0alFQdXRCckIwOFM4R2dJMWI5MjJMY0xXYnJreC1PYTlURmdPV09OTUV3Q3c4MUcyR2ZNZGRCc3FxZHI1TFlSRndBb2gtX0VZNUhuZ1ZqdDlxeUtvYlJobHc?oc=5",
               "origin": "google",
-              "title": "메타 AI 에이전트 '뮤즈' 어설픈 한국 상륙, 승차권 예매 요청에 \"진행할 수 없게 됐어요\""
+              "title": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원"
             },
             {
-              "name": "디지털투데이",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQMTg2XzkxblJQOWxCODFrQXlYVmJESFhjdzY0YWpwYkxISG0yUnhLYUlXdU1hQkVCMkx4RzhpbklsdG54VmV4dDJ1Q2dUV2VBWHhPa1NzeXVHZVF6cmRRVjZmUzg2cFplUW85RlRHbWxJZW8?oc=5",
+              "name": "우리경제신문",
+              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9adUhzWE5VWkpxREZoZjVPWEhNU2FSYUlTYjloQlU0elBTbmNqMDZRRmlLMFFJQTY5V21zOC1nRy05OHRsUW5PeFFIdGFJUmszaE9FMWdnLWc?oc=5",
               "origin": "google",
-              "title": "메타 '뮤즈' 한국 상륙…AI 에이전트 경쟁 격화"
+              "title": "오픈AI, 중국 본토에 첫 자회사 설립…AI 기기 공급망 확보 나서"
+            },
+            {
+              "name": "Vietnam.vn",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeExZU2Y5UFAzTVdhTDJabW1uellWU2h6aW1pWHZfVkRKN3NuVjNBaXNsSWlVVDF3dnBHWEUyOGdCeUd6NUpPTG1WWWhTaGs1V255V1RqVXpqU3hWejdRQ1QtY1BLSzFmaDRZT0xYOUhTMG5FVnlqcmRQUDk4UENqSmhQZXM?oc=5",
+              "origin": "google",
+              "title": "OpenAI가 중국에 첫 번째 자회사를 설립했습니다."
+            },
+            {
+              "name": "IDNFinancials",
+              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRXpIeEwxRGtFSVM0Q1N0dzFIaHhTYnVvekpESmYyQy1rTFJJZlRSZjUtR3MtbmFsZXYyUVZHZEgtTkNKRDdka3JlRmtGb0dPNzFoLU9QeWtsbmUzOTZRU1RvSkw5dmQ2N1d3bE1fQWRGdGp6Rnh1T2NMUThtQktZWXlqam1KcHZ0TFFyaDhXR041NXRibEFhdVJhalNUUzFvNGRCancyNmZRTUV5TkkwX01zSW9BUEJ4NGhIWTZNVkRkNkFENEFQMzhJLUo0TmFreUFON0s2S3FxRzFxTkxuMi0yOXFUNWdjY0E?oc=5",
+              "origin": "google",
+              "title": "OpenAI, 중국 본토에 첫 자회사 설립"
             }
           ],
           "source_count": 5,
-          "published": "2026-12-13T11:48:00+09:00",
-          "ts": 1797130080.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "SKT, 초개인화 AI 추천 기술 올해 국제 AI 학회 4곳서 성과",
-          "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255961",
-          "snippet": "SKT는 여러 AI 에이전트가 협업해 고객이 다른 서비스에서 어떤 상품을 선호할지 예측하고 이를 토대로 가상의 학습 데이터를 만들도록 했고, AI가 가상 데이터와 실제 이용 이력을 함께 학습하게 해 추천의...",
-          "source": "nextdaily.co.kr",
-          "sources": [
-            {
-              "name": "nextdaily.co.kr",
-              "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255961",
-              "origin": "naver",
-              "title": "SKT, 초개인화 AI 추천 기술 올해 국제 AI 학회 4곳서 성과"
-            },
-            {
-              "name": "매일경제",
-              "url": "https://www.mk.co.kr/article/12232794",
-              "origin": "naver",
-              "title": "SKT 초개인화 AI, 국제학회 잇단 채택"
-            },
-            {
-              "name": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261213014800017?input=1195m",
-              "origin": "naver",
-              "title": "SKT '초개인화' AI 추천 기술, 국제학회서 잇단 성과"
-            },
-            {
-              "name": "ziksir.com",
-              "url": "https://www.ziksir.com/news/articleView.html?idxno=156764",
-              "origin": "naver",
-              "title": "SKT, AI 추천 기술 논문 2건 국제학회 채택…구매 전환율 50% 이상 향상"
-            },
-            {
-              "name": "뉴시스",
-              "url": "https://www.newsis.com/view/NISX20261213_0003906600",
-              "origin": "naver",
-              "title": "이용 이력 없어도 맞춤 추천…SKT, 국제 AI 학회 논문 발표"
-            }
-          ],
-          "source_count": 5,
-          "published": "2026-12-13T10:48:00+09:00",
-          "ts": 1797126480.0,
+          "published": "2026-12-13T07:00:00+09:00",
+          "ts": 1797112800.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -3992,43 +4028,6 @@
           "source_count": 4,
           "published": "2026-12-13T09:54:00+09:00",
           "ts": 1797123240.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "오픈AI, 연내 AI 기기 출시 무산...\"애플 방해로 공급망 차질\" 주장",
-          "url": "https://www.livebiz.today/news/articleView.html?idxno=207548",
-          "snippet": "일각에서는 이번 기기가 오픈AI의 첫 하드웨어인 만큼 경험 부족 때문에 개발 일정이 늦어지고 있을 가능성과 에 에이전트 기능 관련 요금제 전략을 다듬기 위한 구상 때문에 출시가 지연되는 것일 수 있다는 해석도...",
-          "source": "livebiz.today",
-          "sources": [
-            {
-              "name": "livebiz.today",
-              "url": "https://www.livebiz.today/news/articleView.html?idxno=207548",
-              "origin": "naver",
-              "title": "오픈AI, 연내 AI 기기 출시 무산...\"애플 방해로 공급망 차질\" 주장"
-            },
-            {
-              "name": "AI타임스",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBleTZWc0pOdEh0alFQdXRCckIwOFM4R2dJMWI5MjJMY0xXYnJreC1PYTlURmdPV09OTUV3Q3c4MUcyR2ZNZGRCc3FxZHI1TFlSRndBb2gtX0VZNUhuZ1ZqdDlxeUtvYlJobHc?oc=5",
-              "origin": "google",
-              "title": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원"
-            },
-            {
-              "name": "우리경제신문",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9adUhzWE5VWkpxREZoZjVPWEhNU2FSYUlTYjloQlU0elBTbmNqMDZRRmlLMFFJQTY5V21zOC1nRy05OHRsUW5PeFFIdGFJUmszaE9FMWdnLWc?oc=5",
-              "origin": "google",
-              "title": "오픈AI, 중국 본토에 첫 자회사 설립…AI 기기 공급망 확보 나서"
-            },
-            {
-              "name": "IDNFinancials",
-              "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRXpIeEwxRGtFSVM0Q1N0dzFIaHhTYnVvekpESmYyQy1rTFJJZlRSZjUtR3MtbmFsZXYyUVZHZEgtTkNKRDdka3JlRmtGb0dPNzFoLU9QeWtsbmUzOTZRU1RvSkw5dmQ2N1d3bE1fQWRGdGp6Rnh1T2NMUThtQktZWXlqam1KcHZ0TFFyaDhXR041NXRibEFhdVJhalNUUzFvNGRCancyNmZRTUV5TkkwX01zSW9BUEJ4NGhIWTZNVkRkNkFENEFQMzhJLUo0TmFreUFON0s2S3FxRzFxTkxuMi0yOXFUNWdjY0E?oc=5",
-              "origin": "google",
-              "title": "OpenAI, 중국 본토에 첫 자회사 설립"
-            }
-          ],
-          "source_count": 4,
-          "published": "2026-12-13T07:00:00+09:00",
-          "ts": 1797112800.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -4181,6 +4180,37 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "조국혁신당 전북도당, 서울대 10개 만들기 전북 공동추진단 구성 제안",
+          "url": "https://www.domin.co.kr/news/articleView.html?idxno=1578664",
+          "snippet": "도당은 \"전북도와 전북대, 여야 국회의원, 산업계·연구기관이 참여하는 '전북대 추가 선정 공동추진단'을 즉각 구성해 기관별 역할을 정하고, 새만금, 피지컬AI 산업과 연계한 실행계획을 보완해 정부에 평가 기준 공개와...",
+          "source": "domin.co.kr",
+          "sources": [
+            {
+              "name": "domin.co.kr",
+              "url": "https://www.domin.co.kr/news/articleView.html?idxno=1578664",
+              "origin": "naver",
+              "title": "조국혁신당 전북도당, 서울대 10개 만들기 전북 공동추진단 구성 제안"
+            },
+            {
+              "name": "중앙일보",
+              "url": "https://www.joongang.co.kr/article/25487039",
+              "origin": "naver",
+              "title": "전북대 “‘서울대 10개 만들기’ 준비 부족이라니”…민주당 전북도당..."
+            },
+            {
+              "name": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261212036100055?input=1195m",
+              "origin": "naver",
+              "title": "전북대, '서울대 10개 만들기' 추가 선정 촉구 서명운동 나선다"
+            }
+          ],
+          "source_count": 3,
+          "published": "2026-12-13T13:30:00+09:00",
+          "ts": 1797136200.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "뮤즈 출시 첫날 관심도 피클 턱밑 추격…무한경쟁 시대",
           "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449333",
           "snippet": "뮤즈는 메타가 지난 9월 미국에서 처음 선보인 개인용 AI 에이전트다. 이용자 요청을 받으면 연결된 앱에서 쇼핑과 예약 등을 대신 처리한다. 메타는 한국 출시와 함께 11번가·무신사·CJ올리브영·요기요·쏘카 등을...",
@@ -4208,37 +4238,6 @@
           "source_count": 3,
           "published": "2026-12-13T13:02:00+09:00",
           "ts": 1797134520.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "'충주씨' TV조선 경영대상 5년 연속 '대상' 수상",
-          "url": "http://www.cctimes.kr/news/articleView.html?idxno=942027",
-          "snippet": "올해 충주씨는 급변하는 홍보환경에 발맞춰 AI기술을 접목한 농산물 홍보영상을 새롭게 선보이며 디지털... 또한 방송인 정준하와의 협업 콘텐츠를 제작해 충주 한우와 쌀을 알리는 등 대중적 인지도를 활용한 마케팅도...",
-          "source": "cctimes.kr",
-          "sources": [
-            {
-              "name": "cctimes.kr",
-              "url": "http://www.cctimes.kr/news/articleView.html?idxno=942027",
-              "origin": "naver",
-              "title": "'충주씨' TV조선 경영대상 5년 연속 '대상' 수상"
-            },
-            {
-              "name": "ggilbo.com",
-              "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199023",
-              "origin": "naver",
-              "title": "충주시 농산물 통합브랜드 '충주씨', 2026 TV조선 경영대상 5년 연속 대..."
-            },
-            {
-              "name": "breaknews.com",
-              "url": "http://www.breaknews.com/1259254",
-              "origin": "naver",
-              "title": "충주시 농산물 통합브랜드 '충주씨', '26 경영대상 수상… 전국 소비자..."
-            }
-          ],
-          "source_count": 3,
-          "published": "2026-12-13T12:54:00+09:00",
-          "ts": 1797134040.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -4274,14 +4273,45 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "500만 명이 만든 AI 축제, 오늘(13일) DDP서 막을 내린다",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6OE1JVjF2NnlDN1FKbGdrUXhQUTZQYTR4d1FVODBPYnVpcmV3cHlxQ1dyeWJlUXJUd1BGV0pkTl90b0puNmlndC1tYXpIUmNSaU9Z?oc=5",
-          "snippet": "",
-          "source": "패트론타임스",
+          "title": "'대한민국 인공지능(AI) 산업 핵심 거점'으로 도약하는 광주특별시",
+          "url": "https://www.fnnews.com/news/202612131129462367",
+          "snippet": "민형배 광주특별시장은 \"AI 산업은 반도체만으로 완성되지 않는다. 반도체를 만들고, 데이터센터에서 AI를... 추론, 생성형 AI 서비스 개발, 첨단 AI 연구 등에 필요한 대규모 연산 자원을 공급하는 역할을 수행하게 된다....",
+          "source": "파이낸셜뉴스",
           "sources": [
             {
-              "name": "패트론타임스",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6OE1JVjF2NnlDN1FKbGdrUXhQUTZQYTR4d1FVODBPYnVpcmV3cHlxQ1dyeWJlUXJUd1BGV0pkTl90b0puNmlndC1tYXpIUmNSaU9Z?oc=5",
+              "name": "파이낸셜뉴스",
+              "url": "https://www.fnnews.com/news/202612131129462367",
+              "origin": "naver",
+              "title": "'대한민국 인공지능(AI) 산업 핵심 거점'으로 도약하는 광주특별시"
+            },
+            {
+              "name": "전자신문",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGWERfVzZuRVJkdHVBMU1vZDV4MndlbFF2TWx3a3F5U0hVWjJ2Vm1xdXBlV0ZKUV8xQlBPZjVsZzRTYVQ2YzhoXzVYc0h4UQ?oc=5",
+              "origin": "google",
+              "title": "반도체 생산·AI데이터센터 운영·첨단냉각장비 제조까지… 전남광주, '대한민국 AI산업 핵심 거점' 도약"
+            },
+            {
+              "name": "더팩트",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGckpOa052V2U2SFdORHdodFRnMDVxV1J4SzdYaGRZVW8zSU9UWWo1WGdJZExzVXhUOGI2LXhLUTd6blNEQTQtaW9QWWNTNTNzMUNmakRKY080U2_SAVZBVV95cUxOOTVESF9OOF9nNDRtRGtUQ25NSUk0UE1YTWp6dmlMUXBfcVJjWFk3c0JCVkMxR1ZpWHh0U3ZYdkZZMU1uUmtpNWdtdVBuWTZVMDI0LU1fQQ?oc=5",
+              "origin": "google",
+              "title": "전남광주시 반도체·AI데이터센터·첨단냉각장비 제조…'대한민국 AI산업 핵심 거점' 도약"
+            }
+          ],
+          "source_count": 3,
+          "published": "2026-12-13T11:57:00+09:00",
+          "ts": 1797130620.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "500만 명이 만든 AI 축제, 오늘(13일) DDP서 막을 내린다",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YcTR6UlNnQ2NxUXB6Y0hVMVptU251SWkxemd5QjNnekNDck1uOXRsSHdLT2ZiLU52cVVieUM2VkhCWWZFR0QtRzQwUFc?oc=5",
+          "snippet": "",
+          "source": "한국IT산업뉴스",
+          "sources": [
+            {
+              "name": "한국IT산업뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YcTR6UlNnQ2NxUXB6Y0hVMVptU251SWkxemd5QjNnekNDck1uOXRsSHdLT2ZiLU52cVVieUM2VkhCWWZFR0QtRzQwUFc?oc=5",
               "origin": "google",
               "title": "500만 명이 만든 AI 축제, 오늘(13일) DDP서 막을 내린다"
             },
@@ -4292,8 +4322,8 @@
               "title": "500만 명이 만든 AI 축제, 오늘(13일) DDP서 막을 내린다"
             },
             {
-              "name": "한국IT산업뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YcTR6UlNnQ2NxUXB6Y0hVMVptU251SWkxemd5QjNnekNDck1uOXRsSHdLT2ZiLU52cVVieUM2VkhCWWZFR0QtRzQwUFc?oc=5",
+              "name": "패트론타임스",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6OE1JVjF2NnlDN1FKbGdrUXhQUTZQYTR4d1FVODBPYnVpcmV3cHlxQ1dyeWJlUXJUd1BGV0pkTl90b0puNmlndC1tYXpIUmNSaU9Z?oc=5",
               "origin": "google",
               "title": "500만 명이 만든 AI 축제, 오늘(13일) DDP서 막을 내린다"
             }
@@ -4565,21 +4595,52 @@
               "title": "AI로 영상 배워 취업까지···춘천 AI-VFX 아카데미 결실"
             },
             {
-              "name": "코리아투데이뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOZ0lfWDNNYzM3bDhSQkJseEpDaV9MeXVhLWgyY1Z5WHBhWFJTTXpKWlhlUUlwV2FQeUhqX254NE9scE1xT05R?oc=5",
-              "origin": "google",
-              "title": "춘천시, AI-VFX 아카데미 수료생 106명 배출…취업 성과 이뤄"
-            },
-            {
               "name": "한국사회복지저널",
               "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JS19uWXp6d2J1d2VGWnNYTUxkWGwwMThlTkhPVndHaGRBbEhib3JIQk14U1IyWmFnNVFxRlZRdkFNTTI0bEhGTmdLNlo2WGhoUnJTWVZObEJWU1lOMXR0c3ZQOGRpT1lWdUFFSw?oc=5",
               "origin": "google",
               "title": "춘천 AI-VFX 아카데미 106명 수료…취업 10여 명 성과"
+            },
+            {
+              "name": "코리아투데이뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOZ0lfWDNNYzM3bDhSQkJseEpDaV9MeXVhLWgyY1Z5WHBhWFJTTXpKWlhlUUlwV2FQeUhqX254NE9scE1xT05R?oc=5",
+              "origin": "google",
+              "title": "춘천시, AI-VFX 아카데미 수료생 106명 배출…취업 성과 이뤄"
             }
           ],
           "source_count": 3,
           "published": "2026-12-12T17:03:00+09:00",
           "ts": 1797062580.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "오픈AI·앤트로픽·메타, '답하는 AI'에서 '일하는 AI'로…글로벌 AI 경쟁...",
+          "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142149",
+          "snippet": "생성형 AI가 정보와 콘텐츠를 만들어내는 기술이었다면 AI 에이전트는 이를 실제 행동과 결과물로 연결하는 기술로 발전하고 있다. AI의 성능 경쟁이 인간의 시간과 업무방식, 일상생활을 변화시키는 실행 능력의...",
+          "source": "e-science.co.kr",
+          "sources": [
+            {
+              "name": "e-science.co.kr",
+              "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142149",
+              "origin": "naver",
+              "title": "오픈AI·앤트로픽·메타, '답하는 AI'에서 '일하는 AI'로…글로벌 AI 경쟁..."
+            },
+            {
+              "name": "한국경제",
+              "url": "https://www.hankyung.com/article/2026121026951",
+              "origin": "naver",
+              "title": "최강 AI 비서 메타 '뮤즈' 상륙…'일하는 AI' 경쟁 격화"
+            },
+            {
+              "name": "인공지능신문",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uNDJBVFNSYWJpdDl5bGdmMVZQUkVZTDhtRTRMMnhmUUdGNTY3Qms3TEdVUkdLTkIydGNxaGIxN2p5dnA4NTdoalJxU1RhRUZ0V0VSR0J0M1F3LTU0UkJ2emIzeHJXMk0?oc=5",
+              "origin": "google",
+              "title": "질문에 답하던 AI에서 스스로 연구하는 AI로…오픈AI, ‘GPT-6.3 아스트라’로 프런티어 AI 경쟁 새 국면"
+            }
+          ],
+          "source_count": 3,
+          "published": "2026-12-12T13:36:00+09:00",
+          "ts": 1797050160.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -4677,33 +4738,27 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "메타 '뮤즈'·앤트로픽 '듀엣' 상륙…AI 에이전트 경쟁 가열",
-          "url": "https://www.news2day.co.kr/article/20261211500141",
-          "snippet": "생성형 AI 이용 확산 속 에이전트 시장도 확대 개인 비서부터 업무 자동화까지 경쟁 영역 다변화 위... 저장한 맛집이나 카페 콘텐츠를 활용해 여행 일정을 구성하고, 다이렉트 메시지(DM)를 확인하거나 답장 초안을...",
-          "source": "뉴스투데이",
+          "title": "함께하는 홍보, 도민에게 더 가까이... 2026년 하반기 경상남도 홍보협...",
+          "url": "https://www.newsgn.com/news/articleView.html?idxno=591617",
+          "snippet": "공동 콘텐츠 제작, 팝업스토어 운영, 영상·이미지 자료 공유 등을 통해 협력 기반을 넓혔다. '올해의 홍보... 이끌어낸 콘텐츠, 광고제 수상작 등 우수사례를 살펴봤다. 아울러 인공지능(AI) 활용 홍보물의 오류와 부적절한...",
+          "source": "newsgn.com",
           "sources": [
             {
-              "name": "뉴스투데이",
-              "url": "https://www.news2day.co.kr/article/20261211500141",
+              "name": "newsgn.com",
+              "url": "https://www.newsgn.com/news/articleView.html?idxno=591617",
               "origin": "naver",
-              "title": "메타 '뮤즈'·앤트로픽 '듀엣' 상륙…AI 에이전트 경쟁 가열"
+              "title": "함께하는 홍보, 도민에게 더 가까이... 2026년 하반기 경상남도 홍보협..."
             },
             {
-              "name": "dizzotv.com",
-              "url": "https://www.dizzotv.com/site/data/html_dir/2026/12/10/2026121080148.html",
+              "name": "newsclaim.co.kr",
+              "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086673",
               "origin": "naver",
-              "title": "메타 AI 에이전트 '뮤즈' 韓 상륙...말 한마디로 쇼핑·여행 준비"
-            },
-            {
-              "name": "천지일보",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jZE9zTDgzS29Ga0tUZEJOcFdjS3hxRnpydmVlcnFSMUJrRnlVcUVvV0FqdU1QLWlMVmhkYmxQb09UR3RpcjFUUTR1Y1hlMGFBV2lETEE1ejlZbHN1MGRWaG5RVlFqenVrOFE?oc=5",
-              "origin": "google",
-              "title": "메타 ‘뮤즈’ 韓 상륙… AI 에이전트 경쟁 불붙어"
+              "title": "경남도 홍보협의회 51개 기관으로 늘어 도민에게 더 가까이"
             }
           ],
-          "source_count": 3,
-          "published": "2026-12-12T07:32:00+09:00",
-          "ts": 1797028320.0,
+          "source_count": 2,
+          "published": "2026-12-13T13:26:00+09:00",
+          "ts": 1797135960.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -4733,6 +4788,31 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "'충주씨' TV조선 경영대상 5년 연속 '대상' 수상",
+          "url": "http://www.cctimes.kr/news/articleView.html?idxno=942027",
+          "snippet": "올해 충주씨는 급변하는 홍보환경에 발맞춰 AI기술을 접목한 농산물 홍보영상을 새롭게 선보이며 디지털... 또한 방송인 정준하와의 협업 콘텐츠를 제작해 충주 한우와 쌀을 알리는 등 대중적 인지도를 활용한 마케팅도...",
+          "source": "cctimes.kr",
+          "sources": [
+            {
+              "name": "cctimes.kr",
+              "url": "http://www.cctimes.kr/news/articleView.html?idxno=942027",
+              "origin": "naver",
+              "title": "'충주씨' TV조선 경영대상 5년 연속 '대상' 수상"
+            },
+            {
+              "name": "breaknews.com",
+              "url": "http://www.breaknews.com/1259254",
+              "origin": "naver",
+              "title": "충주시 농산물 통합브랜드 '충주씨', '26 경영대상 수상… 전국 소비자..."
+            }
+          ],
+          "source_count": 2,
+          "published": "2026-12-13T12:54:00+09:00",
+          "ts": 1797134040.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "제주4·3 기록물, 서울서 올해 마지막 순회전시",
           "url": "https://www.newsjeju.net/news/articleView.html?idxno=429739",
           "snippet": "전시는 기록물과 문학, 영상 등 다양한 콘텐츠를 통해 제주4·3의 역사와 희생자 및 유족들의 삶을 다각도로... 소재로 제작된 인공지능(AI) 활용 영상도 함께 선보인다. 전시장에는 제주4·3의 상징인 동백나무를 활용해...",
@@ -4758,52 +4838,27 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "데이터 없어도, 넘쳐도 맞춘다…SKT 추천 AI 구매전환 50% 높였다",
-          "url": "https://www.goodkyung.com/news/articleView.html?idxno=294429",
-          "snippet": "여러 AI 에이전트가 협업해 예측값을 만들고, 이를 가상 학습 데이터로 바꿔 추천 모델을 훈련시킨다. 모델은 가상 데이터와 실제 이용 이력을 함께 학습하며, SKT는 이 병행 학습이 추천의 신뢰도와 정확도를...",
-          "source": "굿모닝경기",
+          "title": "SK텔레콤 'AI 추천 논문' 세계적 학회 잇단 채택, 실제 서비스 클릭률도...",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454352",
+          "snippet": "SK텔레콤은 여러 AI 에이전트가 협업해 고객이 다른 서비스에서 선호할 상품을 예측하고 가상의 학습 데이터를 생성하는 방식을 도입했다. 여기에 고객의 실제 이용 이력까지 함께 학습시켜 추천의 신뢰도와...",
+          "source": "businesspost.co.kr",
           "sources": [
             {
-              "name": "굿모닝경기",
-              "url": "https://www.goodkyung.com/news/articleView.html?idxno=294429",
+              "name": "businesspost.co.kr",
+              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454352",
               "origin": "naver",
-              "title": "데이터 없어도, 넘쳐도 맞춘다…SKT 추천 AI 구매전환 50% 높였다"
+              "title": "SK텔레콤 'AI 추천 논문' 세계적 학회 잇단 채택, 실제 서비스 클릭률도..."
             },
             {
-              "name": "머니투데이",
-              "url": "https://www.mt.co.kr/tech/2026/12/13/2026121309090182738",
+              "name": "srtimes.kr",
+              "url": "http://www.srtimes.kr/news/articleView.html?idxno=220158",
               "origin": "naver",
-              "title": "SKT, 세계적 AI 학회서 잇단 성과…상품 구매 전환율 50% 이상 높여"
+              "title": "SK텔레콤, AI 추천 기술 국제학회 잇단 채택…고객 맞춤형 서비스 강화"
             }
           ],
           "source_count": 2,
-          "published": "2026-12-13T12:42:00+09:00",
-          "ts": 1797133320.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "전북대 “‘서울대 10개 만들기’ 준비 부족이라니”…민주당 전북도당...",
-          "url": "https://www.joongang.co.kr/article/25487039",
-          "snippet": "전북대는 현대차의 새만금 9조원 투자와 연계해 인공지능(AI) 데이터센터와 피지컬 AI·그린수소·로봇 등 미래산업 인재 양성 계획을 마련하고 국내외 139개 산·학·연·관 기관과 업무협약을 체결하는 등 충분한 실행...",
-          "source": "중앙일보",
-          "sources": [
-            {
-              "name": "중앙일보",
-              "url": "https://www.joongang.co.kr/article/25487039",
-              "origin": "naver",
-              "title": "전북대 “‘서울대 10개 만들기’ 준비 부족이라니”…민주당 전북도당..."
-            },
-            {
-              "name": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261212036100055?input=1195m",
-              "origin": "naver",
-              "title": "전북대, '서울대 10개 만들기' 추가 선정 촉구 서명운동 나선다"
-            }
-          ],
-          "source_count": 2,
-          "published": "2026-12-13T12:04:00+09:00",
-          "ts": 1797131040.0,
+          "published": "2026-12-13T11:52:00+09:00",
+          "ts": 1797130320.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -4829,31 +4884,6 @@
           "source_count": 2,
           "published": "2026-12-13T11:30:00+09:00",
           "ts": 1797129000.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "반도체 생산·AI데이터센터 운영·첨단냉각장비 제조까지… 전남광주, ...",
-          "url": "https://www.etnews.com/20261213000062",
-          "snippet": "집적하면서 '대한민국 AI 산업의 핵심 거점'으로 도약하고 있다. 13일 전남광주통합특별시에 따르면 광주... AI컴퓨팅센터는 초거대 AI모델의 학습과 추론, 생성형 AI 서비스 개발, 첨단 AI 연구 등에 필요한 대규모 연산...",
-          "source": "전자신문",
-          "sources": [
-            {
-              "name": "전자신문",
-              "url": "https://www.etnews.com/20261213000062",
-              "origin": "naver",
-              "title": "반도체 생산·AI데이터센터 운영·첨단냉각장비 제조까지… 전남광주, ..."
-            },
-            {
-              "name": "더팩트",
-              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGckpOa052V2U2SFdORHdodFRnMDVxV1J4SzdYaGRZVW8zSU9UWWo1WGdJZExzVXhUOGI2LXhLUTd6blNEQTQtaW9QWWNTNTNzMUNmakRKY080U2_SAVZBVV95cUxOOTVESF9OOF9nNDRtRGtUQ25NSUk0UE1YTWp6dmlMUXBfcVJjWFk3c0JCVkMxR1ZpWHh0U3ZYdkZZMU1uUmtpNWdtdVBuWTZVMDI0LU1fQQ?oc=5",
-              "origin": "google",
-              "title": "전남광주시 반도체·AI데이터센터·첨단냉각장비 제조…'대한민국 AI산업 핵심 거점' 도약"
-            }
-          ],
-          "source_count": 2,
-          "published": "2026-12-13T11:29:00+09:00",
-          "ts": 1797128940.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -5029,6 +5059,31 @@
           "source_count": 2,
           "published": "2026-12-13T10:30:00+09:00",
           "ts": 1797125400.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "최태원·신현송 첫 대담…'AI 수요 문제없다' 한목소리",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xQ3Y4WkRpV2lfeVJoSktFa3FFYkQ1N1ZFVmF6VTVVQVNfSEpUWlhodnltSHVEclVwTzF4M3NOY0RqQWZNNXVCOVpvU3JrZ0U2MUxRWDdkZEpSOUV6NHNKd2tYNWJGYzBY?oc=5",
+          "snippet": "",
+          "source": "자본시장뉴스",
+          "sources": [
+            {
+              "name": "자본시장뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xQ3Y4WkRpV2lfeVJoSktFa3FFYkQ1N1ZFVmF6VTVVQVNfSEpUWlhodnltSHVEclVwTzF4M3NOY0RqQWZNNXVCOVpvU3JrZ0U2MUxRWDdkZEpSOUV6NHNKd2tYNWJGYzBY?oc=5",
+              "origin": "google",
+              "title": "최태원·신현송 첫 대담…'AI 수요 문제없다' 한목소리"
+            },
+            {
+              "name": "파이낸스뉴스 I 파이낸스뉴스TV",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNMXlBaUdWRDJubjFBX0lwUW9UemM1MFFQUmFvVFdJcVJDX3IzTE1kNEpDckZZZlM0aU1ZVDJ2RVl4RW1qelVkd0xMS1piUTlZN3pJZE1YblNmRGZGTjV6blQyUDdIUDk4WEHSAW5BVV95cUxNUXJNVUk1RnN0T25JRnpSVlpOU0x4RG44Q3dVRGJLUVd2R0VDQzkxRlEybHRJeGZLdXdvM2ZPZ2g1Xy1yX3I5UUg1aHRCVWlfUnZvSHkyTmhRcDl5cVRtVkNRNmtYUlU4dm1OM182Zw?oc=5",
+              "origin": "google",
+              "title": "신현송·최태원 경제 대담...통화정책 선제 대응과 AI 산업 전망"
+            }
+          ],
+          "source_count": 2,
+          "published": "2026-12-13T09:56:49+09:00",
+          "ts": 1797123409.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -5433,31 +5488,6 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "네이버, 통합 AI 에이전트 버드 출시 임박",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HWGZ6MS1ONnNDb2UtX3JVSVhOSGFsRDYxa3FMbDlkT016ejNHX05EcUxhYnFzSlVmc3VTaUg0NUhoRHpGcHI3ektYYmM4ZVk?oc=5",
-          "snippet": "",
-          "source": "아이보스",
-          "sources": [
-            {
-              "name": "아이보스",
-              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HWGZ6MS1ONnNDb2UtX3JVSVhOSGFsRDYxa3FMbDlkT016ejNHX05EcUxhYnFzSlVmc3VTaUg0NUhoRHpGcHI3ektYYmM4ZVk?oc=5",
-              "origin": "google",
-              "title": "네이버, 통합 AI 에이전트 버드 출시 임박"
-            },
-            {
-              "name": "공감신문",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZdWR6QU9TRU9QTnNtUDZhV3JjSjBfUlh4eXU3bkpOMzg5YTFfbUIyeFp3RkpyVVZZUkQ3ZDNRTU1aNUhhb0dyNjc0ZTN6RnN0cV9selRLX2I5czVtOGdDcmpSMUpNZDhH?oc=5",
-              "origin": "google",
-              "title": "네이버, AI 에이전트 '버드' 연내 출시…'피클·뮤즈'와 맞대결"
-            }
-          ],
-          "source_count": 2,
-          "published": "2026-12-12T22:10:31+09:00",
-          "ts": 1797081031.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
           "title": "마이크론, AI 메모리 시장 영토 확장…데이터센터 넘어 차세대 수요 공략",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PTl9LT0JGd3VDTjBZYkVUajhQNVhENzFoOTVpUkRsQXA0dFBuMDVjaWdxMXN0U3IwTXlPaFcza3NwRzVLMG5JdUU1eVlVZF9UNkYtRlNEenRDU1ktTFB6Ui1PNmlXQQ?oc=5",
           "snippet": "",
@@ -5558,27 +5588,27 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "스타트업 AI 비서 경쟁 격화…키링 다운로드 7배 늘어",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzeDN1WTNTTU85Sm85cFdSVlpYdnc5SFM5SWREaUZYck5nUks5NDJ1aVdQOEhwZm8zWFBSMmFLd3I3WXFuZ3BNNXZEbw?oc=5",
-          "snippet": "",
-          "source": "재경일보",
+          "title": "네이버, AI 에이전트 '버드' 연내 출시…'피클·뮤즈'와 맞대결",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=889051",
+          "snippet": "국내 AI 에이전트 시장에서는 이미 피클과 메타 '뮤즈'가 자리 잡아 경쟁이 뜨겁다. 11일 정보통신(IT) 업계에 따르면 네이버는 연내 공개를 목표로 개발해 온 개인용 AI 에이전트 서비스명을 '버드'로 확정하고 막바지...",
+          "source": "아이보스",
           "sources": [
             {
-              "name": "재경일보",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzeDN1WTNTTU85Sm85cFdSVlpYdnc5SFM5SWREaUZYck5nUks5NDJ1aVdQOEhwZm8zWFBSMmFLd3I3WXFuZ3BNNXZEbw?oc=5",
+              "name": "아이보스",
+              "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HWGZ6MS1ONnNDb2UtX3JVSVhOSGFsRDYxa3FMbDlkT016ejNHX05EcUxhYnFzSlVmc3VTaUg0NUhoRHpGcHI3ektYYmM4ZVk?oc=5",
               "origin": "google",
-              "title": "스타트업 AI 비서 경쟁 격화…키링 다운로드 7배 늘어"
+              "title": "네이버, 통합 AI 에이전트 버드 출시 임박"
             },
             {
-              "name": "한국경제",
-              "url": "https://www.hankyung.com/article/2026121026951",
-              "origin": "naver",
-              "title": "최강 AI 비서 메타 '뮤즈' 상륙…'일하는 AI' 경쟁 격화"
+              "name": "공감신문",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZdWR6QU9TRU9QTnNtUDZhV3JjSjBfUlh4eXU3bkpOMzg5YTFfbUIyeFp3RkpyVVZZUkQ3ZDNRTU1aNUhhb0dyNjc0ZTN6RnN0cV9selRLX2I5czVtOGdDcmpSMUpNZDhH?oc=5",
+              "origin": "google",
+              "title": "네이버, AI 에이전트 '버드' 연내 출시…'피클·뮤즈'와 맞대결"
             }
           ],
           "source_count": 2,
-          "published": "2026-12-12T15:51:43+09:00",
-          "ts": 1797058303.0,
+          "published": "2026-12-12T15:42:00+09:00",
+          "ts": 1797057720.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -5654,56 +5684,6 @@
           "source_count": 2,
           "published": "2026-12-12T14:28:00+09:00",
           "ts": 1797053280.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "최태원 금리 인상 질문에 신현송 \"선제 대응으로 정책 여력 확보\"",
-          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198586",
-          "snippet": "◇ 최태원 \"무궁무진한 수요 계속될 것\"…AI 시대 고용 변화 최 회장은 AI 에이전트 확산에 따른 데이터 처리량 증가를 근거로 메모리 반도체 수요가 지속될 것으로 내다봤다. 최 회장은 \"지난 2분기 AI 에이전트가...",
-          "source": "weekly.hankooki.com",
-          "sources": [
-            {
-              "name": "weekly.hankooki.com",
-              "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198586",
-              "origin": "naver",
-              "title": "최태원 금리 인상 질문에 신현송 \"선제 대응으로 정책 여력 확보\""
-            },
-            {
-              "name": "파이낸스뉴스 I 파이낸스뉴스TV",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNMXlBaUdWRDJubjFBX0lwUW9UemM1MFFQUmFvVFdJcVJDX3IzTE1kNEpDckZZZlM0aU1ZVDJ2RVl4RW1qelVkd0xMS1piUTlZN3pJZE1YblNmRGZGTjV6blQyUDdIUDk4WEHSAW5BVV95cUxNUXJNVUk1RnN0T25JRnpSVlpOU0x4RG44Q3dVRGJLUVd2R0VDQzkxRlEybHRJeGZLdXdvM2ZPZ2g1Xy1yX3I5UUg1aHRCVWlfUnZvSHkyTmhRcDl5cVRtVkNRNmtYUlU4dm1OM182Zw?oc=5",
-              "origin": "google",
-              "title": "신현송·최태원 경제 대담...통화정책 선제 대응과 AI 산업 전망"
-            }
-          ],
-          "source_count": 2,
-          "published": "2026-12-12T13:44:00+09:00",
-          "ts": 1797050640.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "오픈AI·앤트로픽·메타, '답하는 AI'에서 '일하는 AI'로…글로벌 AI 경쟁...",
-          "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142149",
-          "snippet": "생성형 AI가 정보와 콘텐츠를 만들어내는 기술이었다면 AI 에이전트는 이를 실제 행동과 결과물로 연결하는 기술로 발전하고 있다. AI의 성능 경쟁이 인간의 시간과 업무방식, 일상생활을 변화시키는 실행 능력의...",
-          "source": "e-science.co.kr",
-          "sources": [
-            {
-              "name": "e-science.co.kr",
-              "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142149",
-              "origin": "naver",
-              "title": "오픈AI·앤트로픽·메타, '답하는 AI'에서 '일하는 AI'로…글로벌 AI 경쟁..."
-            },
-            {
-              "name": "인공지능신문",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uNDJBVFNSYWJpdDl5bGdmMVZQUkVZTDhtRTRMMnhmUUdGNTY3Qms3TEdVUkdLTkIydGNxaGIxN2p5dnA4NTdoalJxU1RhRUZ0V0VSR0J0M1F3LTU0UkJ2emIzeHJXMk0?oc=5",
-              "origin": "google",
-              "title": "질문에 답하던 AI에서 스스로 연구하는 AI로…오픈AI, ‘GPT-6.3 아스트라’로 프런티어 AI 경쟁 새 국면"
-            }
-          ],
-          "source_count": 2,
-          "published": "2026-12-12T13:36:00+09:00",
-          "ts": 1797050160.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -5809,21 +5789,21 @@
         },
         {
           "title": "전북자치도, 민·관 조류인플루엔자(AI) 대응체계 강화나서",
-          "url": "https://www.domin.co.kr/news/articleView.html?idxno=1578608",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oRXdoTzRHXy1oOGYyUFlaZ25PZTlTWnFnWmJlMkJqdndlMUM5aXNTTi1pbGRrT0o4OHNfMllrS1hOQmI4ZExFZV92RzBZU3ZvaENreDlDdERIajNMb1loeWFZOWtWTWZwZW1J?oc=5",
           "snippet": "고정삼 전북특별자치도 피지컬AI경제부지사가 익산시 만경강 철새도래지 통제초소와 가금 계열화업체인 ㈜하림을 방문해 방역관리 실태를 점검했다. 전북특별자치도는 겨울철 고병원성 조류인플루엔자(AI) 발생 예방을...",
-          "source": "글로벌뉴스통신GNA",
+          "source": "전북도민일보",
           "sources": [
-            {
-              "name": "글로벌뉴스통신GNA",
-              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SWlZVQ29fcTA0VnlZQ0VfekhOYVkwT3cwNGJKT1gwRi1GZVZ3cmFRb0ZiR0t3YnBfLS1rN0h5THdyUjl1Qkx0QkxYVDVIRDVxRDdndGJlSEh6TDR1ZkgzYVdPelpBVzRpYU1JODU5NlM4OW9y?oc=5",
-              "origin": "google",
-              "title": "철새는 막고, 계열사는 책임지고... 전북도, 민·관 AI 대응체계 강화"
-            },
             {
               "name": "전북도민일보",
               "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oRXdoTzRHXy1oOGYyUFlaZ25PZTlTWnFnWmJlMkJqdndlMUM5aXNTTi1pbGRrT0o4OHNfMllrS1hOQmI4ZExFZV92RzBZU3ZvaENreDlDdERIajNMb1loeWFZOWtWTWZwZW1J?oc=5",
               "origin": "google",
               "title": "전북자치도, 민·관 조류인플루엔자(AI) 대응체계 강화나서"
+            },
+            {
+              "name": "글로벌뉴스통신GNA",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SWlZVQ29fcTA0VnlZQ0VfekhOYVkwT3cwNGJKT1gwRi1GZVZ3cmFRb0ZiR0t3YnBfLS1rN0h5THdyUjl1Qkx0QkxYVDVIRDVxRDdndGJlSEh6TDR1ZkgzYVdPelpBVzRpYU1JODU5NlM4OW9y?oc=5",
+              "origin": "google",
+              "title": "철새는 막고, 계열사는 책임지고... 전북도, 민·관 AI 대응체계 강화"
             }
           ],
           "source_count": 2,
@@ -6083,6 +6063,215 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "배재대, 네이버 웹소설 작가 5명 배출",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199088",
+          "snippet": "배재대는 기존 웹소설 창작 교육을 확대해 올해 'AI스토리메이커창작전공'을 신설하고 2027학년도부터 운영할... 콘텐츠의 원천 IP(지식재산)를 창출하는 데서 나아가 인공지능 기술을 활용한 영상화 및 특수영상 제작 등...",
+          "source": "ggilbo.com",
+          "sources": [
+            {
+              "name": "ggilbo.com",
+              "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199088",
+              "origin": "naver",
+              "title": "배재대, 네이버 웹소설 작가 5명 배출"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T13:36:00+09:00",
+          "ts": 1797136560.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "지나, ‘성매매 해명’ 12일 만에 파격 행보 “새로운 시리즈 시작”",
+          "url": "https://www.sportschosun.com/entertainment/2026-12-13/202612130100076390005898",
+          "snippet": "과거 활동 당시와 달라진 모습이 담긴 영상이 화제가 되자 해당 콘텐츠가 AI로 제작된 것이라고 설명하며 현재 자신의 모습과는 차이가 있다고 밝혔다. 특히 지난 1일에는 유튜브 채널 'GRAZY GRACE'에 출연해 약 10년 전...",
+          "source": "sportschosun.com",
+          "sources": [
+            {
+              "name": "sportschosun.com",
+              "url": "https://www.sportschosun.com/entertainment/2026-12-13/202612130100076390005898",
+              "origin": "naver",
+              "title": "지나, ‘성매매 해명’ 12일 만에 파격 행보 “새로운 시리즈 시작”"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T13:36:00+09:00",
+          "ts": 1797136560.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "AI가 데려온 손님, 받을까 말까… 유통업계 엇갈린 생존 전략",
+          "url": "https://www.dt.co.kr/article/12100330?ref=naver",
+          "snippet": "13일 유통업계에 따르면 쿠팡은 지난 4일부터 사전 승인을 받지 않은 외부 AI 에이전트 서비스 접근을 제한하고 있다. 상품 정보 수집과 주문·결제는 물론 단순 접속도 제한 대상이다. 네이버 역시 지난 2일부터 AI 쇼핑...",
+          "source": "디지털타임스",
+          "sources": [
+            {
+              "name": "디지털타임스",
+              "url": "https://www.dt.co.kr/article/12100330?ref=naver",
+              "origin": "naver",
+              "title": "AI가 데려온 손님, 받을까 말까… 유통업계 엇갈린 생존 전략"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T13:33:00+09:00",
+          "ts": 1797136380.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "[단독] 메타 '뮤즈' KTX 예매 된다…코레일 대응 주목",
+          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722261",
+          "snippet": "메타 AI 에이전트 '뮤즈'가 13일 코레일 모바일 웹페이지에 접속해 KTX 승차권을 예매하는 과정. [사진: 뮤즈 앱 갈무리] 메타 AI 에이전트 '뮤즈(Muse)'를 통한 한국철도공사(코레일) KTX 승차권 예매가 가능한 것으로...",
+          "source": "digitaltoday.co.kr",
+          "sources": [
+            {
+              "name": "digitaltoday.co.kr",
+              "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722261",
+              "origin": "naver",
+              "title": "[단독] 메타 '뮤즈' KTX 예매 된다…코레일 대응 주목"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T13:28:00+09:00",
+          "ts": 1797136080.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "섬마을까지 찾아간 AI·디지털 교육… 제주 연인원 7만6881명 참여",
+          "url": "https://www.fnnews.com/news/202612131320540480",
+          "snippet": "제주도는 올해 기존 디지털배움터의 교육 범위를 스마트폰과 무인단말기(키오스크) 사용법에서 생성형 AI... 스마트폰을 이용한 교통·예약 서비스와 보이스피싱 예방법, AI를 활용한 콘텐츠 제작 등 생활 밀착형...",
+          "source": "파이낸셜뉴스",
+          "sources": [
+            {
+              "name": "파이낸셜뉴스",
+              "url": "https://www.fnnews.com/news/202612131320540480",
+              "origin": "naver",
+              "title": "섬마을까지 찾아간 AI·디지털 교육… 제주 연인원 7만6881명 참여"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T13:27:00+09:00",
+          "ts": 1797136020.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "[IT돋보기] 신흥 강자들에 네·카까지⋯'알아서 척척' AI 비서 춘추전국...",
+          "url": "http://www.inews24.com/view/2036720",
+          "snippet": "이용자의 일상 속 각종 업무 처리를 돕는 인공지능(AI) 비서(에이전트) 서비스가 국내외 기업의 새로운 격전지로 떠오르고 있다. 오픈AI, 메타 등이 서비스를 확대한 데 이어 네이버와 카카오의 진입도 예고되면서 시장...",
+          "source": "아이뉴스24",
+          "sources": [
+            {
+              "name": "아이뉴스24",
+              "url": "http://www.inews24.com/view/2036720",
+              "origin": "naver",
+              "title": "[IT돋보기] 신흥 강자들에 네·카까지⋯'알아서 척척' AI 비서 춘추전국..."
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T13:26:00+09:00",
+          "ts": 1797135960.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "[황현희의 눈] AI는 노래하고 인간은 빵을 굽는다",
+          "url": "https://www.sportsworldi.com/newsView/20261213505699",
+          "snippet": "섭외하고, AI를 활용해 화려한 콘텐츠를 만드는 시대다. 그런데 한 아르바이트생이 불판 앞에서 묵묵히 빵을... 언젠가는 음원에도 유기농 농산물처럼 ‘100% 인간 제작’이라는 인증마크가 붙을지 모른다. 사람이 직접...",
+          "source": "sportsworldi.com",
+          "sources": [
+            {
+              "name": "sportsworldi.com",
+              "url": "https://www.sportsworldi.com/newsView/20261213505699",
+              "origin": "naver",
+              "title": "[황현희의 눈] AI는 노래하고 인간은 빵을 굽는다"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T13:24:00+09:00",
+          "ts": 1797135840.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "[르포] 반도체 인재 자라는 환경은…폴리텍 피지컬AI 센터 가보니",
+          "url": "https://www.newspim.com/news/view/20261213000053",
+          "snippet": "센터가 다루는 분야는 지역별로 달라 청주 센터는 AI 반도체 제조 공정 분야의 피지컬 AI 활용 방안에 집중됐다. AI 데이터 수집부터 모델 학습, 로봇·설비 연계, 산업체 기술지원 및 인재 양성으로 이어지는 피지컬 AI...",
+          "source": "뉴스핌",
+          "sources": [
+            {
+              "name": "뉴스핌",
+              "url": "https://www.newspim.com/news/view/20261213000053",
+              "origin": "naver",
+              "title": "[르포] 반도체 인재 자라는 환경은…폴리텍 피지컬AI 센터 가보니"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T13:22:00+09:00",
+          "ts": 1797135720.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "참치캔 기름, 버리지 말고 냄비에 부어보세요… 단 5분이면 감칠맛 폭발...",
+          "url": "https://www.wikitree.co.kr/articles/1181678",
+          "snippet": "기사 이해를 돕기 위해 AI로 제작한 자료 이미지로 실제 모습과 다소 차이가 있을 수 있음.유튜브 채널 '1분요리 뚝딱이형'에는 '통조림 하나만 따세요! 이 국물 맛에 놀라실 겁니다'라는 제목의 영상이 공개됐다....",
+          "source": "wikitree.co.kr",
+          "sources": [
+            {
+              "name": "wikitree.co.kr",
+              "url": "https://www.wikitree.co.kr/articles/1181678",
+              "origin": "naver",
+              "title": "참치캔 기름, 버리지 말고 냄비에 부어보세요… 단 5분이면 감칠맛 폭발..."
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T13:22:00+09:00",
+          "ts": 1797135720.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "확산되는 AI발 사이버 보안 우려, 양자내성암호 전환 빨라진다",
+          "url": "https://kidd.co.kr/news/248468",
+          "snippet": "중장기적으로는 보안 특화 AI 모델의 학습과 보안 에이전트 운영에 필요한 추론 수요도 증가할 것으로 예상된다. 삼성SDS는 오픈AI의 데이브레이크(Daybreak), 구글의 페어윈드(Fairwind), 앤트로픽의 CVP에 참여하며 글로벌...",
+          "source": "kidd.co.kr",
+          "sources": [
+            {
+              "name": "kidd.co.kr",
+              "url": "https://kidd.co.kr/news/248468",
+              "origin": "naver",
+              "title": "확산되는 AI발 사이버 보안 우려, 양자내성암호 전환 빨라진다"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T13:20:00+09:00",
+          "ts": 1797135600.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vMzItQXQyeDVxU0ZXX3YtMGpxbFJnTWdNQ3lHaUR1b1ctSjhTMVlFcTBvbkZJS21uNEI5NTJVWDZ5VGNTV1dmbEgwcy1ISmpjWGtlMVZSLTJzdw?oc=5",
+          "snippet": "",
+          "source": "요즘IT",
+          "sources": [
+            {
+              "name": "요즘IT",
+              "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vMzItQXQyeDVxU0ZXX3YtMGpxbFJnTWdNQ3lHaUR1b1ctSjhTMVlFcTBvbkZJS21uNEI5NTJVWDZ5VGNTV1dmbEgwcy1ISmpjWGtlMVZSLTJzdw?oc=5",
+              "origin": "google",
+              "title": "코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T13:08:33+09:00",
+          "ts": 1797134913.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "월드컵·삼전닉스 다 아니다…올해 구글 검색어 1위는 바로 '이것'",
           "url": "https://www.wikitree.co.kr/articles/1181960",
           "snippet": "관심사까지 국내 이용자들의 다양한 검색 흐름을 보여준다. 특히 AI가 단순한 정보 탐색 도구를 넘어 학습과 업무, 콘텐츠 제작에 활용되는 기술로 확장되면서 검색 서비스의 이용 방식에도 변화가 나타나고 있다.",
@@ -6233,177 +6422,6 @@
           "ts": 1797133320.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "증평, 스마트도시 첫해 '합격점'…남은 퍼즐은 CTX 증평역",
-          "url": "https://www.jbnews.com/news/articleView.html?idxno=1518208",
-          "snippet": "현장에서는 스마트횡단보도·스마트쉼터·지능형 CCTV에 더해 전통시장 야간 순찰 로봇과 산불 감시·조난자 수색용 자율비행 드론 등 피지컬 AI 공공서비스 실증이 진행 중이다. 교통 분야에서는 도안면을 지나는...",
-          "source": "jbnews.com",
-          "sources": [
-            {
-              "name": "jbnews.com",
-              "url": "https://www.jbnews.com/news/articleView.html?idxno=1518208",
-              "origin": "naver",
-              "title": "증평, 스마트도시 첫해 '합격점'…남은 퍼즐은 CTX 증평역"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T12:42:00+09:00",
-          "ts": 1797133320.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "SK하이닉스, ‘GSA 어워즈’ 아·태 최우수 기업 선정..그 의미는?",
-          "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63445",
-          "snippet": "SK하이닉스는 ‘풀 스택 AI 메모리 크리에이터’를 내세워 6세대 HBM4 공급을 본격화하고 HBM4E 12단 샘플의 공급을 본격화했다. 여기에 냉각 요소 ‘ICE’를 녹여 기존보다 열저항을 30% 넘게 낮춘 ‘iHBM’ 기술도...",
-          "source": "dailycar.co.kr",
-          "sources": [
-            {
-              "name": "dailycar.co.kr",
-              "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63445",
-              "origin": "naver",
-              "title": "SK하이닉스, ‘GSA 어워즈’ 아·태 최우수 기업 선정..그 의미는?"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T12:34:00+09:00",
-          "ts": 1797132840.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "휴머노이드 ‘얼굴’까지…삼성·LG의 디스플레이 경쟁",
-          "url": "http://www.newstomato.com/ReadNews.aspx?no=1323948&inflow=N",
-          "snippet": "뉴스토마토 = 이명신 기자 | 피지컬 인공지능(AI)의 확산으로 휴머노이드가 디스플레이 업계의 새로운 수요처로 부상하면서 삼성디스플레이와 LG디스플레이(034220)도 관련 시장 선점에 속도를 내고 있습니다....",
-          "source": "뉴스토마토",
-          "sources": [
-            {
-              "name": "뉴스토마토",
-              "url": "http://www.newstomato.com/ReadNews.aspx?no=1323948&inflow=N",
-              "origin": "naver",
-              "title": "휴머노이드 ‘얼굴’까지…삼성·LG의 디스플레이 경쟁"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T12:32:00+09:00",
-          "ts": 1797132720.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "HitPaw Edimakor, HappyWan 및 Nano Banana 3 모델 추가… VikPea는 AI Agent로 영상 보정 기능 강화",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2TmJPcm4ydUNvbHpjYWhsMTVrd3pJZTBQaloxb0pFd3JuTVY4bUdlaFJqdUhoQkktcmNZbWFKWGx1dXluZGxtZVg3eld0aFM3QjB6LWxHNnltcTlqdThV?oc=5",
-          "snippet": "",
-          "source": "뉴스와이어",
-          "sources": [
-            {
-              "name": "뉴스와이어",
-              "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2TmJPcm4ydUNvbHpjYWhsMTVrd3pJZTBQaloxb0pFd3JuTVY4bUdlaFJqdUhoQkktcmNZbWFKWGx1dXluZGxtZVg3eld0aFM3QjB6LWxHNnltcTlqdThV?oc=5",
-              "origin": "google",
-              "title": "HitPaw Edimakor, HappyWan 및 Nano Banana 3 모델 추가… VikPea는 AI Agent로 영상 보정 기능 강화"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T12:31:50+09:00",
-          "ts": 1797132710.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MdldIS25scXY3SUUzMUMzRDNBclREOGc0anlFT1hRZkJZd3JSSzJGSDNha0taRktadFRVeWF5X2hyREtVM3FFbnNGc0k5cktpb1E4Ti1n?oc=5",
-          "snippet": "",
-          "source": "지디넷코리아",
-          "sources": [
-            {
-              "name": "지디넷코리아",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MdldIS25scXY3SUUzMUMzRDNBclREOGc0anlFT1hRZkJZd3JSSzJGSDNha0taRktadFRVeWF5X2hyREtVM3FFbnNGc0k5cktpb1E4Ti1n?oc=5",
-              "origin": "google",
-              "title": "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T12:23:06+09:00",
-          "ts": 1797132186.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "776명 뽑는데 2390명 몰렸다…첨단산업 인재 요람 된 폴리텍",
-          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111224522480945",
-          "snippet": "폴리텍대학은 정부가 추진하는 반도체ㆍAI 데이터센터ㆍ피지컬AI 등 3대 메가프로젝트를 뒷받침할 기술인력 양성의 최전선에 있다. 135억원을 들여 조성한 청주캠퍼스 반도체인력양성센터에는 실제 반도체...",
-          "source": "dnews.co.kr",
-          "sources": [
-            {
-              "name": "dnews.co.kr",
-              "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111224522480945",
-              "origin": "naver",
-              "title": "776명 뽑는데 2390명 몰렸다…첨단산업 인재 요람 된 폴리텍"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T12:20:00+09:00",
-          "ts": 1797132000.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "소셜앤비즈 윤성임, 국립목포대 'AI활용 6차산업홍보실무' 한학기 수업...",
-          "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=403909",
-          "snippet": "공공기관과 기업, 대학, 도서관, 상공회의소, 농협과 농업기술원·농업기술센터, 교육지원청에서 생성형 AI 활용과 AI 리터러시, AI 인문학, AX·DX 전환 전략, AI 기반 업무혁신, 문서·콘텐츠 자동화, AI 에이전트와 바이브...",
-          "source": "fntoday.co.kr",
-          "sources": [
-            {
-              "name": "fntoday.co.kr",
-              "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=403909",
-              "origin": "naver",
-              "title": "소셜앤비즈 윤성임, 국립목포대 'AI활용 6차산업홍보실무' 한학기 수업..."
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T12:16:00+09:00",
-          "ts": 1797131760.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "사설 ❙ AI 에이전트 시대, 기독교 언론의 생존 전략",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03ako0bklkYVV0azJ1dGtGUGg2YlVVcE80dE9MV3FKSEpkVEFuRUx1RWpGVUY3VDNyMnJQNF9LWnVVeEhJaEJ6ZlRLU2pDOG16UTYyckZxdzgzc3F5dm5UdE5fLUtabHdBdnc?oc=5",
-          "snippet": "",
-          "source": "뉴스앤넷",
-          "sources": [
-            {
-              "name": "뉴스앤넷",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03ako0bklkYVV0azJ1dGtGUGg2YlVVcE80dE9MV3FKSEpkVEFuRUx1RWpGVUY3VDNyMnJQNF9LWnVVeEhJaEJ6ZlRLU2pDOG16UTYyckZxdzgzc3F5dm5UdE5fLUtabHdBdnc?oc=5",
-              "origin": "google",
-              "title": "사설 ❙ AI 에이전트 시대, 기독교 언론의 생존 전략"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T12:12:51+09:00",
-          "ts": 1797131571.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "SKT, 소버린 AI 주도권 강화...'논문 공유·효율화' 확대",
-          "url": "https://www.techm.kr/news/articleView.html?idxno=158297",
-          "snippet": "AI 에이전트 협업으로 가상 데이터를 만들어 실제 데이터 부족해도 고객에게 맞춤형 추천을 제공하는 것이 특징이다. SK텔레콤은 이 기술을 작년 하반기 내부 AI 마케팅 시스템에서 검증했다. 머신러닝 기반 모델...",
-          "source": "techm.kr",
-          "sources": [
-            {
-              "name": "techm.kr",
-              "url": "https://www.techm.kr/news/articleView.html?idxno=158297",
-              "origin": "naver",
-              "title": "SKT, 소버린 AI 주도권 강화...'논문 공유·효율화' 확대"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-13T12:08:00+09:00",
-          "ts": 1797131280.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
         }
       ]
     },
@@ -6487,6 +6505,25 @@
           "source_count": 2,
           "published": "2026-12-12T08:21:00+09:00",
           "ts": 1797031260.0,
+          "group": "trend_content",
+          "group_label": "콘텐츠 · 크리에이터"
+        },
+        {
+          "title": "경남문화예술진흥원, 도내 문화콘텐츠 예비창업자 발굴 '총력'",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmRkMzTVZtQlBOYktPcnAyOVlvT0dnMEhma3NWbl9McUk5SmZyNnB1eVNGTEF6WGtnMFdwZXlVV3JkeW50S1R5Y2M3RXF2VlpjcF9TT2xEMWotNng5WEdteDQ5c2o2cDI0cUJn?oc=5",
+          "snippet": "",
+          "source": "Korearetro",
+          "sources": [
+            {
+              "name": "Korearetro",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmRkMzTVZtQlBOYktPcnAyOVlvT0dnMEhma3NWbl9McUk5SmZyNnB1eVNGTEF6WGtnMFdwZXlVV3JkeW50S1R5Y2M3RXF2VlpjcF9TT2xEMWotNng5WEdteDQ5c2o2cDI0cUJn?oc=5",
+              "origin": "google",
+              "title": "경남문화예술진흥원, 도내 문화콘텐츠 예비창업자 발굴 '총력'"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T13:06:18+09:00",
+          "ts": 1797134778.0,
           "group": "trend_content",
           "group_label": "콘텐츠 · 크리에이터"
         },
@@ -7116,25 +7153,6 @@
           "ts": 1797031200.0,
           "group": "trend_content",
           "group_label": "콘텐츠 · 크리에이터"
-        },
-        {
-          "title": "'천천히 강렬하게' 인물·서사 총정리-송혜교+공유, 재밌게 보는 법",
-          "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=96794",
-          "snippet": "민자와 동구는 음반 산업에 도전하기로 마음먹고, 이 과정에서 노래에 재능을 지닌 김민희(김설현)와 당대... 별도의 웹툰이나 소설 원작이 없는 노희경 작가의 창작극이라는 점도 눈길을 끈다. 22부작이라는 긴 호흡으로...",
-          "source": "mediafine.co.kr",
-          "sources": [
-            {
-              "name": "mediafine.co.kr",
-              "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=96794",
-              "origin": "naver",
-              "title": "'천천히 강렬하게' 인물·서사 총정리-송혜교+공유, 재밌게 보는 법"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T07:10:00+09:00",
-          "ts": 1797027000.0,
-          "group": "trend_content",
-          "group_label": "콘텐츠 · 크리에이터"
         }
       ]
     },
@@ -7144,7 +7162,7 @@
       "priority": 13,
       "page": "trends",
       "preview": 3,
-      "count": 96,
+      "count": 99,
       "items": [
         {
           "title": "넥슨 ‘낙원’ 2027년 3월 글로벌 베타, 엔씨 ‘신더시티’와 폐허 서울...",
@@ -7226,6 +7244,67 @@
           "group_label": "게임 · e스포츠"
         },
         {
+          "title": "GTA6, 2026 TGA '올해의 게임' 등 8관왕 휩쓸었다",
+          "url": "https://www.kado.net/news/articleView.html?idxno=2090885",
+          "snippet": "단일 게임 기준 가장 많은 주요 상인 8관왕 기록이다. GTA 6는 지난달 19일 출시 첫날 전 세계 판매량... 부문별 시상과 신작 공개 외에 게임 음악 공연과 영화·음악계 인사들의 무대 행사 등이 함께 진행된다.",
+          "source": "xportsnews.com",
+          "sources": [
+            {
+              "name": "xportsnews.com",
+              "url": "https://www.xportsnews.com/article/2228102",
+              "origin": "naver",
+              "title": "'GTA6', TGA 2026 올해의 게임 포함 8관왕…'붉은사막'은 커뮤니티 지원..."
+            },
+            {
+              "name": "조선비즈",
+              "url": "https://biz.chosun.com/it-science/ict/2026/12/11/H4DELZC7XNFPFMBAEFKMQUKJ2E/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+              "origin": "naver",
+              "title": "GTA 6, 더게임어워드서 ‘올해의 게임’ 등 8관왕…펄어비스 붉은사막도..."
+            },
+            {
+              "name": "강원도민일보",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOXzlwdS01TUZwY0ZZUjFmdXoySmR6VXZYNmRzLW43dGl3dmdXcEtyb3VSN2VEaGZUVnJuNEtMMmd2d3NaSjVaam8xclU1U2tqME1Pc3B5ZmlTSVJZWmNBNEJtbjQ3SWc?oc=5",
+              "origin": "google",
+              "title": "GTA6, 2026 TGA ‘올해의 게임’ 등 8관왕 휩쓸었다"
+            },
+            {
+              "name": "게임플",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1MUtyZWR2VTNMbXV0T3M1OGhvd3UzVm9ma2JhcGVFd2ZGTHd5YW90U0hCckVmMGpfX0tiVTdnU3dGNDNsVGptREowUnUyeDMwOGN2aHdla3I3azl1S29mYy1JWHAxQVBla3lCMw?oc=5",
+              "origin": "google",
+              "title": "[TGA 2026] 올해의 게임, 역시 GTA6... 8관왕 휩쓸어"
+            },
+            {
+              "name": "재경일보",
+              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPRUU4SFVEMkFOZWZCWFc2MjZXWFFBMzhtQVFuZllndjdpV3BwM0NlcFpDdFpTaU1NU3psbFNyWm9SOUhXZVBkYzM4dw?oc=5",
+              "origin": "google",
+              "title": "TGA 2026 올해의 게임은 ‘GTA VI’…한국 게임 수상 불발"
+            },
+            {
+              "name": "핀포인트뉴스",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tSkhTbXhTWmhTbkVBUkZPQkZ0dEx6ZkZKUmtvTF84d3NXTHh6SnpIOVdyaTVObWhROXN6TUdSc3E2VEc2dkdnNnRFZnZhUDQzX0UtM2ptb3FRZVl1cy1HZlUxVElBZUpKOHY5V3l4ZWt5NmfSAXdBVV95cUxNNUM3dXpCSVBXelVMVE5aNHdZUTlLTmNhNmZab2RaYjZ4a1A3OVU0N09WX2hUSXB5bUk1Ymg4Uk5relhvNEV6aE9JX0tMTDJoTVQ2Q1dWdmtPcUg0QWVjdkpSLTR2cnRpeVg0S3B4aGF2ejk5NmhvNA?oc=5",
+              "origin": "google",
+              "title": "'게임계 오스카' TGA서 'GTA 6' 8관왕…韓 '붉은사막'도 수상 영예"
+            },
+            {
+              "name": "Wotpack.ru",
+              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ01RVUhrT0tpUEtVazRadE5EcllvSW5MVmNhc3Q0RkJQQy0yNXZFNmRBY25xR3l1amVkaE50Q2I4b3E2ak9KVkJwQ1BYekVUZXl1TmFLYmpyNlV1a2VTSEU4aVhHZnlQQ1dSSzFfeVVIeXQwN0txYXVaZHVyei03dGVZMFZObXZr?oc=5",
+              "origin": "google",
+              "title": "더 게임 어워드 2026 — 올해의 게임, 전체 수상작과 트레일러"
+            },
+            {
+              "name": "뉴스아이이에스",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlNkNjSEpNQktYQlJGNFU5eGRLNHVSaEtQVmhtNnA2X0tYRXJXMVVrOHFhSDRxeF94bUJlNGFsRzV6cnhqczhJVWpNUjU4RVBFSno5NGhwMmwxOWItUHdzNGwtbHZRaXl3SXhiT1dhUUlQQdIBckFVX3lxTFBlNkNjSEpNQktYQlJGNFU5eGRLNHVSaEtQVmhtNnA2X0tYRXJXMVVrOHFhSDRxeF94bUJlNGFsRzV6cnhqczhJVWpNUjU4RVBFSno5NGhwMmwxOWItUHdzNGwtbHZRaXl3SXhiT1dhUUlQQQ?oc=5",
+              "origin": "google",
+              "title": "중국 게임 ‘팬텀 블레이드 제로’, TGA 2026 최고 액션 게임상 수상"
+            }
+          ],
+          "source_count": 8,
+          "published": "2026-12-12T16:31:00+09:00",
+          "ts": 1797060660.0,
+          "group": "trend_game",
+          "group_label": "게임 · e스포츠"
+        },
+        {
           "title": "스마일게이트, ‘크로스파이어’ AAA급 신작 트레일러 공개…글로벌 시장 공략",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UWVdFLU1iQWU1bHRib3JnMzA2TXZDY2xQVURsYzVYdUhfQnJ6dm9YeHFvUE14MDFEREpQR3djZ1k0U2toSU5TU0JaOFpXWFp1RXBScDAzYXJSVVNQUS1IWmNLaWxyWXpaN21RS1ZVejhnUdIBckFVX3lxTE1UWVdFLU1iQWU1bHRib3JnMzA2TXZDY2xQVURsYzVYdUhfQnJ6dm9YeHFvUE14MDFEREpQR3djZ1k0U2toSU5TU0JaOFpXWFp1RXBScDAzYXJSVVNQUS1IWmNLaWxyWXpaN21RS1ZVejhnUQ?oc=5",
           "snippet": "",
@@ -7281,110 +7360,6 @@
           "group_label": "게임 · e스포츠"
         },
         {
-          "title": "GTA6, 2026 TGA '올해의 게임' 등 8관왕 휩쓸었다",
-          "url": "https://www.kado.net/news/articleView.html?idxno=2090885",
-          "snippet": "단일 게임 기준 가장 많은 주요 상인 8관왕 기록이다. GTA 6는 지난달 19일 출시 첫날 전 세계 판매량... 부문별 시상과 신작 공개 외에 게임 음악 공연과 영화·음악계 인사들의 무대 행사 등이 함께 진행된다.",
-          "source": "xportsnews.com",
-          "sources": [
-            {
-              "name": "xportsnews.com",
-              "url": "https://www.xportsnews.com/article/2228102",
-              "origin": "naver",
-              "title": "'GTA6', TGA 2026 올해의 게임 포함 8관왕…'붉은사막'은 커뮤니티 지원..."
-            },
-            {
-              "name": "조선비즈",
-              "url": "https://biz.chosun.com/it-science/ict/2026/12/11/H4DELZC7XNFPFMBAEFKMQUKJ2E/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-              "origin": "naver",
-              "title": "GTA 6, 더게임어워드서 ‘올해의 게임’ 등 8관왕…펄어비스 붉은사막도..."
-            },
-            {
-              "name": "강원도민일보",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOXzlwdS01TUZwY0ZZUjFmdXoySmR6VXZYNmRzLW43dGl3dmdXcEtyb3VSN2VEaGZUVnJuNEtMMmd2d3NaSjVaam8xclU1U2tqME1Pc3B5ZmlTSVJZWmNBNEJtbjQ3SWc?oc=5",
-              "origin": "google",
-              "title": "GTA6, 2026 TGA ‘올해의 게임’ 등 8관왕 휩쓸었다"
-            },
-            {
-              "name": "게임플",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1MUtyZWR2VTNMbXV0T3M1OGhvd3UzVm9ma2JhcGVFd2ZGTHd5YW90U0hCckVmMGpfX0tiVTdnU3dGNDNsVGptREowUnUyeDMwOGN2aHdla3I3azl1S29mYy1JWHAxQVBla3lCMw?oc=5",
-              "origin": "google",
-              "title": "[TGA 2026] 올해의 게임, 역시 GTA6... 8관왕 휩쓸어"
-            },
-            {
-              "name": "재경일보",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPRUU4SFVEMkFOZWZCWFc2MjZXWFFBMzhtQVFuZllndjdpV3BwM0NlcFpDdFpTaU1NU3psbFNyWm9SOUhXZVBkYzM4dw?oc=5",
-              "origin": "google",
-              "title": "TGA 2026 올해의 게임은 ‘GTA VI’…한국 게임 수상 불발"
-            },
-            {
-              "name": "자본시장뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tRUhFUXZ0SUQ1VmRfd3FSNTJDemlYMUxTb0NUS0dlMmxuQ2FfUUNrS3JIVTJrYWFVWEZFY09mb3NEZDY4enN5cWo2RFZsZGhpNXN3Y01jNGMxUncyQUE0cnYzNmZyYlE?oc=5",
-              "origin": "google",
-              "title": "붉은사막 TGA 커뮤니티 지원상…GTA 6가 올해의 게임"
-            },
-            {
-              "name": "핀포인트뉴스",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tSkhTbXhTWmhTbkVBUkZPQkZ0dEx6ZkZKUmtvTF84d3NXTHh6SnpIOVdyaTVObWhROXN6TUdSc3E2VEc2dkdnNnRFZnZhUDQzX0UtM2ptb3FRZVl1cy1HZlUxVElBZUpKOHY5V3l4ZWt5NmfSAXdBVV95cUxNNUM3dXpCSVBXelVMVE5aNHdZUTlLTmNhNmZab2RaYjZ4a1A3OVU0N09WX2hUSXB5bUk1Ymg4Uk5relhvNEV6aE9JX0tMTDJoTVQ2Q1dWdmtPcUg0QWVjdkpSLTR2cnRpeVg0S3B4aGF2ejk5NmhvNA?oc=5",
-              "origin": "google",
-              "title": "'게임계 오스카' TGA서 'GTA 6' 8관왕…韓 '붉은사막'도 수상 영예"
-            }
-          ],
-          "source_count": 7,
-          "published": "2026-12-12T16:31:00+09:00",
-          "ts": 1797060660.0,
-          "group": "trend_game",
-          "group_label": "게임 · e스포츠"
-        },
-        {
-          "title": "더 게임 어워드 2026 생중계 - 모든 게임 공개, 발표 및 트레일러 : 게임",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY1JWY2pmanhvVUxyYkNzaG9BVGc5UkN0ZGZfMGN3Qnd2TDdKMU02ZGc3aXR2QnAwTllNeUlmV2RHMVltRVF2ZnhiVG9wTHRwYXgxa29nTW9ydU91b2dVeHhVMTRiZDRCQmhEeUpnTmpCR3FZT3pqWVJEWlItUmVfQ2hB?oc=5",
-          "snippet": "",
-          "source": "헝그리앱",
-          "sources": [
-            {
-              "name": "헝그리앱",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY1JWY2pmanhvVUxyYkNzaG9BVGc5UkN0ZGZfMGN3Qnd2TDdKMU02ZGc3aXR2QnAwTllNeUlmV2RHMVltRVF2ZnhiVG9wTHRwYXgxa29nTW9ydU91b2dVeHhVMTRiZDRCQmhEeUpnTmpCR3FZT3pqWVJEWlItUmVfQ2hB?oc=5",
-              "origin": "google",
-              "title": "더 게임 어워드 2026 생중계 - 모든 게임 공개, 발표 및 트레일러 : 게임"
-            },
-            {
-              "name": "games.gg",
-              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPejlBa3Y2MjdrRF83VjZ1eUNZY0Z3UTBSaU8tV2VzY25XNkFLbFQyb1ZadlE3WDR4M09qQkRGVHE0bEg3ckNLUy1ESjBoa085allOZE9POXJHTXc0cWtaUzdDT09FaWl6VndBYjd0SnljcExiZTRCZS1uaDVOM1NSVGxQcEZoZGo3cGxXT2owaERPNVVPWWc5M1IxSTU1dkVnMjF4Zl9vbFJpTE1MampDVmtBdDRMUjJvOGZGMUxCOTZpbl9jMHc5NkFIZ1J2TEw1Y0M5V1F1dWJaWFN1Y0N3ZnF1QlhURlRrNkI2am1tbGZhMVRjdUtuNHZjWlRtYU5lazlhWHVkWGQ?oc=5",
-              "origin": "google",
-              "title": "Judas 출시일 2027년 확정: 더 게임 어워드 신규 트레일러 공개 소식"
-            },
-            {
-              "name": "Sortir à Paris",
-              "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaUdocEV0NE1GQ1Y4N1g5MENWUll6ZTg3VWxNaFI0cng4NUxuczZ6b3l3amdCYjRTNm5nNEZZNEUwc0sycWM4eU9ZQ09SNnd0RnFXdXhrQXFqNjdtN1pjSUV6NzgzemtKeTVFcndBUjJDM1c0d2E5YlRKRXFDQlFJSmFkdUY2U01qOGNBQ245bEN0MnAxMzBjZl9DbTdKTnBvY3E5SkNpeHdHNld6TGE3SzFwVHp0MkVYa3N0cEFSOHFPamg5ZS1CSzJOMVJNN29QSFk0SVJFeGJkNWJZTERRNVZQV0hqZFc3b09wQ19BMTctQWlaQ0dGaDFn?oc=5",
-              "origin": "google",
-              "title": "킹덤 하츠 IV: 게임 어워드에서 새 트레일러 공개, 빈센트 발렌타인이 소라와 합류"
-            },
-            {
-              "name": "마일드경제",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PMmhXeGo2ZGtwck1MTzhCcEVFbm1oOTFKSVRQc2dLQTRtSWQyeVV2NW5ZMFUxb3BGWkt5U0E3clhjR01IV1RfeG4wZDZ1dTZSM2ozZFpZYlNYNm54QVRJSXFKelZLaTFyaHE4?oc=5",
-              "origin": "google",
-              "title": "엔씨 '신더시티' 더 게임 어워즈 2026 참가 \"신규 트레일러 공개\""
-            },
-            {
-              "name": "GameGPU",
-              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWlXWko4WGZoMGlLYWVoamtvQTFoS0toUUxvR3FTYXNnb2JodU85VzMxSlhGN2VQR2E1NUJLZDBKQzBiM0RiWWdzN0FuS1Z0RnNkLWd4WjBMcjFwU3NocmtWUXV5M3FjM3Y4QVpEa0Q0UnpzbWRaREY5dXV2Q2xOUVNmcUpBZjJ0S3NIdTc0MHJoWUV2Z09BXzdscElyMFpqQXVpMnRzOTVwMEpxekt4N05CV0kyT2xQbWZ0ZnNZQVJUejM3S0JB?oc=5",
-              "origin": "google",
-              "title": "더 위쳐 4는 2026년 더 게임 어워드에서 '월드 온 더 브링크'의 시네마틱 트레일러를 공개했습니다."
-            },
-            {
-              "name": "Wotpack.ru",
-              "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ01RVUhrT0tpUEtVazRadE5EcllvSW5MVmNhc3Q0RkJQQy0yNXZFNmRBY25xR3l1amVkaE50Q2I4b3E2ak9KVkJwQ1BYekVUZXl1TmFLYmpyNlV1a2VTSEU4aVhHZnlQQ1dSSzFfeVVIeXQwN0txYXVaZHVyei03dGVZMFZObXZr?oc=5",
-              "origin": "google",
-              "title": "더 게임 어워드 2026 — 올해의 게임, 전체 수상작과 트레일러"
-            }
-          ],
-          "source_count": 6,
-          "published": "2026-12-12T13:35:43+09:00",
-          "ts": 1797050143.0,
-          "group": "trend_game",
-          "group_label": "게임 · e스포츠"
-        },
-        {
           "title": "펄어비스 '붉은사막', TGA '최고의 커뮤니티 지원' 수상…이용자 소통 성...",
           "url": "https://www.sportschosun.com/entertainment/2026-12-12/202612120100073310005668",
           "snippet": "특히 대규모 신작의 경우 출시 초기 성과뿐 아니라 이후 이용자들의 만족도를 유지하는 것이 장기적인 흥행의 중요한 변수로 떠오르고 있다는 점에서도 주목된다. '붉은사막'은 지난 11월 열린 '2026 대한민국 게임...",
@@ -7409,6 +7384,12 @@
               "title": "펄어비스 ‘붉은사막’ 대한민국 게임대상 이어 TGA서도 수상"
             },
             {
+              "name": "자본시장뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tRUhFUXZ0SUQ1VmRfd3FSNTJDemlYMUxTb0NUS0dlMmxuQ2FfUUNrS3JIVTJrYWFVWEZFY09mb3NEZDY4enN5cWo2RFZsZGhpNXN3Y01jNGMxUncyQUE0cnYzNmZyYlE?oc=5",
+              "origin": "google",
+              "title": "붉은사막 TGA 커뮤니티 지원상…GTA 6가 올해의 게임"
+            },
+            {
               "name": "게임와이",
               "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yU2Q0Z3NicXpEdkFhNS1pLVNlT0VzUV9LOGVldC1zMXkzZGFkY1VpM19mQlhhMHp0X1FuTGJEUDJoSHFzZFNzS25mR0RNNEtUeEtzNFh6Z1dMYWRSRFRWUW9lVUlobVnSAWtBVV95cUxPXzh0RllHWnBiQVJvSG5uTi10SzNEMkhwNHM5Zm5XN1ZaT2QyWEtiVGROR3g1TWhzY1JLN3Y4ZldpN3FVaDUtYWlxWVVnVWdpYWNfRzFXWndtYTNtSlcydUJJaV85QlJzSC1XOA?oc=5",
               "origin": "google",
@@ -7421,46 +7402,9 @@
               "title": "TGA 휩쓴 ‘GTA 6’···붉은사막은 ‘최고의 멀티플레이어 게임’ 부문 수상"
             }
           ],
-          "source_count": 5,
+          "source_count": 6,
           "published": "2026-12-12T14:53:00+09:00",
           "ts": 1797054780.0,
-          "group": "trend_game",
-          "group_label": "게임 · e스포츠"
-        },
-        {
-          "title": "연운, 게임스컴 이어 TGA 2026 최고의 모바일 게임상…누적 이용자 1억 ...",
-          "url": "https://www.wikitree.co.kr/articles/1182654",
-          "snippet": "조작 보조 기능도 넣어 복잡한 무공 액션의 진입 장벽을 낮췄다고 넷이즈게임즈는 설명했다. 모바일·PC·콘솔 간 크로스 플레이와 진행 데이터 동기화도 지원한다.서구 판타지가 중심인 글로벌 RPG 시장에서 동양...",
-          "source": "wikitree.co.kr",
-          "sources": [
-            {
-              "name": "wikitree.co.kr",
-              "url": "https://www.wikitree.co.kr/articles/1182654",
-              "origin": "naver",
-              "title": "연운, 게임스컴 이어 TGA 2026 최고의 모바일 게임상…누적 이용자 1억 ..."
-            },
-            {
-              "name": "뉴스아이이에스",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlNkNjSEpNQktYQlJGNFU5eGRLNHVSaEtQVmhtNnA2X0tYRXJXMVVrOHFhSDRxeF94bUJlNGFsRzV6cnhqczhJVWpNUjU4RVBFSno5NGhwMmwxOWItUHdzNGwtbHZRaXl3SXhiT1dhUUlQQdIBckFVX3lxTFBlNkNjSEpNQktYQlJGNFU5eGRLNHVSaEtQVmhtNnA2X0tYRXJXMVVrOHFhSDRxeF94bUJlNGFsRzV6cnhqczhJVWpNUjU4RVBFSno5NGhwMmwxOWItUHdzNGwtbHZRaXl3SXhiT1dhUUlQQQ?oc=5",
-              "origin": "google",
-              "title": "중국 게임 ‘팬텀 블레이드 제로’, TGA 2026 최고 액션 게임상 수상"
-            },
-            {
-              "name": "위키트리",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kaW9nMG9OSk1DZzFrYjJjOGs2Z1MxdXdmeGVaV0U4Tm83QU1UQm0xUndjaGJNS2ppZjFzbEVtTk9la25salk5amJCR3Vmbnh4T1NiNzln?oc=5",
-              "origin": "google",
-              "title": "연운, 게임스컴 이어 TGA 2026 최고의 모바일 게임상…누적 이용자 1억 명 확보"
-            },
-            {
-              "name": "내외뉴스통신",
-              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CX242cnNTSDhyOXVuMzlZeTU0RFNVU2NlNEVfMXNVZndERGtzNjJISkFpOGMtVng3eUdLYkx0XzdpTVQ1VDVpUGUzUlV0N1RtdnFLd1o1YkF3UjJ1SHBsOHhPUExvWVR1Tm8tSNIBcEFVX3lxTE5KVERhcEdPQnpSY29Gd2pJZUNzdE5VeEc3MTlxeHdxalNrVkNWMjdVajBiamlhNnNaYktpX3o3NGpuUEJ5UFhLM1prWE9lSmhoOHc2NDlpS2pKaFNQMUkzblVVeEl2S3JhWG9YdVZ4RmI?oc=5",
-              "origin": "google",
-              "title": "[사회] 中 액션 RPG 팬텀 블레이드 제로, '더 게임 어워드'서 최고의 액션 게임상 수상"
-            }
-          ],
-          "source_count": 4,
-          "published": "2026-12-12T13:30:00+09:00",
-          "ts": 1797049800.0,
           "group": "trend_game",
           "group_label": "게임 · e스포츠"
         },
@@ -7527,6 +7471,37 @@
           "group_label": "게임 · e스포츠"
         },
         {
+          "title": "‘빈딕투스: 디파잉 페이트’, TGA서 신규 트레일러 공개…내년 1월 OBT ...",
+          "url": "https://www.kukinews.com/article/view/kuk202612120017?mtm_campaign=naver",
+          "snippet": "RPG 신작 ‘빈딕투스: 디파잉 페이트’의 신규 게임플레이 트레일러를 공개했다. ‘빈딕투스: 디파잉... IP 게임성과 내러티브를 언리얼 엔진 5로 새롭게 재해석한 다크 판타지 액션 RPG로, 2027년 PC와 콘솔 출시를 목표로...",
+          "source": "쿠키뉴스",
+          "sources": [
+            {
+              "name": "쿠키뉴스",
+              "url": "https://www.kukinews.com/article/view/kuk202612120017?mtm_campaign=naver",
+              "origin": "naver",
+              "title": "‘빈딕투스: 디파잉 페이트’, TGA서 신규 트레일러 공개…내년 1월 OBT ..."
+            },
+            {
+              "name": "매일경제",
+              "url": "https://www.mk.co.kr/article/12231869",
+              "origin": "naver",
+              "title": "넥슨 ‘빈딕투스’, 내년 1월 PC·콘솔 공개 테스트 실시"
+            },
+            {
+              "name": "games.gg",
+              "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPejlBa3Y2MjdrRF83VjZ1eUNZY0Z3UTBSaU8tV2VzY25XNkFLbFQyb1ZadlE3WDR4M09qQkRGVHE0bEg3ckNLUy1ESjBoa085allOZE9POXJHTXc0cWtaUzdDT09FaWl6VndBYjd0SnljcExiZTRCZS1uaDVOM1NSVGxQcEZoZGo3cGxXT2owaERPNVVPWWc5M1IxSTU1dkVnMjF4Zl9vbFJpTE1MampDVmtBdDRMUjJvOGZGMUxCOTZpbl9jMHc5NkFIZ1J2TEw1Y0M5V1F1dWJaWFN1Y0N3ZnF1QlhURlRrNkI2am1tbGZhMVRjdUtuNHZjWlRtYU5lazlhWHVkWGQ?oc=5",
+              "origin": "google",
+              "title": "Judas 출시일 2027년 확정: 더 게임 어워드 신규 트레일러 공개 소식"
+            }
+          ],
+          "source_count": 3,
+          "published": "2026-12-12T16:06:00+09:00",
+          "ts": 1797059160.0,
+          "group": "trend_game",
+          "group_label": "게임 · e스포츠"
+        },
+        {
           "title": "컴투스홀딩스, '가이더스 제로' 닌텐도 스위치 버전 출시… 콘솔 공략 가속",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSQlhvbDNGSEFHWXZBMFY1R2hFNVkzSEF1ZWtPN3BxY0V6ZENiSzhBajhwYjI0WlV0UjdlbHdTVF8zRV9QM1NTYkFmLWFOTXc0QW9aWncwMW9MeUEwRHo1MThaM0UxcTZqYTM3Rg?oc=5",
           "snippet": "",
@@ -7554,6 +7529,68 @@
           "source_count": 3,
           "published": "2026-12-12T14:30:00+09:00",
           "ts": 1797053400.0,
+          "group": "trend_game",
+          "group_label": "게임 · e스포츠"
+        },
+        {
+          "title": "더 게임 어워드 2026 생중계 - 모든 게임 공개, 발표 및 트레일러 : 게임",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY1JWY2pmanhvVUxyYkNzaG9BVGc5UkN0ZGZfMGN3Qnd2TDdKMU02ZGc3aXR2QnAwTllNeUlmV2RHMVltRVF2ZnhiVG9wTHRwYXgxa29nTW9ydU91b2dVeHhVMTRiZDRCQmhEeUpnTmpCR3FZT3pqWVJEWlItUmVfQ2hB?oc=5",
+          "snippet": "",
+          "source": "헝그리앱",
+          "sources": [
+            {
+              "name": "헝그리앱",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY1JWY2pmanhvVUxyYkNzaG9BVGc5UkN0ZGZfMGN3Qnd2TDdKMU02ZGc3aXR2QnAwTllNeUlmV2RHMVltRVF2ZnhiVG9wTHRwYXgxa29nTW9ydU91b2dVeHhVMTRiZDRCQmhEeUpnTmpCR3FZT3pqWVJEWlItUmVfQ2hB?oc=5",
+              "origin": "google",
+              "title": "더 게임 어워드 2026 생중계 - 모든 게임 공개, 발표 및 트레일러 : 게임"
+            },
+            {
+              "name": "Sortir à Paris",
+              "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNaUdocEV0NE1GQ1Y4N1g5MENWUll6ZTg3VWxNaFI0cng4NUxuczZ6b3l3amdCYjRTNm5nNEZZNEUwc0sycWM4eU9ZQ09SNnd0RnFXdXhrQXFqNjdtN1pjSUV6NzgzemtKeTVFcndBUjJDM1c0d2E5YlRKRXFDQlFJSmFkdUY2U01qOGNBQ245bEN0MnAxMzBjZl9DbTdKTnBvY3E5SkNpeHdHNld6TGE3SzFwVHp0MkVYa3N0cEFSOHFPamg5ZS1CSzJOMVJNN29QSFk0SVJFeGJkNWJZTERRNVZQV0hqZFc3b09wQ19BMTctQWlaQ0dGaDFn?oc=5",
+              "origin": "google",
+              "title": "킹덤 하츠 IV: 게임 어워드에서 새 트레일러 공개, 빈센트 발렌타인이 소라와 합류"
+            },
+            {
+              "name": "GameGPU",
+              "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWlXWko4WGZoMGlLYWVoamtvQTFoS0toUUxvR3FTYXNnb2JodU85VzMxSlhGN2VQR2E1NUJLZDBKQzBiM0RiWWdzN0FuS1Z0RnNkLWd4WjBMcjFwU3NocmtWUXV5M3FjM3Y4QVpEa0Q0UnpzbWRaREY5dXV2Q2xOUVNmcUpBZjJ0S3NIdTc0MHJoWUV2Z09BXzdscElyMFpqQXVpMnRzOTVwMEpxekt4N05CV0kyT2xQbWZ0ZnNZQVJUejM3S0JB?oc=5",
+              "origin": "google",
+              "title": "더 위쳐 4는 2026년 더 게임 어워드에서 '월드 온 더 브링크'의 시네마틱 트레일러를 공개했습니다."
+            }
+          ],
+          "source_count": 3,
+          "published": "2026-12-12T13:35:43+09:00",
+          "ts": 1797050143.0,
+          "group": "trend_game",
+          "group_label": "게임 · e스포츠"
+        },
+        {
+          "title": "엔씨 '신더시티' 더 게임 어워즈 2026 참가 \"신규 트레일러 공개\"",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PMmhXeGo2ZGtwck1MTzhCcEVFbm1oOTFKSVRQc2dLQTRtSWQyeVV2NW5ZMFUxb3BGWkt5U0E3clhjR01IV1RfeG4wZDZ1dTZSM2ozZFpZYlNYNm54QVRJSXFKelZLaTFyaHE4?oc=5",
+          "snippet": "",
+          "source": "마일드경제",
+          "sources": [
+            {
+              "name": "마일드경제",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PMmhXeGo2ZGtwck1MTzhCcEVFbm1oOTFKSVRQc2dLQTRtSWQyeVV2NW5ZMFUxb3BGWkt5U0E3clhjR01IV1RfeG4wZDZ1dTZSM2ozZFpZYlNYNm54QVRJSXFKelZLaTFyaHE4?oc=5",
+              "origin": "google",
+              "title": "엔씨 '신더시티' 더 게임 어워즈 2026 참가 \"신규 트레일러 공개\""
+            },
+            {
+              "name": "games.gg",
+              "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbEJ3a3BwY2RudzI1ZkZONnZqNU5XVE03MlRUNUlOYXJzWkVJNkhtQTF2VkRDNks0LTlHbXkzeWJLSFpKVEwxbGQwOGtSb2dZMjFZcnNBRmNuYVNlWnlYXzY2VDZGUTZCMkwtaURsNVN3eHlqNVk2YjhzdjhKN0gxeDkwbFBVNmNETEpyRkh4YUhLaWw4eE9JZDUtNWZXaktJR3VCUTl1NUlvNmdNZlBscnl2eC1vaHJsOXNueHo3REVZU3ppelo2TUx1YUtVR1ljNVBrbGJ5cmIyYUQ1eVdiVFhNWFZzcTljOThzNmFmTXlKaHQ1bkVGbGozTnNFdldheFZwUw?oc=5",
+              "origin": "google",
+              "title": "길드워 2 더 게임 어워드 2026 참가 및 신규 플레이어 보상 안내"
+            },
+            {
+              "name": "Sortir à Paris",
+              "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPV2tLRmxEaEg3Q1dXOTNDSXdTLVgzaUdBOHRZYl93YzVkcXdtanNWd2k3UjNGUEtQbWlQa3MwemV1QzNNYlNYUjF3MnM1ZlN1LW9aS3lfekppcXdMNmZxbWYzSEQxYlp2eVNrLUFQVVBSREtHRnZib0hIUlJ1ajBacHJKREJMZjExOXZWZGhUVWkyRFJSbk1GaGVLVm54WEZMTjJQUXBNTkNsQ2ZJZmR5MXVUQTdRSFNQS0taYnA2OENfVnY2NU9OX2d3U3V4RnhsTUZtbVFCaVZ5eHdwd3hhX1VUX1VXWVRucnYwa0M2MkRoT2dJVVBWd2E1Q1ZPb1VHdGVuT2dLcw?oc=5",
+              "origin": "google",
+              "title": "《툼 레이더: 레거시 오브 아틀란티스》, 2026년 게임 어워즈에서 새 트레일러 공개…과거와 마주한 라라"
+            }
+          ],
+          "source_count": 3,
+          "published": "2026-12-12T13:35:43+09:00",
+          "ts": 1797050143.0,
           "group": "trend_game",
           "group_label": "게임 · e스포츠"
         },
@@ -7745,27 +7782,27 @@
           "group_label": "게임 · e스포츠"
         },
         {
-          "title": "‘빈딕투스: 디파잉 페이트’, TGA서 신규 트레일러 공개…내년 1월 OBT ...",
-          "url": "https://www.kukinews.com/article/view/kuk202612120017?mtm_campaign=naver",
-          "snippet": "RPG 신작 ‘빈딕투스: 디파잉 페이트’의 신규 게임플레이 트레일러를 공개했다. ‘빈딕투스: 디파잉... IP 게임성과 내러티브를 언리얼 엔진 5로 새롭게 재해석한 다크 판타지 액션 RPG로, 2027년 PC와 콘솔 출시를 목표로...",
-          "source": "쿠키뉴스",
+          "title": "연운, 게임스컴 이어 TGA 2026 최고의 모바일 게임상…누적 이용자 1억 ...",
+          "url": "https://www.wikitree.co.kr/articles/1182654",
+          "snippet": "조작 보조 기능도 넣어 복잡한 무공 액션의 진입 장벽을 낮췄다고 넷이즈게임즈는 설명했다. 모바일·PC·콘솔 간 크로스 플레이와 진행 데이터 동기화도 지원한다.서구 판타지가 중심인 글로벌 RPG 시장에서 동양...",
+          "source": "wikitree.co.kr",
           "sources": [
             {
-              "name": "쿠키뉴스",
-              "url": "https://www.kukinews.com/article/view/kuk202612120017?mtm_campaign=naver",
+              "name": "wikitree.co.kr",
+              "url": "https://www.wikitree.co.kr/articles/1182654",
               "origin": "naver",
-              "title": "‘빈딕투스: 디파잉 페이트’, TGA서 신규 트레일러 공개…내년 1월 OBT ..."
+              "title": "연운, 게임스컴 이어 TGA 2026 최고의 모바일 게임상…누적 이용자 1억 ..."
             },
             {
-              "name": "매일경제",
-              "url": "https://www.mk.co.kr/article/12231869",
-              "origin": "naver",
-              "title": "넥슨 ‘빈딕투스’, 내년 1월 PC·콘솔 공개 테스트 실시"
+              "name": "위키트리",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kaW9nMG9OSk1DZzFrYjJjOGs2Z1MxdXdmeGVaV0U4Tm83QU1UQm0xUndjaGJNS2ppZjFzbEVtTk9la25salk5amJCR3Vmbnh4T1NiNzln?oc=5",
+              "origin": "google",
+              "title": "연운, 게임스컴 이어 TGA 2026 최고의 모바일 게임상…누적 이용자 1억 명 확보"
             }
           ],
           "source_count": 2,
-          "published": "2026-12-12T16:06:00+09:00",
-          "ts": 1797059160.0,
+          "published": "2026-12-12T13:30:00+09:00",
+          "ts": 1797049800.0,
           "group": "trend_game",
           "group_label": "게임 · e스포츠"
         },
@@ -7861,13 +7898,13 @@
           "title": "2026년 e스포츠 결산 무대 잇달아 열려…명예의 전당·LCK 어워드·하이...",
           "url": "https://www.sportschosun.com/entertainment/2026-12-13/202612130100076030005863",
           "snippet": "선수 개인의 기록과 팀의 성적은 물론 팬들의 선택과 e스포츠 산업 발전에 기여한 관계자들의 공로까지 조명하는 자리로, 2026년 e스포츠를 결산하는 의미 있는 무대가 될 전망이다. 우선 15일에는 한국e스포츠협회가...",
-          "source": "sportschosun.com",
+          "source": "조선일보",
           "sources": [
             {
-              "name": "sportschosun.com",
-              "url": "https://www.sportschosun.com/entertainment/2026-12-13/202612130100076030005863",
-              "origin": "naver",
-              "title": "2026년 e스포츠 결산 무대 잇달아 열려…명예의 전당·LCK 어워드·하이..."
+              "name": "조선일보",
+              "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOC10UmgtWFF3b0xBbC1rVnExQ2tiVXMycTM4cDFZSVg3dnBxMGszdmtvX1JqV3ZwV1BkazRibW9KOFBUdEhpUHpOdmxwQkNoVVpvbnlfcW5nc01JT3RkVnAxNFNnTktsamlOV2hkcjUzejdVYkhMZzVDb3dkYjZJQVp3Tk1ubktYMWg0?oc=5",
+              "origin": "google",
+              "title": "2026년 e스포츠 결산 무대 잇달아 열려…명예의 전당·LCK 어워드·하이원 대상 개최"
             }
           ],
           "source_count": 1,
@@ -7897,13 +7934,13 @@
         },
         {
           "title": "킹크랩 잡는 협동 시뮬레이션, 바텀 피더스 스팀 출시",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lcFhwZllzWklXMHc4MnFVYjNEcWVWQ3JLVHRJWGdSNzYxUGVlS0NjajBBQ2RzY1VPd0gtamVITncyRjBsaE9xZW41MTc1SzE0U2pIVmlWVlrSAVtBVV95cUxPdUh1ZFBtazdfNmxldEhEeFdKR0Y5SmowcVl3V2R3NUw1QlVxTldiTEROUXh2OGxOZXhSQUZyTG0yQzQ2MjU5UFpreGZvdlRtdVpGZVNTaWVyaHVv?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91SHVkUG1rN182bGV0SER4V0pHRjlKajBxWXdXZHc1TDVCVXFOV2JMRE5ReHY4bE5leFJBRnJMbTJDNDYyNTlQWmt4Zm92VG11WkZlU1NpZXJodW_SAVtBVV95cUxPdUh1ZFBtazdfNmxldEhEeFdKR0Y5SmowcVl3V2R3NUw1QlVxTldiTEROUXh2OGxOZXhSQUZyTG0yQzQ2MjU5UFpreGZvdlRtdVpGZVNTaWVyaHVv?oc=5",
           "snippet": "",
           "source": "게임메카",
           "sources": [
             {
               "name": "게임메카",
-              "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lcFhwZllzWklXMHc4MnFVYjNEcWVWQ3JLVHRJWGdSNzYxUGVlS0NjajBBQ2RzY1VPd0gtamVITncyRjBsaE9xZW41MTc1SzE0U2pIVmlWVlrSAVtBVV95cUxPdUh1ZFBtazdfNmxldEhEeFdKR0Y5SmowcVl3V2R3NUw1QlVxTldiTEROUXh2OGxOZXhSQUZyTG0yQzQ2MjU5UFpreGZvdlRtdVpGZVNTaWVyaHVv?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91SHVkUG1rN182bGV0SER4V0pHRjlKajBxWXdXZHc1TDVCVXFOV2JMRE5ReHY4bE5leFJBRnJMbTJDNDYyNTlQWmt4Zm92VG11WkZlU1NpZXJodW_SAVtBVV95cUxPdUh1ZFBtazdfNmxldEhEeFdKR0Y5SmowcVl3V2R3NUw1QlVxTldiTEROUXh2OGxOZXhSQUZyTG0yQzQ2MjU5UFpreGZvdlRtdVpGZVNTaWVyaHVv?oc=5",
               "origin": "google",
               "title": "킹크랩 잡는 협동 시뮬레이션, 바텀 피더스 스팀 출시"
             }
@@ -8314,6 +8351,25 @@
           "group_label": "게임 · e스포츠"
         },
         {
+          "title": "컴투스, 게임개발 공모전 '컴:온' 개최…'AI 게임' 부문 신설",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HQ0RzcXFrcFQxbTZkbm1hWkFFeGtsc0xjWGx1akhIOXlNOUp4em5xNVhSX0RBczlpR0djU3o1S3oxeEx0U0tEY05fVThCcXdCbVNjVDkzU0hpWmI3RlhOdEJuclJ4Mm5X?oc=5",
+          "snippet": "",
+          "source": "IT타임스",
+          "sources": [
+            {
+              "name": "IT타임스",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HQ0RzcXFrcFQxbTZkbm1hWkFFeGtsc0xjWGx1akhIOXlNOUp4em5xNVhSX0RBczlpR0djU3o1S3oxeEx0U0tEY05fVThCcXdCbVNjVDkzU0hpWmI3RlhOdEJuclJ4Mm5X?oc=5",
+              "origin": "google",
+              "title": "컴투스, 게임개발 공모전 '컴:온' 개최…'AI 게임' 부문 신설"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-13T00:28:40+09:00",
+          "ts": 1797089320.0,
+          "group": "trend_game",
+          "group_label": "게임 · e스포츠"
+        },
+        {
           "title": "가평 주니어 테니스 챌린지 리그에서 발견한 새로운 육성 철학",
           "url": "http://www.tennispeople.kr/news/articleView.html?idxno=19985",
           "snippet": "아이들에게 더 많은 게임 수를 제공하고 경험을 쌓게 하기 위한 대회입니다.\" 이것이 중요하다. 1등을 할 수... 토너먼트에서 탈락한 선수들에게도 콘솔레이션 경기를 제공해 한 경기라도 더 뛸 수 있도록 한 것도 같은...",
@@ -8390,6 +8446,25 @@
           "group_label": "게임 · e스포츠"
         },
         {
+          "title": "무료 배포 게임을 받아주는 크롬 확장 프로그램",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBzamxQTjJaZFRjR1laY3oxSFBEU1YwMmRkb2JZYXN0YW5rY1pId0Frd25ZVHZ2djlXSUtQOFZkQmFncjZR?oc=5",
+          "snippet": "",
+          "source": "브런치",
+          "sources": [
+            {
+              "name": "브런치",
+              "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBzamxQTjJaZFRjR1laY3oxSFBEU1YwMmRkb2JZYXN0YW5rY1pId0Frd25ZVHZ2djlXSUtQOFZkQmFncjZR?oc=5",
+              "origin": "google",
+              "title": "무료 배포 게임을 받아주는 크롬 확장 프로그램"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-12T22:11:07+09:00",
+          "ts": 1797081067.0,
+          "group": "trend_game",
+          "group_label": "게임 · e스포츠"
+        },
+        {
           "title": "펄어비스, ‘검은사막’ 성장체계 개편…장수 IP 경쟁력 강화",
           "url": "https://sateconomy.co.kr/news/view/1065616097427077",
           "snippet": "장기간 서비스한 다중접속역할수행게임(MMORPG)은 콘텐츠가 축적될수록 신규 이용자와 기존 이용자 간 성장... 2014년 국내 서비스를 시작한 검은사막은 신작 ‘붉은사막’ 출시 이후에도 펄어비스의 핵심 매출원으로...",
@@ -8409,21 +8484,21 @@
           "group_label": "게임 · e스포츠"
         },
         {
-          "title": "‘왕좌의 게임 레전드: 하우스 오브 더 드래곤’, 12월 24일 정식 출시",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcjhiczMtalBnd3dLS0Y1azBJdjJSOTVUWUpBS2pXMzVUMU9FbHdLdnFsV0UwTzNpTUhiX1ZCSWFfVGdfTEZDTXhYdERRc3d3UXlXLXBSeVNMMG1hWEcxbTFTX0hKdU5Vdi10THJWZHJ0c2o5ekJIV01NWFhnclhlenVn?oc=5",
+          "title": "‘왕좌의 게임: 왕좌를 위한 전쟁’ 12월 25일 공식 출시",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQmFudGdoUnJXVElUNzc2VDY1WUdUa003anZmcF92YmYyUFV2OHk0Mk9MeUVhNUVTYnVmanVtRHEyRnpEdVZyOGpKbFNTR1BTczJxTFZKZTlhOXpRX3U4bE5PRmllVlU3ckQwUEtGVWVzVlpyandoV3pYLXFxd3dlSldR?oc=5",
           "snippet": "",
           "source": "헝그리앱",
           "sources": [
             {
               "name": "헝그리앱",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcjhiczMtalBnd3dLS0Y1azBJdjJSOTVUWUpBS2pXMzVUMU9FbHdLdnFsV0UwTzNpTUhiX1ZCSWFfVGdfTEZDTXhYdERRc3d3UXlXLXBSeVNMMG1hWEcxbTFTX0hKdU5Vdi10THJWZHJ0c2o5ekJIV01NWFhnclhlenVn?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQmFudGdoUnJXVElUNzc2VDY1WUdUa003anZmcF92YmYyUFV2OHk0Mk9MeUVhNUVTYnVmanVtRHEyRnpEdVZyOGpKbFNTR1BTczJxTFZKZTlhOXpRX3U4bE5PRmllVlU3ckQwUEtGVWVzVlpyandoV3pYLXFxd3dlSldR?oc=5",
               "origin": "google",
-              "title": "‘왕좌의 게임 레전드: 하우스 오브 더 드래곤’, 12월 24일 정식 출시"
+              "title": "‘왕좌의 게임: 왕좌를 위한 전쟁’ 12월 25일 공식 출시"
             }
           ],
           "source_count": 1,
-          "published": "2026-12-12T21:36:00+09:00",
-          "ts": 1797078960.0,
+          "published": "2026-12-12T21:36:02+09:00",
+          "ts": 1797078962.0,
           "group": "trend_game",
           "group_label": "게임 · e스포츠"
         },
@@ -8481,6 +8556,25 @@
           "source_count": 1,
           "published": "2026-12-12T19:44:00+09:00",
           "ts": 1797072240.0,
+          "group": "trend_game",
+          "group_label": "게임 · e스포츠"
+        },
+        {
+          "title": "게임 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wTjQ1UGVyOHdxUk1pREdVemNQTHVKQWpac1Q4VUdWalBCd3BoYkdVdnFMWFJpdG4xcEhrVTRjNzlWanY3MENJMzVIUlNlaktlYkdBejdFTFlKenVDd3QtV1pmcGtEQkktZ2ZLSVpOOG1zMVRq?oc=5",
+          "snippet": "",
+          "source": "인벤",
+          "sources": [
+            {
+              "name": "인벤",
+              "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5wTjQ1UGVyOHdxUk1pREdVemNQTHVKQWpac1Q4VUdWalBCd3BoYkdVdnFMWFJpdG4xcEhrVTRjNzlWanY3MENJMzVIUlNlaktlYkdBejdFTFlKenVDd3QtV1pmcGtEQkktZ2ZLSVpOOG1zMVRq?oc=5",
+              "origin": "google",
+              "title": "게임 뉴스"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-12T18:43:44+09:00",
+          "ts": 1797068624.0,
           "group": "trend_game",
           "group_label": "게임 · e스포츠"
         },
@@ -8614,44 +8708,6 @@
           "source_count": 1,
           "published": "2026-12-12T13:52:53+09:00",
           "ts": 1797051173.0,
-          "group": "trend_game",
-          "group_label": "게임 · e스포츠"
-        },
-        {
-          "title": "길드워 2 더 게임 어워드 2026 참가 및 신규 플레이어 보상 안내",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbEJ3a3BwY2RudzI1ZkZONnZqNU5XVE03MlRUNUlOYXJzWkVJNkhtQTF2VkRDNks0LTlHbXkzeWJLSFpKVEwxbGQwOGtSb2dZMjFZcnNBRmNuYVNlWnlYXzY2VDZGUTZCMkwtaURsNVN3eHlqNVk2YjhzdjhKN0gxeDkwbFBVNmNETEpyRkh4YUhLaWw4eE9JZDUtNWZXaktJR3VCUTl1NUlvNmdNZlBscnl2eC1vaHJsOXNueHo3REVZU3ppelo2TUx1YUtVR1ljNVBrbGJ5cmIyYUQ1eVdiVFhNWFZzcTljOThzNmFmTXlKaHQ1bkVGbGozTnNFdldheFZwUw?oc=5",
-          "snippet": "",
-          "source": "games.gg",
-          "sources": [
-            {
-              "name": "games.gg",
-              "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPbEJ3a3BwY2RudzI1ZkZONnZqNU5XVE03MlRUNUlOYXJzWkVJNkhtQTF2VkRDNks0LTlHbXkzeWJLSFpKVEwxbGQwOGtSb2dZMjFZcnNBRmNuYVNlWnlYXzY2VDZGUTZCMkwtaURsNVN3eHlqNVk2YjhzdjhKN0gxeDkwbFBVNmNETEpyRkh4YUhLaWw4eE9JZDUtNWZXaktJR3VCUTl1NUlvNmdNZlBscnl2eC1vaHJsOXNueHo3REVZU3ppelo2TUx1YUtVR1ljNVBrbGJ5cmIyYUQ1eVdiVFhNWFZzcTljOThzNmFmTXlKaHQ1bkVGbGozTnNFdldheFZwUw?oc=5",
-              "origin": "google",
-              "title": "길드워 2 더 게임 어워드 2026 참가 및 신규 플레이어 보상 안내"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T13:35:43+09:00",
-          "ts": 1797050143.0,
-          "group": "trend_game",
-          "group_label": "게임 · e스포츠"
-        },
-        {
-          "title": "《툼 레이더: 레거시 오브 아틀란티스》, 2026년 게임 어워즈에서 새 트레일러 공개…과거와 마주한 라라",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPV2tLRmxEaEg3Q1dXOTNDSXdTLVgzaUdBOHRZYl93YzVkcXdtanNWd2k3UjNGUEtQbWlQa3MwemV1QzNNYlNYUjF3MnM1ZlN1LW9aS3lfekppcXdMNmZxbWYzSEQxYlp2eVNrLUFQVVBSREtHRnZib0hIUlJ1ajBacHJKREJMZjExOXZWZGhUVWkyRFJSbk1GaGVLVm54WEZMTjJQUXBNTkNsQ2ZJZmR5MXVUQTdRSFNQS0taYnA2OENfVnY2NU9OX2d3U3V4RnhsTUZtbVFCaVZ5eHdwd3hhX1VUX1VXWVRucnYwa0M2MkRoT2dJVVBWd2E1Q1ZPb1VHdGVuT2dLcw?oc=5",
-          "snippet": "",
-          "source": "Sortir à Paris",
-          "sources": [
-            {
-              "name": "Sortir à Paris",
-              "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPV2tLRmxEaEg3Q1dXOTNDSXdTLVgzaUdBOHRZYl93YzVkcXdtanNWd2k3UjNGUEtQbWlQa3MwemV1QzNNYlNYUjF3MnM1ZlN1LW9aS3lfekppcXdMNmZxbWYzSEQxYlp2eVNrLUFQVVBSREtHRnZib0hIUlJ1ajBacHJKREJMZjExOXZWZGhUVWkyRFJSbk1GaGVLVm54WEZMTjJQUXBNTkNsQ2ZJZmR5MXVUQTdRSFNQS0taYnA2OENfVnY2NU9OX2d3U3V4RnhsTUZtbVFCaVZ5eHdwd3hhX1VUX1VXWVRucnYwa0M2MkRoT2dJVVBWd2E1Q1ZPb1VHdGVuT2dLcw?oc=5",
-              "origin": "google",
-              "title": "《툼 레이더: 레거시 오브 아틀란티스》, 2026년 게임 어워즈에서 새 트레일러 공개…과거와 마주한 라라"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T13:35:43+09:00",
-          "ts": 1797050143.0,
           "group": "trend_game",
           "group_label": "게임 · e스포츠"
         },
@@ -9074,6 +9130,25 @@
           "group_label": "게임 · e스포츠"
         },
         {
+          "title": "[사회] 中 액션 RPG 팬텀 블레이드 제로, '더 게임 어워드'서 최고의 액션 게임상 수상",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CX242cnNTSDhyOXVuMzlZeTU0RFNVU2NlNEVfMXNVZndERGtzNjJISkFpOGMtVng3eUdLYkx0XzdpTVQ1VDVpUGUzUlV0N1RtdnFLd1o1YkF3UjJ1SHBsOHhPUExvWVR1Tm8tSNIBcEFVX3lxTE5KVERhcEdPQnpSY29Gd2pJZUNzdE5VeEc3MTlxeHdxalNrVkNWMjdVajBiamlhNnNaYktpX3o3NGpuUEJ5UFhLM1prWE9lSmhoOHc2NDlpS2pKaFNQMUkzblVVeEl2S3JhWG9YdVZ4RmI?oc=5",
+          "snippet": "",
+          "source": "내외뉴스통신",
+          "sources": [
+            {
+              "name": "내외뉴스통신",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CX242cnNTSDhyOXVuMzlZeTU0RFNVU2NlNEVfMXNVZndERGtzNjJISkFpOGMtVng3eUdLYkx0XzdpTVQ1VDVpUGUzUlV0N1RtdnFLd1o1YkF3UjJ1SHBsOHhPUExvWVR1Tm8tSNIBcEFVX3lxTE5KVERhcEdPQnpSY29Gd2pJZUNzdE5VeEc3MTlxeHdxalNrVkNWMjdVajBiamlhNnNaYktpX3o3NGpuUEJ5UFhLM1prWE9lSmhoOHc2NDlpS2pKaFNQMUkzblVVeEl2S3JhWG9YdVZ4RmI?oc=5",
+              "origin": "google",
+              "title": "[사회] 中 액션 RPG 팬텀 블레이드 제로, '더 게임 어워드'서 최고의 액션 게임상 수상"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-12T10:39:23+09:00",
+          "ts": 1797039563.0,
+          "group": "trend_game",
+          "group_label": "게임 · e스포츠"
+        },
+        {
           "title": "KBO, 2027-2029 게임 라이선스 사업 대행 업체 선정 입찰",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDRmo4VENNTzNjcU5YSG9FcjN6MU4xdC1DQ2x2OFVhQTFwaklRelVubEI3ZGU5NnNIY0cwRnVoX0dta0I0WWduYVgwSHBuR3RjT1dDaG5vaVFaTFR1UlZKTnJyZnowWnRxdWfSAW9BVV95cUxQLVNFa25qV3FsWHJHTmlwREtBQUFucnRWN2J5bkx3bnZENC16Nk1BdVh2dkJpSThzV3dFZXF5VmU1RXBSbG1ZMEtEeXlqdG1BX2pzaWV3UGtLb2xFcE1CMFh0Um44WUk0c2IzbV84NDg?oc=5",
           "snippet": "",
@@ -9290,7 +9365,7 @@
       "priority": 14,
       "page": "trends",
       "preview": 3,
-      "count": 27,
+      "count": 28,
       "items": [
         {
           "title": "삼성전자 내년 사업전략 짠다… ‘에이전틱 AI·냉각’으로 DX 반등 모색",
@@ -9766,6 +9841,25 @@
           "group_label": "전망 · 심층분석"
         },
         {
+          "title": "[한국경제의 미래] 신현송·최태원, AI 시대 한국경제의 성장과 혁신 방향 모색",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtRHc4cGNucDQ0bmdtX0Jrb2lJOEt0TTgtMGoxbVFfdF9lNWs5VkJ4cjQtc1FQTUh4UVB6VGJldkpTcG92UVd5MjcyNjh6SFZ2R0IyZU4xMzk5bVltNGFPUHh6aklGdGdqbl83RWFB?oc=5",
+          "snippet": "",
+          "source": "코리아포스트 한글판",
+          "sources": [
+            {
+              "name": "코리아포스트 한글판",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtRHc4cGNucDQ0bmdtX0Jrb2lJOEt0TTgtMGoxbVFfdF9lNWs5VkJ4cjQtc1FQTUh4UVB6VGJldkpTcG92UVd5MjcyNjh6SFZ2R0IyZU4xMzk5bVltNGFPUHh6aklGdGdqbl83RWFB?oc=5",
+              "origin": "google",
+              "title": "[한국경제의 미래] 신현송·최태원, AI 시대 한국경제의 성장과 혁신 방향 모색"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-12T14:15:00+09:00",
+          "ts": 1797052500.0,
+          "group": "trend_insight",
+          "group_label": "전망 · 심층분석"
+        },
+        {
           "title": "[4th리포트] AI가 쓰는 전기…누가 비용을 부담해야 하나",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zNlZMNnpkMGlVNTR0VUNuWERJal92MkFqbGd4NDM0NkNLWVM2RjdIdkY5YUt4ZFVWRGZtSEgwdjRiOUxnekNLWFRkTndfNXdVNzlYMlV1aFdJRGE4aHcydGtjXzc?oc=5",
           "snippet": "",
@@ -9849,7 +9943,7 @@
       "priority": 15,
       "page": "trends",
       "preview": 3,
-      "count": 16,
+      "count": 15,
       "items": [
         {
           "title": "[산업 Pick] ㈜두산·한화시스템, 글로벌 AI 소재 생산기지 확장과 투명...",
@@ -10145,25 +10239,6 @@
           "source_count": 1,
           "published": "2026-12-12T08:29:16+09:00",
           "ts": 1797031756.0,
-          "group": "trend_global",
-          "group_label": "글로벌 동향"
-        },
-        {
-          "title": "미국 주 의료위원회 연맹, 기능별 임상 AI 공통 등록부 제안",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EX3FXN0NYN0txbFFtOW9yWTlxTlFmaEpmbGpmamFuVnhrU0MzbUgxQzRHWlh1aFV0MnU4NnY5V29ybGxZay1CWVR6OWo1dTloOHppUU1R0gFbQVVfeXFMUDlDOEZBQVg0VktuZFZtcTN5WDdoRnN4bWo3UDRKTzRzUWc4ckU1NUxJVDhhY0tGby1TNk80cEhkckdmQm9YTlBRRHBsNXR5N3QyZnBxUVJBaE93TQ?oc=5",
-          "snippet": "",
-          "source": "토큰포스트",
-          "sources": [
-            {
-              "name": "토큰포스트",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EX3FXN0NYN0txbFFtOW9yWTlxTlFmaEpmbGpmamFuVnhrU0MzbUgxQzRHWlh1aFV0MnU4NnY5V29ybGxZay1CWVR6OWo1dTloOHppUU1R0gFbQVVfeXFMUDlDOEZBQVg0VktuZFZtcTN5WDdoRnN4bWo3UDRKTzRzUWc4ckU1NUxJVDhhY0tGby1TNk80cEhkckdmQm9YTlBRRHBsNXR5N3QyZnBxUVJBaE93TQ?oc=5",
-              "origin": "google",
-              "title": "미국 주 의료위원회 연맹, 기능별 임상 AI 공통 등록부 제안"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-12T07:31:45+09:00",
-          "ts": 1797028305.0,
           "group": "trend_global",
           "group_label": "글로벌 동향"
         }
