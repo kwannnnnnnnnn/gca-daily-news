@@ -44,9 +44,24 @@ def strip_html(s: str) -> str:
     return _WS_RE.sub(" ", s).strip()
 
 
+# 구글이 제목에 덧붙이는 메뉴·분류 꼬리('… - 보도자료 | 기사', '… > 뉴스')
+_TITLE_TAIL_RE = re.compile(
+    r"\s*(?:[-|>]\s*(?:보도자료\s*\|\s*기사|뉴스 및 통계|보도자료|기사|뉴스)|\|)\s*$")
+
+
 def split_google_title(title: str):
     """'제목 - 언론사' -> (제목, 언론사). 못 나누면 (원본, '')."""
     t = strip_html(title)
+    head, src = _split_press(t)
+    for _ in range(2):
+        head2 = _TITLE_TAIL_RE.sub("", head)
+        if head2 == head or len(head2) < 6:
+            break
+        head = head2
+    return head, src
+
+
+def _split_press(t: str):
     if " - " in t:
         head, tail = t.rsplit(" - ", 1)
         if 0 < len(tail) <= 25 and len(head) >= 4:
@@ -117,6 +132,18 @@ PRESS_BY_DOMAIN = {
     "wooriilbo.com": "우리일보", "news.nate.com": "네이트", "nate.com": "네이트",
     "sisajournal.com": "시사저널", "kyeongin.com": "경인일보",
     "ekgib.com": "경기일보",
+    "breaknews.com": "브레이크뉴스", "etoday.co.kr": "이투데이", "viva100.com": "브릿지경제",
+    "metroseoul.co.kr": "메트로신문", "dailian.co.kr": "데일리안", "betanews.net": "베타뉴스",
+    "sentv.co.kr": "서울경제TV", "naeil.com": "내일신문", "ddaily.co.kr": "디지털데일리",
+    "wikitree.co.kr": "위키트리", "sportsseoul.com": "스포츠서울", "mtn.co.kr": "MTN뉴스",
+    "hbnpress.com": "HBN뉴스", "asiatime.co.kr": "아시아타임즈", "dealsite.co.kr": "딜사이트",
+    "newdaily.co.kr": "뉴데일리", "xportsnews.com": "엑스포츠뉴스",
+    "sportschosun.com": "스포츠조선", "platum.kr": "플래텀", "dizzo.com": "디지틀조선일보",
+    "sportsworldi.com": "스포츠월드", "imaeil.com": "매일신문", "jasm.co.kr": "중부일보",
+    "kyongbuk.co.kr": "경북일보", "kbmaeil.com": "경북매일", "koreaittimes.com": "Korea IT Times",
+    "dailyesports.com": "데일리e스포츠", "itbiznews.com": "IT비즈뉴스", "kpenews.com": "한국정경신문",
+    "digitaltoday.co.kr": "디지털투데이", "popcornnews.net": "팝콘뉴스", "getnews.co.kr": "글로벌경제신문",
+    "daum.net": "다음뉴스", "fntoday.co.kr": "파이낸스투데이", "bbsi.co.kr": "BBS불교방송",
     "thisisgame.com": "디스이즈게임", "inven.co.kr": "인벤",
     "gamemeca.com": "게임메카", "ruliweb.com": "루리웹",
     "aitimes.com": "AI타임스", "bloter.net": "블로터",

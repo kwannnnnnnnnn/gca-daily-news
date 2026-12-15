@@ -9,6 +9,7 @@ import glob
 import html
 import json
 import os
+import re
 from datetime import datetime, timedelta
 
 from util import KST, now_kst
@@ -307,10 +308,34 @@ _SEARCH_JS = """
     var v = input.value;
     timer = setTimeout(function(){ search(v); }, 150);
   });
-  fetch('../data/search-index.json').then(function(r){ return r.json(); }).then(function(j){
-    idx = j;
-    input.placeholder = '제목·내용으로 검색 (' + j.length + '건 대상)';
-    if(input.value) search(input.value);
+  var loaded = 0, total = 0, rest = [];
+  function note(){
+    input.placeholder = '제목·내용으로 검색 (' + (idx ? idx.length : 0) + '건 대상)';
+    var m = document.getElementById('qmore');
+    if(!m) return;
+    if(rest.length){
+      var kb = rest.reduce(function(a, x){ return a + x.kb; }, 0);
+      m.style.display = '';
+      m.textContent = '이전 ' + rest.length + '개월 기록까지 검색 (약 ' + (kb / 1024).toFixed(1) + 'MB)';
+    } else { m.style.display = 'none'; }
+  }
+  function load(list){
+    return list.reduce(function(p, x){
+      return p.then(function(){
+        return fetch('../data/search/' + x.m + '.json').then(function(r){ return r.json(); }).then(function(j){
+          idx = (idx || []).concat(j); note();
+          if(input.value) search(input.value);
+        });
+      });
+    }, Promise.resolve());
+  }
+  fetch('../data/search/manifest.json').then(function(r){ return r.json(); }).then(function(mf){
+    rest = mf.slice(2);
+    var more = document.getElementById('qmore');
+    if(more) more.addEventListener('click', function(){
+      var l = rest; rest = []; more.textContent = '불러오는 중…'; load(l).then(note);
+    });
+    return load(mf.slice(0, 2));
   }).catch(function(){
     input.placeholder = '검색 인덱스를 불러오지 못했습니다';
     input.disabled = true;
@@ -336,6 +361,7 @@ def _archive_index_html(entries: list) -> str:
 <div class="sub"><a href="../index.html">&laquo; 오늘 보기</a></div></header>
 <div class="search">
 <input type="search" id="q" placeholder="제목·내용으로 검색" autocomplete="off">
+<button type="button" id="qmore" style="display:none;margin-top:8px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--accent);cursor:pointer;font-size:.82rem"></button>
 <div id="qresult"></div>
 </div>
 <ul class="arc">{items or '<li class="empty">아카이브가 아직 없습니다.</li>'}</ul>
@@ -375,18 +401,20 @@ def build_archive_index():
 
 
 def build_search_index(days: int = 180) -> int:
-    """최근 아카이브(오늘 포함) 기사를 지난 기록 검색용 경량 인덱스로 저장
-    → docs/data/search-index.json (archive/index.html의 검색창이 fetch해서 사용).
-    days: 포함할 최근 일수(파일 크기 관리용). 0/None이면 전체(retention 그대로)."""
+    """지난 기록 검색용 인덱스를 ★월별 파일★로 저장 → docs/data/search/YYYY-MM.json + manifest.json.
+
+    한 파일(search-index.json)로 두니 34MB까지 커져, 검색할 때마다 통째로 내려받고
+    갱신 때마다 통째로 다시 커밋됐다(저장소 305MB, 2026-12-15 점검). 월별로 나누면
+    지난달 파일은 내용이 그대로라 다시 올라가지 않고, 검색 화면은 최근 달부터 받는다.
+    같은 기사가 30시간 창 때문에 이틀에 걸쳐 실리므로 URL 기준 최신 것만 남긴다.
+    days: 포함할 최근 일수(0/None이면 보관분 전체)."""
     cutoff = ""
     if days:
         cutoff = (now_kst() - timedelta(days=int(days))).strftime("%Y-%m-%d")
-    entries = []
+    by_url = {}
     for p in sorted(glob.glob(os.path.join(DATA, "*.json"))):
-        if os.path.basename(p) == "search-index.json":
-            continue
         date = os.path.basename(p)[:-5]
-        if cutoff and date < cutoff:
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", date) or (cutoff and date < cutoff):
             continue
         try:
             with open(p, "r", encoding="utf-8") as f:
@@ -396,16 +424,46 @@ def build_search_index(days: int = 180) -> int:
         date = d.get("date", date)
         for g in d.get("groups", []):
             for it in g.get("items", []):
-                entries.append({
+                u = it.get("url", "")
+                if not u:
+                    continue
+                by_url[u] = {               # 뒤(최신 날짜)가 앞을 덮어쓴다
                     "d": date, "t": it.get("title", ""),
                     "s": (it.get("snippet") or "")[:120],
-                    "u": it.get("url", ""), "src": it.get("source", ""),
-                    "g": g.get("label", ""), "ts": it.get("ts", 0),
-                })
-    with open(os.path.join(DATA, "search-index.json"), "w", encoding="utf-8") as f:
-        json.dump(entries, f, ensure_ascii=False, separators=(",", ":"))
-    print(f"[render] search-index.json 작성 ({len(entries)}건)")
-    return len(entries)
+                    "u": u, "src": it.get("source", ""),
+                    "g": g.get("label", ""), "ts": int(it.get("ts", 0) or 0),
+                }
+    months = {}
+    for e in by_url.values():
+        months.setdefault(e["d"][:7], []).append(e)
+    sdir = os.path.join(DATA, "search")
+    os.makedirs(sdir, exist_ok=True)
+    manifest = []
+    for m in sorted(months, reverse=True):
+        rows = sorted(months[m], key=lambda e: (e["d"], e["ts"], e["u"]), reverse=True)
+        body = json.dumps(rows, ensure_ascii=False, separators=(",", ":"))
+        path = os.path.join(sdir, f"{m}.json")
+        old = ""
+        if os.path.exists(path):
+            with open(path, "r", encoding="utf-8") as f:
+                old = f.read()
+        if old != body:                     # 안 바뀐 달은 건드리지 않는다
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(body)
+        manifest.append({"m": m, "n": len(rows), "kb": len(body.encode("utf-8")) // 1024})
+    keep = {f"{x['m']}.json" for x in manifest} | {"manifest.json"}
+    for fn in os.listdir(sdir):             # 보관 기간을 벗어난 달 정리
+        if fn not in keep:
+            os.remove(os.path.join(sdir, fn))
+    with open(os.path.join(sdir, "manifest.json"), "w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, separators=(",", ":"))
+    legacy = os.path.join(DATA, "search-index.json")
+    if os.path.exists(legacy):
+        os.remove(legacy)
+    total = sum(x["n"] for x in manifest)
+    print(f"[render] 검색 인덱스 {len(manifest)}개월 · {total}건 · "
+          f"{sum(x['kb'] for x in manifest) / 1024:.1f}MB")
+    return total
 
 
 def main():

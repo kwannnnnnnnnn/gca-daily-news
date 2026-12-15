@@ -17,7 +17,9 @@ if ($h -lt 7 -or $h -ge 22) { exit 0 }
 $gh = (Get-Command gh -ErrorAction SilentlyContinue).Source
 if (-not $gh) { Log 'SKIP no gh'; exit 0 }
 
-$last = & $gh run list -R $repo -L 1 --json createdAt -q '.[0].createdAt' 2>$null
+# Count only the news workflow. Without -w the newest run is often the Pages deploy
+# (created ~8 min after each news run), which made every other slot SKIP -> hourly cadence.
+$last = & $gh run list -R $repo -w daily.yml -L 1 --json createdAt -q '.[0].createdAt' 2>$null
 if ($last) {
     try {
         $t0 = ([datetime]::Parse($last)).ToUniversalTime()
@@ -26,8 +28,14 @@ if ($last) {
     } catch { }
 }
 
-& $gh workflow run daily.yml -R $repo 2>$null
-if ($LASTEXITCODE -eq 0) { Log 'RUN triggered' } else { Log "FAIL exit=$LASTEXITCODE" }
+# Right after boot the network is often not ready (143 FAILs logged by 2026-12-15): retry.
+$ok = $false
+foreach ($try in 1..4) {
+    & $gh workflow run daily.yml -R $repo 2>$null
+    if ($LASTEXITCODE -eq 0) { $ok = $true; break }
+    Start-Sleep -Seconds 45
+}
+if ($ok) { Log "RUN triggered (try $try)" } else { Log "FAIL exit=$LASTEXITCODE after 4 tries" }
 
 if ((Test-Path $log) -and ((Get-Item $log).Length -gt 100KB)) {
     Get-Content $log -Tail 200 | Set-Content $log -Encoding UTF8
