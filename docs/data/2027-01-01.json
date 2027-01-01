@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T16:11:23.586539+09:00",
+  "generated_at": "2027-01-01T16:41:24.614924+09:00",
   "window_hours": 30,
   "sources": [
     "네이버뉴스(API HUB)",
@@ -9,11 +9,11 @@
   "use_naver": true,
   "preview_items": 5,
   "counts": {
-    "collected": 7165,
-    "kept": 2332,
-    "excluded": 4833,
-    "consolidated": 1189,
-    "multi": 258
+    "collected": 7069,
+    "kept": 2291,
+    "excluded": 4778,
+    "consolidated": 1165,
+    "multi": 261
   },
   "groups": [
     {
@@ -51,7 +51,7 @@
       "priority": 2,
       "page": "main",
       "preview": null,
-      "count": 85,
+      "count": 81,
       "items": [
         {
           "title": "[신년사] 추미애 지사, '공공주택 공급 확대'…남종섭 '재정위기 극복'...",
@@ -119,6 +119,26 @@
           "source_count": 2,
           "published": "2027-01-01T12:08:00+09:00",
           "ts": 1798772880.0,
+          "group": "governor",
+          "group_label": "경기도지사",
+          "flag": "예산"
+        },
+        {
+          "title": "화성특례시, 본예산 6조 1625억 원으로 전국 기초지자체 1위",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900523",
+          "snippet": "정명근 화성특례시장과 추미애 경기도지사가 화성종합경기타운 주경기장을 찾아 제108회 전국체육대회 및 제47회 전국장애인체육대회 준비상황을 점검하고 있다. 화성특례시 제공 올해 화성특례시가...",
+          "source": "hansbiz.co.kr",
+          "sources": [
+            {
+              "name": "hansbiz.co.kr",
+              "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900523",
+              "origin": "naver",
+              "title": "화성특례시, 본예산 6조 1625억 원으로 전국 기초지자체 1위"
+            }
+          ],
+          "source_count": 1,
+          "published": "2027-01-01T16:14:00+09:00",
+          "ts": 1798787640.0,
           "group": "governor",
           "group_label": "경기도지사",
           "flag": "예산"
@@ -410,16 +430,16 @@
               "title": "경기도, 공공주택지구 지정 권한 330만㎡까지 확대 제안…신도시 교통 ..."
             },
             {
-              "name": "필드뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8ta2V4YktLTjNUNklFZkdLSUYxZFp6WG9CLTVxX1lrSXJvSjJRS1JFMUtzclEwNkZkcmlWZllkLXFWY19tQ3BFYjZOd0I2R19CdnRCdUJmQWZRSC03ZWNybkFkUXF6R09x0gFsQVVfeXFMTVBrMGUwaE1NUG93TDBOMzJQQ0pWVlNtbkhvM1Z2bmVtN2R2ZlRMNUhWTTlOZ1c2OFlCMXVYNnNqS0I5Z25UcFJYQXlrbzFhMHNjbUExUFNGcWRXT3FHNFlJMHA4bFgxZTJBQ2ky?oc=5",
-              "origin": "google",
-              "title": "추미애 경기도지사, 공공주택지구 지정 권한 11배 확대·광역교통사업 예타 면제 제안"
-            },
-            {
               "name": "월드장애인사랑뉴스",
               "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5dkJjeTVFQ0JWQjhrU0ZJTmtwYUNad1BlT2oyUkdBcUJtTjRfSWpmaTNnanZmRW5NUXRLYVUzSl96QkJLWmF1WjdNZnd4WmgwbExZblBROHFhbkREOS1jQW44VTNrcWhMdEMxSUFtbw?oc=5",
               "origin": "google",
               "title": "경기도, 공공택지 지정 권한 11배 확대·광역교통사업 예타 면제 제안…추미애 지사 “도민에게 교통난·주거 불안 떠넘겨선 안 돼”"
+            },
+            {
+              "name": "필드뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8ta2V4YktLTjNUNklFZkdLSUYxZFp6WG9CLTVxX1lrSXJvSjJRS1JFMUtzclEwNkZkcmlWZllkLXFWY19tQ3BFYjZOd0I2R19CdnRCdUJmQWZRSC03ZWNybkFkUXF6R09x0gFsQVVfeXFMTVBrMGUwaE1NUG93TDBOMzJQQ0pWVlNtbkhvM1Z2bmVtN2R2ZlRMNUhWTTlOZ1c2OFlCMXVYNnNqS0I5Z25UcFJYQXlrbzFhMHNjbUExUFNGcWRXT3FHNFlJMHA4bFgxZTJBQ2ky?oc=5",
+              "origin": "google",
+              "title": "추미애 경기도지사, 공공주택지구 지정 권한 11배 확대·광역교통사업 예타 면제 제안"
             }
           ],
           "source_count": 15,
@@ -1042,43 +1062,6 @@
           "group_label": "경기도지사"
         },
         {
-          "title": "[신년사] 추미애 경기지사 \"미래산업 발전과 도민의 삶 함께 번영\"",
-          "url": "https://www.apnews.kr/news/articleView.html?idxno=3054811",
-          "snippet": "©AP신문(AP뉴스)/이미지 제공 = 경기도청 ▲추미애 경기도지사 추미애 경기도지사가 2027년 도정 운영의 방향을 도민이 체감할 수 있는 삶의 변화에 맞췄다. 첨단산업 육성과 교통 인프라 확충, 주거 안정 등 경기도의 성장...",
-          "source": "연합뉴스",
-          "sources": [
-            {
-              "name": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261230121900061?input=1195m",
-              "origin": "naver",
-              "title": "[신년사] 추미애 경기지사 \"첨단산업·도민 삶 함께 번영하는 미래\""
-            },
-            {
-              "name": "KBS",
-              "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752842&ref=A",
-              "origin": "naver",
-              "title": "추미애 신년사 “첨단산업·도민 삶 함께 번영하는 미래”"
-            },
-            {
-              "name": "AP신문",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fX0RoaWJGSGRBWDRTNEhwVzdCbHRuem5VVV9pNm9ENkJsYnBqd0VMSnNxYlNlNmt4a2xvVUUzZ1FocFlBQzN2OHpTdWxVdFB2QjlJZXF6Q1NvNGZZalNjcWpCYVhuMXAt0gFsQVVfeXFMTjFiRDVncl9vMnJiMkNhanVTYlZPMWNBd2VhTHNaRDhfZWw4NXNWemZ3WnRyVVg4MFZubHBwa3VaTURnWXNmeGdoQnpsbFlpdWt1NHMzVW1OMExscks2a2FZdElWY3RTZ0hHRTM0?oc=5",
-              "origin": "google",
-              "title": "[신년사] 추미애 경기지사 “미래산업 발전과 도민의 삶 함께 번영”"
-            },
-            {
-              "name": "매일경제 마켓",
-              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBreEtPdnBYNTdpREh2bnZMMjVEbUNqR05tOXJVVFROUUFQQlBxaFYteUJpeUVsUkRCYkpmRVU2cFBVdFJVWGFLcDNfdWpsUnM1V1E?oc=5",
-              "origin": "google",
-              "title": "[신년사] 추미애 경기지사 \"첨단산업·도민 삶 함께 번영하는 미래\""
-            }
-          ],
-          "source_count": 4,
-          "published": "2026-12-31T16:30:00+09:00",
-          "ts": 1798702200.0,
-          "group": "governor",
-          "group_label": "경기도지사"
-        },
-        {
           "title": "[2027년 신년사] 추미애 경기도지사 신년사",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12RDR2R0M2VFg2MEw3RGVCMFUxVkVtY01FTW9sa1NhTmFRUmZONmo3eWRIaUdZcE54S19GaEI4RWhwV1U3TS10ZHR6Uk0xbHBVTG9aUjE1SGpjVnlGbi13?oc=5",
           "snippet": "",
@@ -1113,19 +1096,19 @@
           "title": "[2027 신년기획] 추미애 경기도지사, 2027년 철도·주거·반도체 중심 도...",
           "url": "https://www.ekn.kr/web/view.php?key=20270101027250317",
           "snippet": "경기=에너지경제신문 송기우 기자 추미애 경기도지사가 2027년 신년사를 통해 철도 교통망 확충과 공공주택 공급 확대, 반도체 클러스터 조성 등을 주요 도정 방향으로 제시했다. 추 지사는 경기도지사 취임 이후 처음...",
-          "source": "투어코리아",
+          "source": "에너지경제신문",
           "sources": [
-            {
-              "name": "투어코리아",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80VWpkM0dRU01JN3phQjVnTXlQVW5hTGdtVVM1dzRtZ2RFRF9iNmRabEhOQzlISVZOczdfZkFFdFZHNlhUY1lHV29WVFFvcHRpRFpIX3hIQlJ2c2NrcUF6TFFBa0UzbU9Zdi1MYmRn?oc=5",
-              "origin": "google",
-              "title": "[신년사] 추미애 경기지사 “도민의 소망이 경기도의 성과”…철도·주거·반도체에 정책 역량 집중"
-            },
             {
               "name": "에너지경제신문",
               "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVX2J3ZDdqaUEzb3VFTkU4ZFFiYmNmLWV3MzctS00yM0JYdE1hRVBBYWZ1T2EzZUxkN09PMXNNdkR6eXF0WmZLRnRoMXRkWVpYaWF2T3BPTzdZMDRoNUFUTkVydw?oc=5",
               "origin": "google",
               "title": "[2027 신년기획] 추미애 경기도지사, 2027년 철도·주거·반도체 중심 도정 추진"
+            },
+            {
+              "name": "https://www.newscenterkorea.com/",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82VldRTVl2QmxzUUwzNFp5Z0hPbFpYSVA2aXd2dmFmbkNJUFFPNXEza2tHQ294OTE1WnVzal9HZFVPTV8tQVBWUjV3Z2JaU2RfU19MUEVKNVdjdWZGWTNWcGNJQ250TlkwTk11dkozT09Jdw?oc=5",
+              "origin": "google",
+              "title": "철도·반도체 길 뚫고 곳간은 ‘비상’…추미애 도정 6개월의 명암 - https://www.newscenterkorea.com/"
             },
             {
               "name": "필드뉴스",
@@ -1203,6 +1186,37 @@
           "group_label": "경기도지사"
         },
         {
+          "title": "[신년사] 추미애 경기지사 \"미래산업 발전과 도민의 삶 함께 번영\"",
+          "url": "https://www.apnews.kr/news/articleView.html?idxno=3054811",
+          "snippet": "©AP신문(AP뉴스)/이미지 제공 = 경기도청 ▲추미애 경기도지사 추미애 경기도지사가 2027년 도정 운영의 방향을 도민이 체감할 수 있는 삶의 변화에 맞췄다. 첨단산업 육성과 교통 인프라 확충, 주거 안정 등 경기도의 성장...",
+          "source": "연합뉴스",
+          "sources": [
+            {
+              "name": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261230121900061?input=1195m",
+              "origin": "naver",
+              "title": "[신년사] 추미애 경기지사 \"첨단산업·도민 삶 함께 번영하는 미래\""
+            },
+            {
+              "name": "AP신문",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fX0RoaWJGSGRBWDRTNEhwVzdCbHRuem5VVV9pNm9ENkJsYnBqd0VMSnNxYlNlNmt4a2xvVUUzZ1FocFlBQzN2OHpTdWxVdFB2QjlJZXF6Q1NvNGZZalNjcWpCYVhuMXAt0gFsQVVfeXFMTjFiRDVncl9vMnJiMkNhanVTYlZPMWNBd2VhTHNaRDhfZWw4NXNWemZ3WnRyVVg4MFZubHBwa3VaTURnWXNmeGdoQnpsbFlpdWt1NHMzVW1OMExscks2a2FZdElWY3RTZ0hHRTM0?oc=5",
+              "origin": "google",
+              "title": "[신년사] 추미애 경기지사 “미래산업 발전과 도민의 삶 함께 번영”"
+            },
+            {
+              "name": "매일경제 마켓",
+              "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBreEtPdnBYNTdpREh2bnZMMjVEbUNqR05tOXJVVFROUUFQQlBxaFYteUJpeUVsUkRCYkpmRVU2cFBVdFJVWGFLcDNfdWpsUnM1V1E?oc=5",
+              "origin": "google",
+              "title": "[신년사] 추미애 경기지사 \"첨단산업·도민 삶 함께 번영하는 미래\""
+            }
+          ],
+          "source_count": 3,
+          "published": "2026-12-31T16:30:00+09:00",
+          "ts": 1798702200.0,
+          "group": "governor",
+          "group_label": "경기도지사"
+        },
+        {
           "title": "추미애 경기도지사 \"출퇴근길 줄이고 내 집 마련 기회 넓히겠다\"",
           "url": "https://www.asiatime.co.kr/article/20261231500135",
           "snippet": "철도사업 29개 국가계획안 반영·광교 지분적립형 분양 성과 강조 반도체 산업과 농촌 상생 약속 추미애... 여러분의 행복이 경기도의 행복입니다. 새해 복 많이 받으십시오. 2027년 1월 1일 경기도지사 추미애",
@@ -1255,6 +1269,31 @@
           "source_count": 2,
           "published": "2027-01-01T09:58:00+09:00",
           "ts": 1798765080.0,
+          "group": "governor",
+          "group_label": "경기도지사"
+        },
+        {
+          "title": "[2027 신년사] 추미애 경기도지사 “도민의 소망을 성과로… GTX·반도체·주거 혁신에 속도”",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DNzNQbGNtRVZNNEFzYktVYzg4N3hUeVVNelZNOXpEbC1QUnRSZUdtUHFTTHIwYk1UWlByVGw3U0xpSWhvY3gzc1Eya1FRb3lIbUtXeTc4ekpTQkpxVFBtOEY3MA?oc=5",
+          "snippet": "",
+          "source": "뉴스팍",
+          "sources": [
+            {
+              "name": "뉴스팍",
+              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DNzNQbGNtRVZNNEFzYktVYzg4N3hUeVVNelZNOXpEbC1QUnRSZUdtUHFTTHIwYk1UWlByVGw3U0xpSWhvY3gzc1Eya1FRb3lIbUtXeTc4ekpTQkpxVFBtOEY3MA?oc=5",
+              "origin": "google",
+              "title": "[2027 신년사] 추미애 경기도지사 “도민의 소망을 성과로… GTX·반도체·주거 혁신에 속도”"
+            },
+            {
+              "name": "투어코리아",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80VWpkM0dRU01JN3phQjVnTXlQVW5hTGdtVVM1dzRtZ2RFRF9iNmRabEhOQzlISVZOczdfZkFFdFZHNlhUY1lHV29WVFFvcHRpRFpIX3hIQlJ2c2NrcUF6TFFBa0UzbU9Zdi1MYmRn?oc=5",
+              "origin": "google",
+              "title": "[신년사] 추미애 경기지사 “도민의 소망이 경기도의 성과”…철도·주거·반도체에 정책 역량 집중"
+            }
+          ],
+          "source_count": 2,
+          "published": "2027-01-01T09:00:11+09:00",
+          "ts": 1798761611.0,
           "group": "governor",
           "group_label": "경기도지사"
         },
@@ -1561,25 +1600,6 @@
           "group_label": "경기도지사"
         },
         {
-          "title": "[2027 신년사] 추미애 경기도지사 “도민의 소망을 성과로… GTX·반도체·주거 혁신에 속도”",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DNzNQbGNtRVZNNEFzYktVYzg4N3hUeVVNelZNOXpEbC1QUnRSZUdtUHFTTHIwYk1UWlByVGw3U0xpSWhvY3gzc1Eya1FRb3lIbUtXeTc4ekpTQkpxVFBtOEY3MA?oc=5",
-          "snippet": "",
-          "source": "뉴스팍",
-          "sources": [
-            {
-              "name": "뉴스팍",
-              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DNzNQbGNtRVZNNEFzYktVYzg4N3hUeVVNelZNOXpEbC1QUnRSZUdtUHFTTHIwYk1UWlByVGw3U0xpSWhvY3gzc1Eya1FRb3lIbUtXeTc4ekpTQkpxVFBtOEY3MA?oc=5",
-              "origin": "google",
-              "title": "[2027 신년사] 추미애 경기도지사 “도민의 소망을 성과로… GTX·반도체·주거 혁신에 속도”"
-            }
-          ],
-          "source_count": 1,
-          "published": "2027-01-01T09:00:11+09:00",
-          "ts": 1798761611.0,
-          "group": "governor",
-          "group_label": "경기도지사"
-        },
-        {
           "title": "[신년사] 추미애 \"도민의 꿈이 경기도의 미래…2027년 더 힘차게 뛰겠다...",
           "url": "https://news.tf.co.kr/read/national/2407803.htm",
           "snippet": "추미애 경기도지사가 2027년 새해를 맞아 GTX-D·E·F와 경기남부광역철도 등 29개 철도사업 추진, 공공주택 공급... 다음은 추미애 경기도지사 신년사 전문. 존경하고 사랑하는 1425만 경기도민 여러분! 희망찬 2027년 새해가...",
@@ -1671,6 +1691,25 @@
           "source_count": 1,
           "published": "2027-01-01T01:38:17+09:00",
           "ts": 1798735097.0,
+          "group": "governor",
+          "group_label": "경기도지사"
+        },
+        {
+          "title": "열린도지사실",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OV0lJMXZhYWRkOF9ZNEozNzVpSUNCbm50YUU5SnJhWWNQa05kQktqTndWUDhXdHd4d055R0hQVXZCeF91MmYwd0VpVzY4TXozb3JFeWx6YTlhZ0xPOEd2MU9ya1d4aDZjSE4tN0lsTk1HS3c?oc=5",
+          "snippet": "",
+          "source": "경기도청",
+          "sources": [
+            {
+              "name": "경기도청",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OV0lJMXZhYWRkOF9ZNEozNzVpSUNCbm50YUU5SnJhWWNQa05kQktqTndWUDhXdHd4d055R0hQVXZCeF91MmYwd0VpVzY4TXozb3JFeWx6YTlhZ0xPOEd2MU9ya1d4aDZjSE4tN0lsTk1HS3c?oc=5",
+              "origin": "google",
+              "title": "열린도지사실"
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-31T23:25:01+09:00",
+          "ts": 1798727101.0,
           "group": "governor",
           "group_label": "경기도지사"
         },
@@ -1998,25 +2037,6 @@
           "group_label": "경기도지사"
         },
         {
-          "title": "철도·반도체 길 뚫고 곳간은 ‘비상’…추미애 도정 6개월의 명암 - https://www.newscenterkorea.com/",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82VldRTVl2QmxzUUwzNFp5Z0hPbFpYSVA2aXd2dmFmbkNJUFFPNXEza2tHQ294OTE1WnVzal9HZFVPTV8tQVBWUjV3Z2JaU2RfU19MUEVKNVdjdWZGWTNWcGNJQ250TlkwTk11dkozT09Jdw?oc=5",
-          "snippet": "",
-          "source": "https://www.newscenterkorea.com/",
-          "sources": [
-            {
-              "name": "https://www.newscenterkorea.com/",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82VldRTVl2QmxzUUwzNFp5Z0hPbFpYSVA2aXd2dmFmbkNJUFFPNXEza2tHQ294OTE1WnVzal9HZFVPTV8tQVBWUjV3Z2JaU2RfU19MUEVKNVdjdWZGWTNWcGNJQ250TlkwTk11dkozT09Jdw?oc=5",
-              "origin": "google",
-              "title": "철도·반도체 길 뚫고 곳간은 ‘비상’…추미애 도정 6개월의 명암 - https://www.newscenterkorea.com/"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T16:18:20+09:00",
-          "ts": 1798701500.0,
-          "group": "governor",
-          "group_label": "경기도지사"
-        },
-        {
           "title": "'대반전' SSG 떠나는 문학에 또 돔구장 짓는다고? 왜 대구, 수원 탈락했...",
           "url": "https://www.sportschosun.com/baseball/2026-12-31/202612310100178680013380",
           "snippet": "지난 23일에는 추미애 경기도지사와 이재준 수원시장 등이 참석한 가운데 돔구장 유치 결의대회까지 열었다. 대구는 최종 후보지 3곳 가운데 유일한 비수도권 도시였다. 수도권에 집중된 대형 공연 인프라와 정부의 지역...",
@@ -2032,25 +2052,6 @@
           "source_count": 1,
           "published": "2026-12-31T16:09:00+09:00",
           "ts": 1798700940.0,
-          "group": "governor",
-          "group_label": "경기도지사"
-        },
-        {
-          "title": "열린도지사실",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OV0lJMXZhYWRkOF9ZNEozNzVpSUNCbm50YUU5SnJhWWNQa05kQktqTndWUDhXdHd4d055R0hQVXZCeF91MmYwd0VpVzY4TXozb3JFeWx6YTlhZ0xPOEd2MU9ya1d4aDZjSE4tN0lsTk1HS3c?oc=5",
-          "snippet": "",
-          "source": "경기도청",
-          "sources": [
-            {
-              "name": "경기도청",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OV0lJMXZhYWRkOF9ZNEozNzVpSUNCbm50YUU5SnJhWWNQa05kQktqTndWUDhXdHd4d055R0hQVXZCeF91MmYwd0VpVzY4TXozb3JFeWx6YTlhZ0xPOEd2MU9ya1d4aDZjSE4tN0lsTk1HS3c?oc=5",
-              "origin": "google",
-              "title": "열린도지사실"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T15:34:07+09:00",
-          "ts": 1798698847.0,
           "group": "governor",
           "group_label": "경기도지사"
         },
@@ -2243,82 +2244,6 @@
           "ts": 1798689724.0,
           "group": "governor",
           "group_label": "경기도지사"
-        },
-        {
-          "title": "추미애 경기도지사 첫 신년사…75조 재원부터 따져야",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvenczazBHWHpTOFlENWRCLXRobXJqMlFqd3U4UTRtamR1c3NMWThhTk8wVXo3anVzVkE5ZktzeVNyTHpEeVJMemlTZw?oc=5",
-          "snippet": "",
-          "source": "뉴스8080",
-          "sources": [
-            {
-              "name": "뉴스8080",
-              "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvenczazBHWHpTOFlENWRCLXRobXJqMlFqd3U4UTRtamR1c3NMWThhTk8wVXo3anVzVkE5ZktzeVNyTHpEeVJMemlTZw?oc=5",
-              "origin": "google",
-              "title": "추미애 경기도지사 첫 신년사…75조 재원부터 따져야"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T10:29:26+09:00",
-          "ts": 1798680566.0,
-          "group": "governor",
-          "group_label": "경기도지사"
-        },
-        {
-          "title": "검사 직접수사 시대 막 내렸다…미제 사건은 18만 건",
-          "url": "https://www.sisajournal.com/news/articleView.html?idxno=399293",
-          "snippet": "고려아연·추미애 사건 불기소…노태우 비자금 의혹은 중수청으로 올해 검사 247명 사직해 역대 최다... 서울동부지방공소청도 같은 날 추미애 경기도지사의 군무이탈방조 혐의와 아들 서아무개씨의 군무이탈 혐의를...",
-          "source": "시사저널",
-          "sources": [
-            {
-              "name": "시사저널",
-              "url": "https://www.sisajournal.com/news/articleView.html?idxno=399293",
-              "origin": "naver",
-              "title": "검사 직접수사 시대 막 내렸다…미제 사건은 18만 건"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T10:14:00+09:00",
-          "ts": 1798679640.0,
-          "group": "governor",
-          "group_label": "경기도지사"
-        },
-        {
-          "title": "추미애 \"축산단지 집적·현대화 구상…경기북부 최적지\"",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917840&plink=ORI&cooper=NAVER",
-          "snippet": "▲ 경기도 12월 월간회의 모습 추미애 경기도지사는 경기북부에 축산단지를 집적·현대화해 지역 균형발전을 꾀하는 구상을 밝혔습니다. 추 지사는 어제(30일) 경기도 북부청사에서 행정1·2부지사와 경제부지사...",
-          "source": "SBS",
-          "sources": [
-            {
-              "name": "SBS",
-              "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917840&plink=ORI&cooper=NAVER",
-              "origin": "naver",
-              "title": "추미애 \"축산단지 집적·현대화 구상…경기북부 최적지\""
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T10:09:00+09:00",
-          "ts": 1798679340.0,
-          "group": "governor",
-          "group_label": "경기도지사"
-        },
-        {
-          "title": "경기도, 아파트까지 번진 소나무재선충병...내년 3월까지 예방주사 당부",
-          "url": "https://www.ajunews.com/view/20261231100336126",
-          "snippet": "com [사진=경기도] 경기도(지사 추미애)가 산림을 넘어 아파트 등 도민 생활공간으로 확산하고 있는 소나무재선충병 피해를 막기 위해 내년 3월까지 예방나무주사를 실시하는 등 공동주택의 적극적인 예방관리를...",
-          "source": "아주경제",
-          "sources": [
-            {
-              "name": "아주경제",
-              "url": "https://www.ajunews.com/view/20261231100336126",
-              "origin": "naver",
-              "title": "경기도, 아파트까지 번진 소나무재선충병...내년 3월까지 예방주사 당부"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T10:08:00+09:00",
-          "ts": 1798679280.0,
-          "group": "governor",
-          "group_label": "경기도지사"
         }
       ]
     },
@@ -2379,12 +2304,6 @@
               "title": "경기도, 담배소비세 활용 소방 재원 확보 환영…소방공무원 인건비 국고..."
             },
             {
-              "name": "hansbiz.co.kr",
-              "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900419",
-              "origin": "naver",
-              "title": "홍은광 경기도 대변인, \"소방 인건비 국고 지원 법제화해야\""
-            },
-            {
               "name": "서울신문",
               "url": "https://www.seoul.co.kr/news/publicnews/local_govern/2026/12/31/20261231500242?wlog_tag3=naver",
               "origin": "naver",
@@ -2409,7 +2328,7 @@
               "title": "추미애 \"국가직 소방공무원 인건비, 국가가 책임져야\""
             }
           ],
-          "source_count": 12,
+          "source_count": 11,
           "published": "2026-12-31T13:00:00+09:00",
           "ts": 1798689600.0,
           "group": "gg_council",
@@ -2530,7 +2449,7 @@
       "priority": 4,
       "page": "main",
       "preview": null,
-      "count": 6,
+      "count": 5,
       "items": [
         {
           "title": "남양주시, 시민 제안으로 만든 양 캐릭터 '남양이' 공개",
@@ -2545,12 +2464,6 @@
               "title": "남양주시, 시민 제안으로 만든 양 캐릭터 '남양이' 공개"
             },
             {
-              "name": "문화일보",
-              "url": "https://www.munhwa.com/article/11642450?ref=naver",
-              "origin": "naver",
-              "title": "시민 문자 한 통에서 탄생… 남양주시, 양의 해 캐릭터 ‘남양이’ 공개"
-            },
-            {
               "name": "머니투데이",
               "url": "https://www.mt.co.kr/policy/2026/12/31/2026123110010684192",
               "origin": "naver",
@@ -2561,6 +2474,18 @@
               "url": "https://www.yna.co.kr/view/AKR20261231058400060?input=1195m",
               "origin": "naver",
               "title": "남양주시, 내년 시즌형 캐릭터 '남양이' 제작"
+            },
+            {
+              "name": "문화일보",
+              "url": "https://www.munhwa.com/article/11642450?ref=naver",
+              "origin": "naver",
+              "title": "시민 문자 한 통에서 탄생… 남양주시, 양의 해 캐릭터 ‘남양이’ 공개"
+            },
+            {
+              "name": "일간투데이",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LdGZEbk8yTUxtdC1TRU1oSzdXLUtxdVR3S2N4RG1lTkgwWlhKSm1wTVlTTUlnREpHQ0FkUmQ3VENueHVoa3JFeFllWjNlcEt5YWYyak4yQWRvdWFnc19ncl9oZHRmOGZpTG5z?oc=5",
+              "origin": "google",
+              "title": "남양주시, 시민의 문자 한 통에서 탄생한 양의 해 캐릭터 ‘남양이’ 공개"
             },
             {
               "name": "투어코리아",
@@ -2611,12 +2536,6 @@
               "title": "남양주시, 시민의 문자 한 통에서 탄생한 양의 해 캐릭터 '남양이' 공개"
             },
             {
-              "name": "일간투데이",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LdGZEbk8yTUxtdC1TRU1oSzdXLUtxdVR3S2N4RG1lTkgwWlhKSm1wTVlTTUlnREpHQ0FkUmQ3VENueHVoa3JFeFllWjNlcEt5YWYyak4yQWRvdWFnc19ncl9oZHRmOGZpTG5z?oc=5",
-              "origin": "google",
-              "title": "남양주시, 시민의 문자 한 통에서 탄생한 양의 해 캐릭터 ‘남양이’ 공개"
-            },
-            {
               "name": "열린뉴스통신",
               "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80SVA3SUZfc3FTSEp0aC1QNFdZTEkxTk53MXY2THU2bGgxQVZwdFlzZFM0amNDLUlRdU5Fa2d2OWE5ZVdielBBMHM3S1NROWs5TlBsVVpGenB0QW1RanF6TFJKU19NQQ?oc=5",
               "origin": "google",
@@ -2638,37 +2557,6 @@
           "source_count": 16,
           "published": "2026-12-31T18:13:00+09:00",
           "ts": 1798708380.0,
-          "group": "province",
-          "group_label": "경기도(콘텐츠 관련)"
-        },
-        {
-          "title": "여주 강천섬, 뜨개 콘텐츠로 관광객 2만5000명 유치…체류형 관광 가능성 확인",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5MNGFQWWY2bFR5emxiUlc1LWlvdmRwejlCN2VUWmUxRHB3M0lhQk5lbUR0RTVwLXV6enUwRHFhaXZjVWRPNGM5QV9B?oc=5",
-          "snippet": "",
-          "source": "뉴스N연합",
-          "sources": [
-            {
-              "name": "뉴스N연합",
-              "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5MNGFQWWY2bFR5emxiUlc1LWlvdmRwejlCN2VUWmUxRHB3M0lhQk5lbUR0RTVwLXV6enUwRHFhaXZjVWRPNGM5QV9B?oc=5",
-              "origin": "google",
-              "title": "여주 강천섬, 뜨개 콘텐츠로 관광객 2만5000명 유치…체류형 관광 가능성 확인"
-            },
-            {
-              "name": "유스연합",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ReUpYVFhrUmtmT3VHYWtWOWV4WlIzaThoVURXQ0JMM0hROU1Lck81UzRiUmxNSURqcmVOd2piVkh2OGNZYlBYTEtIdFM2ODZlMWow?oc=5",
-              "origin": "google",
-              "title": "여주 강천섬, 뜨개 콘텐츠로 관광객 2만5000명 유치…체류형 관광 가능성 확인"
-            },
-            {
-              "name": "한국공공정책신문",
-              "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1NZmQ5eXNzaWx5dDhpT1d2TXk5SmhkQlNaOTg0bnJreU8wRTlfUFFKb1ZtYk83RURQY256TS1manVsc2lI?oc=5",
-              "origin": "google",
-              "title": "여주 강천섬, 뜨개 콘텐츠로 관광객 2만5000명 유치…체류형 관광 가능성 확인"
-            }
-          ],
-          "source_count": 3,
-          "published": "2026-12-31T10:17:37+09:00",
-          "ts": 1798679857.0,
           "group": "province",
           "group_label": "경기도(콘텐츠 관련)"
         },
@@ -2878,6 +2766,26 @@
       "preview": null,
       "count": 29,
       "items": [
+        {
+          "title": "경기도일자리재단이 4일 굿잡노동조합과 용인시 동물보호단체 '행강'을 찾아 보호동물 돌봄 봉사와 후원물품을 전달하고 기념 촬영했다. 경기도일자리재단 제공.",
+          "url": "https://news.google.com/rss/articles/CBMijwtBVV95cUxOOWxXN0ZYeGQyM3Y3TUMtMFdrVDc0NlE0R1RzR1ZqNUthckVQQWs2OFUxaWMyNjVRcVpSY0Z6UUljQ0NpWkNzNEdJWWFoWnR2enlnaXhDWXU1ZGxlcWRIRXI5ejFYWC01V0ZTeFc2QVFOOHE2SElXUnF0cFN1bWNjQkowRi15bXBlVFZrc0s3ekdXYWhOcnpKM1liTlJIUmJKbjQyS1JVbzhTYzBESGRyUHp4RGtkZzVkWG9wRDRDR3dzcmVuZmFEZjN4UjBBOXRISWZBZDBCQUZScnVUYXhyYW9tRTRGNFNUZzYtRmg5S2d1STBEZzhWcmdqNjdRN1k1ZG80M3FodEtlcV9Sb2JrMUdXQ2t0alViOFhTeElETklwSjByVU80N1F1dUVQMFh3NmtqT1hnU3dMbVFNeHNJTmkwTERQdUI4SnRrdEFtTUV2cW9qdUVoYTZoZ0dwYjktYTdVN3c2UE5KeElTTHAtV0NhNURYVnR0UjBCM3p3akQ1dVl0YXJyQktkZTY4TGpGUTYxdVplUGx4MGxlWUtqWV9mMU9VTU84dDgxSVJLUldhLTBSdDFyLWM4Mk1OOWw0WUtUREQtZ3JJdWd1YTk4Z3RHNUk4akc0bElsU3pjX3ZOWGJIdEdLb3M1am5HZ0lRSEppa2pOQ2xZNVlfNFN1SFhjUXdpaFk2V2RIZ25nYVZyZU9aU3pRdjV0TGhBdFFuaDF5UzRrX2ZRbVZHN2o4cnhLS25xOGl0Z3JrdDktWXkxcHEwbl90MGNEV0NUYnVYcFJUbWliNlhHTk9FVy1DdHJnN0FXT3Z4N2J2aTBUVlVVUlQtcFI3bm1lUFVzYTdOa2hfbnY0Zzl4NkpvM3hkbm93bEhBLW05ME52dVNYUXhPTHFWUkJ1c1NfNGZJYUxGQ0NtSXdtYTB5amR2T3BfWE1fZlQ0czI0a3IwNkxjNmFVbVg2MnFJdDNodDE3VC1aXzNXd18wdzdIQ1l0cTVDY1ZaWWp2V2F3MjJaVDlsbkx3TmZ5SHdFTGFOQkxSRllPTDhXX3RxbzFOUTUzMVFnZXVRUHc1UUQ5UXpfcXA2cXEtZlZTWHVETjcxLU5JOEF0WE9TRTVIZVZuMWg5RFJTTHVSTnBlVV9KeEtXeXgwUVUwdmxrcmt0bW83Qmo0bTQ0V2FuOXZDd1piTVRNYWU4UUV2YVA5S0ZJWlo5X3dsOUY1VmVlMnByTVI2RmhibGYtZFhMM09GakR0RzJQYlBMeWhVUnlMamppcnQ1eTVMamFZeXNNZjU5bmtVUXdBZnBYUUpNaE1lRng4N1RJbG1tZWdRSDlaQkV6cEdHR2NBNHNRVW53SlcyQl9iUFQ5V3dwdURoUnVpZzVZWGljdWNmT0gxZnA0ZUQ5ZzNSRHhrUlgtWENnSGRITlRfQ3BKZ2hoSUdvWElSeUt0d2tPNWNwdVFDQjZyNG9GRjA4dUUySzJfZWtVdVgxdTZ3WjlPdUJ6NE9VYXREZDBCbUdCZHFiTTJVUGVDQlhQYjNyQU9ZbjdqbnB0U3dxX1VzaGpyclVuR2JFalFXLVBxT013cHJrS1NWTUw5Y0lIUW9qbTBCZ3p2Y3JmYmgxaHFkRTQ4WDBKdXRSSXNiemtvYzdLVkxQTWtEbHJuZUtGLVVfSVJ2MW1EaTYwNy1TMG44QmJmb3JsUWpmbzZ3U1k3bUhwQmtWNUtRMS1jRjNoNzFJNzFGUDRNbm8tZEJ5Sm5CZDdjS3hsRFNZUlZJRkp6NnFfZ0V2bVltenJEaGxBby1oRWEtVFd2alBhSXVraHcyZ0dYWm91ZzhtYkRkWDhYTFQtLU5UNTZSelIyMmo5eXhkam15X0Z6dWstazViVGU0MmRLYnd4djMyaERnazNlRERRd3lZ?oc=5",
+          "snippet": "",
+          "source": "전자신문",
+          "sources": [
+            {
+              "name": "전자신문",
+              "url": "https://news.google.com/rss/articles/CBMijwtBVV95cUxOOWxXN0ZYeGQyM3Y3TUMtMFdrVDc0NlE0R1RzR1ZqNUthckVQQWs2OFUxaWMyNjVRcVpSY0Z6UUljQ0NpWkNzNEdJWWFoWnR2enlnaXhDWXU1ZGxlcWRIRXI5ejFYWC01V0ZTeFc2QVFOOHE2SElXUnF0cFN1bWNjQkowRi15bXBlVFZrc0s3ekdXYWhOcnpKM1liTlJIUmJKbjQyS1JVbzhTYzBESGRyUHp4RGtkZzVkWG9wRDRDR3dzcmVuZmFEZjN4UjBBOXRISWZBZDBCQUZScnVUYXhyYW9tRTRGNFNUZzYtRmg5S2d1STBEZzhWcmdqNjdRN1k1ZG80M3FodEtlcV9Sb2JrMUdXQ2t0alViOFhTeElETklwSjByVU80N1F1dUVQMFh3NmtqT1hnU3dMbVFNeHNJTmkwTERQdUI4SnRrdEFtTUV2cW9qdUVoYTZoZ0dwYjktYTdVN3c2UE5KeElTTHAtV0NhNURYVnR0UjBCM3p3akQ1dVl0YXJyQktkZTY4TGpGUTYxdVplUGx4MGxlWUtqWV9mMU9VTU84dDgxSVJLUldhLTBSdDFyLWM4Mk1OOWw0WUtUREQtZ3JJdWd1YTk4Z3RHNUk4akc0bElsU3pjX3ZOWGJIdEdLb3M1am5HZ0lRSEppa2pOQ2xZNVlfNFN1SFhjUXdpaFk2V2RIZ25nYVZyZU9aU3pRdjV0TGhBdFFuaDF5UzRrX2ZRbVZHN2o4cnhLS25xOGl0Z3JrdDktWXkxcHEwbl90MGNEV0NUYnVYcFJUbWliNlhHTk9FVy1DdHJnN0FXT3Z4N2J2aTBUVlVVUlQtcFI3bm1lUFVzYTdOa2hfbnY0Zzl4NkpvM3hkbm93bEhBLW05ME52dVNYUXhPTHFWUkJ1c1NfNGZJYUxGQ0NtSXdtYTB5amR2T3BfWE1fZlQ0czI0a3IwNkxjNmFVbVg2MnFJdDNodDE3VC1aXzNXd18wdzdIQ1l0cTVDY1ZaWWp2V2F3MjJaVDlsbkx3TmZ5SHdFTGFOQkxSRllPTDhXX3RxbzFOUTUzMVFnZXVRUHc1UUQ5UXpfcXA2cXEtZlZTWHVETjcxLU5JOEF0WE9TRTVIZVZuMWg5RFJTTHVSTnBlVV9KeEtXeXgwUVUwdmxrcmt0bW83Qmo0bTQ0V2FuOXZDd1piTVRNYWU4UUV2YVA5S0ZJWlo5X3dsOUY1VmVlMnByTVI2RmhibGYtZFhMM09GakR0RzJQYlBMeWhVUnlMamppcnQ1eTVMamFZeXNNZjU5bmtVUXdBZnBYUUpNaE1lRng4N1RJbG1tZWdRSDlaQkV6cEdHR2NBNHNRVW53SlcyQl9iUFQ5V3dwdURoUnVpZzVZWGljdWNmT0gxZnA0ZUQ5ZzNSRHhrUlgtWENnSGRITlRfQ3BKZ2hoSUdvWElSeUt0d2tPNWNwdVFDQjZyNG9GRjA4dUUySzJfZWtVdVgxdTZ3WjlPdUJ6NE9VYXREZDBCbUdCZHFiTTJVUGVDQlhQYjNyQU9ZbjdqbnB0U3dxX1VzaGpyclVuR2JFalFXLVBxT013cHJrS1NWTUw5Y0lIUW9qbTBCZ3p2Y3JmYmgxaHFkRTQ4WDBKdXRSSXNiemtvYzdLVkxQTWtEbHJuZUtGLVVfSVJ2MW1EaTYwNy1TMG44QmJmb3JsUWpmbzZ3U1k3bUhwQmtWNUtRMS1jRjNoNzFJNzFGUDRNbm8tZEJ5Sm5CZDdjS3hsRFNZUlZJRkp6NnFfZ0V2bVltenJEaGxBby1oRWEtVFd2alBhSXVraHcyZ0dYWm91ZzhtYkRkWDhYTFQtLU5UNTZSelIyMmo5eXhkam15X0Z6dWstazViVGU0MmRLYnd4djMyaERnazNlRERRd3lZ?oc=5",
+              "origin": "google",
+              "title": "경기도일자리재단이 4일 굿잡노동조합과 용인시 동물보호단체 '행강'을 찾아 보호동물 돌봄 봉사와 후원물품을 전달하고 기념 촬영했다. 경기도일자리재단 제공."
+            }
+          ],
+          "source_count": 1,
+          "published": "2027-01-01T08:23:41+09:00",
+          "ts": 1798759421.0,
+          "group": "gg_agencies",
+          "group_label": "경기도 산하기관",
+          "flag": "경영·혁신"
+        },
         {
           "title": "GH, 남양주왕숙 '시도 20호선' 4→6차로 확장…내년 상반기 착공 목표",
           "url": "https://www.thepublic.kr/news/articleView.html?idxno=333824",
@@ -3180,67 +3088,6 @@
           "group_label": "경기도 산하기관"
         },
         {
-          "title": "중소기업 기능 수요 40.3% 추가 업무…경기도일자리재단 직무 발굴 연구",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KVG9ySS1EaXBSd2hpSkZPVGp2Yy1wN2JhWWlYb0E2dDhmTjdKRzNrT0RQT0Flb0YycGNBQzVyU21mUktPWC1YUjJlemVMd24tMDJ4SUlYNU05c2lzYjc3NkdjQVdiRW84VVE?oc=5",
-          "snippet": "",
-          "source": "한국투데이",
-          "sources": [
-            {
-              "name": "한국투데이",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KVG9ySS1EaXBSd2hpSkZPVGp2Yy1wN2JhWWlYb0E2dDhmTjdKRzNrT0RQT0Flb0YycGNBQzVyU21mUktPWC1YUjJlemVMd24tMDJ4SUlYNU05c2lzYjc3NkdjQVdiRW84VVE?oc=5",
-              "origin": "google",
-              "title": "중소기업 기능 수요 40.3% 추가 업무…경기도일자리재단 직무 발굴 연구"
-            },
-            {
-              "name": "메트로신문",
-              "url": "https://www.metroseoul.co.kr/article/20261229500061",
-              "origin": "naver",
-              "title": "경기도일자리재단, 중장년 맞춤형 직무 발굴 방안 제시"
-            },
-            {
-              "name": "실버아이뉴스",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oeXd3MWtaLXB2X0s2VllOTHYtblJMa1A3dFktdDByN0ZiMXBOWDIyVGRxWENrRkhycWtBcXlQVlc2SkF2SlhWQ3JDRU40YkNpSWJJV3NKY3gyY3d1MGwtbDV6SjBoSjd2Z2JzT2NB0gFyQVVfeXFMTzVFYmwtRXJ5Nlo4d1dLZE9DUmVGNE12UlpEV3E2Ti14cVBGTWhFNGhIVTZjbXFLUkdHRkxNdEhNeUZ5ZU0wOGctWUNDYXFrclNuajRMWWh2RnpjdzZINUpqZzFRbGZ1a3FzdDFwb09IVGh3?oc=5",
-              "origin": "google",
-              "title": "경기도일자리재단, 중장년 직무 발굴 방안 제시"
-            },
-            {
-              "name": "글로벌에픽",
-              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LWndjaXVqMmN6UWVpWWd5SHppd3U1REgwNkFPbDU3dDRCa3hkMFZseWd3bmNETFJWNzRrWU1uOVJWNVNlalFNSTFfMFVCbkhvYnJrNmt5UkVsME9TTHBWTHo1eWRiVVBXcEhYMzlMX2pjVEhoUlphN2M3a2Y?oc=5",
-              "origin": "google",
-              "title": "경기도일자리재단, 중장년 직무 발굴 방안 제시"
-            },
-            {
-              "name": "광역행정신문",
-              "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA2ck5faGFyNnJTMk5CN3dIaDlBYWdxdTNMUGQ5dEtrbnBsVVNXTDFXbmFmWGFRWi1rZkFjWndrLUwzYkxf?oc=5",
-              "origin": "google",
-              "title": "경기도일자리재단, 중장년 직무 발굴 방안 제시"
-            },
-            {
-              "name": "디스커버리뉴스(DISCOVERYNEWS)",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02bnhPY0xmQjB0WXlMTS16TG9SRFNXNDVPQTZFRURzc3UzRWZvWE9WWDM3c2lBWWlnd29uOU1idUNxbWtNUXN6Q0RDTEZTWGstWDdyZzZ4Unp6Szk1SVZQX0c5dnBJTTVwQWpzWDZZeEtxdw?oc=5",
-              "origin": "google",
-              "title": "경기도일자리재단, 중소기업 업무 수요 기반 중장년 고용모델 제안"
-            },
-            {
-              "name": "인더스트리뉴스",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjRGpKNi1Vazd4VHd3VmhLTnd2c1BxdzdKcWdQdEt1OGRXeTFDWkp0UnlkNHVvalVxYVpsRXpZdkExTWpXeG12cUxFUjdBdDNLQ3JiSktUSE9OenhWdTNaRVl3RkhNeWtMeXdCUHdNVkdudw?oc=5",
-              "origin": "google",
-              "title": "경기도일자리재단 “중소기업 숨은 업무 수요, 중장년 일자리로 전환해야”"
-            },
-            {
-              "name": "스페셜타임스",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pS2NWN1V1bDNmZE1wWEpFOTVYbVZNVFZOTGdjLTM1alRKRGNIOWdEa3J3U0EyYnNLWVBSTTQ5ZHEtbi03RVNPMUZxWFl0N25ibHBCQWVZMzF3V3BsVEVuekV5bzhKRllRVWNVNG5NRkR5YTg?oc=5",
-              "origin": "google",
-              "title": "경기도일자리재단, 중소기업 기능 수요로 중장년 단시간 일자리 제안"
-            }
-          ],
-          "source_count": 8,
-          "published": "2026-12-31T11:18:00+09:00",
-          "ts": 1798683480.0,
-          "group": "gg_agencies",
-          "group_label": "경기도 산하기관"
-        },
-        {
           "title": "경기TP, 농식품 수출기업 비관세장벽 해소 지원 마무리",
           "url": "https://www.viva100.com/article/20261231500260",
           "snippet": "경기테크노파크(경기TP)가 경기도 농식품 수출 중소기업의 해외시장 진출을 돕기 위해 추진한 비관세장벽 해소 지원사업을 성공적으로 마무리했다. 경기TP는 ‘2026년 경기도 무역위기대응 K-Food 비관세장벽...",
@@ -3390,6 +3237,67 @@
           "source_count": 6,
           "published": "2026-12-31T14:42:37+09:00",
           "ts": 1798695757.0,
+          "group": "gg_agencies",
+          "group_label": "경기도 산하기관"
+        },
+        {
+          "title": "중소기업 기능 수요 40.3% 추가 업무…경기도일자리재단 직무 발굴 연구",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KVG9ySS1EaXBSd2hpSkZPVGp2Yy1wN2JhWWlYb0E2dDhmTjdKRzNrT0RQT0Flb0YycGNBQzVyU21mUktPWC1YUjJlemVMd24tMDJ4SUlYNU05c2lzYjc3NkdjQVdiRW84VVE?oc=5",
+          "snippet": "",
+          "source": "한국투데이",
+          "sources": [
+            {
+              "name": "한국투데이",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KVG9ySS1EaXBSd2hpSkZPVGp2Yy1wN2JhWWlYb0E2dDhmTjdKRzNrT0RQT0Flb0YycGNBQzVyU21mUktPWC1YUjJlemVMd24tMDJ4SUlYNU05c2lzYjc3NkdjQVdiRW84VVE?oc=5",
+              "origin": "google",
+              "title": "중소기업 기능 수요 40.3% 추가 업무…경기도일자리재단 직무 발굴 연구"
+            },
+            {
+              "name": "메트로신문",
+              "url": "https://www.metroseoul.co.kr/article/20261229500061",
+              "origin": "naver",
+              "title": "경기도일자리재단, 중장년 맞춤형 직무 발굴 방안 제시"
+            },
+            {
+              "name": "실버아이뉴스",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oeXd3MWtaLXB2X0s2VllOTHYtblJMa1A3dFktdDByN0ZiMXBOWDIyVGRxWENrRkhycWtBcXlQVlc2SkF2SlhWQ3JDRU40YkNpSWJJV3NKY3gyY3d1MGwtbDV6SjBoSjd2Z2JzT2NB0gFyQVVfeXFMTzVFYmwtRXJ5Nlo4d1dLZE9DUmVGNE12UlpEV3E2Ti14cVBGTWhFNGhIVTZjbXFLUkdHRkxNdEhNeUZ5ZU0wOGctWUNDYXFrclNuajRMWWh2RnpjdzZINUpqZzFRbGZ1a3FzdDFwb09IVGh3?oc=5",
+              "origin": "google",
+              "title": "경기도일자리재단, 중장년 직무 발굴 방안 제시"
+            },
+            {
+              "name": "글로벌에픽",
+              "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LWndjaXVqMmN6UWVpWWd5SHppd3U1REgwNkFPbDU3dDRCa3hkMFZseWd3bmNETFJWNzRrWU1uOVJWNVNlalFNSTFfMFVCbkhvYnJrNmt5UkVsME9TTHBWTHo1eWRiVVBXcEhYMzlMX2pjVEhoUlphN2M3a2Y?oc=5",
+              "origin": "google",
+              "title": "경기도일자리재단, 중장년 직무 발굴 방안 제시"
+            },
+            {
+              "name": "광역행정신문",
+              "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA2ck5faGFyNnJTMk5CN3dIaDlBYWdxdTNMUGQ5dEtrbnBsVVNXTDFXbmFmWGFRWi1rZkFjWndrLUwzYkxf?oc=5",
+              "origin": "google",
+              "title": "경기도일자리재단, 중장년 직무 발굴 방안 제시"
+            },
+            {
+              "name": "디스커버리뉴스(DISCOVERYNEWS)",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02bnhPY0xmQjB0WXlMTS16TG9SRFNXNDVPQTZFRURzc3UzRWZvWE9WWDM3c2lBWWlnd29uOU1idUNxbWtNUXN6Q0RDTEZTWGstWDdyZzZ4Unp6Szk1SVZQX0c5dnBJTTVwQWpzWDZZeEtxdw?oc=5",
+              "origin": "google",
+              "title": "경기도일자리재단, 중소기업 업무 수요 기반 중장년 고용모델 제안"
+            },
+            {
+              "name": "인더스트리뉴스",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjRGpKNi1Vazd4VHd3VmhLTnd2c1BxdzdKcWdQdEt1OGRXeTFDWkp0UnlkNHVvalVxYVpsRXpZdkExTWpXeG12cUxFUjdBdDNLQ3JiSktUSE9OenhWdTNaRVl3RkhNeWtMeXdCUHdNVkdudw?oc=5",
+              "origin": "google",
+              "title": "경기도일자리재단 “중소기업 숨은 업무 수요, 중장년 일자리로 전환해야”"
+            },
+            {
+              "name": "스페셜타임스",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pS2NWN1V1bDNmZE1wWEpFOTVYbVZNVFZOTGdjLTM1alRKRGNIOWdEa3J3U0EyYnNLWVBSTTQ5ZHEtbi03RVNPMUZxWFl0N25ibHBCQWVZMzF3V3BsVEVuekV5bzhKRllRVWNVNG5NRkR5YTg?oc=5",
+              "origin": "google",
+              "title": "경기도일자리재단, 중소기업 기능 수요로 중장년 단시간 일자리 제안"
+            }
+          ],
+          "source_count": 8,
+          "published": "2026-12-31T11:18:00+09:00",
+          "ts": 1798683480.0,
           "group": "gg_agencies",
           "group_label": "경기도 산하기관"
         },
@@ -3913,25 +3821,6 @@
           "ts": 1798682880.0,
           "group": "gg_agencies",
           "group_label": "경기도 산하기관"
-        },
-        {
-          "title": "경기도주식회사, ‘녹색배달’ 확산 동참…2030년까지 전기이륜차 300대 이상 보급",
-          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFB5OFRNUUZOWWdyN3RVaGw1TXRaNTN1c1hWMU1CUWpiQU85R0pyYTlyanVmRXNDbjZqUkVvVEo3TQ?oc=5",
-          "snippet": "",
-          "source": "사회적경제뉴스",
-          "sources": [
-            {
-              "name": "사회적경제뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFB5OFRNUUZOWWdyN3RVaGw1TXRaNTN1c1hWMU1CUWpiQU85R0pyYTlyanVmRXNDbjZqUkVvVEo3TQ?oc=5",
-              "origin": "google",
-              "title": "경기도주식회사, ‘녹색배달’ 확산 동참…2030년까지 전기이륜차 300대 이상 보급"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T10:13:00+09:00",
-          "ts": 1798679580.0,
-          "group": "gg_agencies",
-          "group_label": "경기도 산하기관"
         }
       ]
     },
@@ -3944,16 +3833,22 @@
       "count": 5,
       "items": [
         {
-          "title": "국악 장단부터 관광 드론 영상까지…문체부, AI 학습용 문화데이터 90만...",
-          "url": "https://www.ddaily.co.kr/page/view/2026123110242419952",
-          "snippet": "문화체육관광부는 AI 학습과 산업적 활용 가치가 높은 문화 공공데이터 19종을 공공데이터포털을 통해... 문체부는 이번 데이터 개방이 AI 개발 기업과 연구기관, 콘텐츠 제작사의 기술 개발 및 신규 서비스 발굴에...",
-          "source": "디지털데일리",
+          "title": "문체부, 국악·한복·전통문양 등 AI 학습용 문화데이터 90만 건 개방…문화교육·콘텐츠 창작 활용 확대",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LVjRZbnRHRFhsaWw0R2MxcHN3WEhqbG51YmpKUmd3LTZxbDBjajltYjNNak9zN1loSmdNczZva0hCUzJ1V1Nockl3a1lWVWQ2TllxS3c0bkVNMXdhSTNmM2lQdTJCVjB2VElNVmN0Yng?oc=5",
+          "snippet": "",
+          "source": "한국강사신문",
           "sources": [
             {
-              "name": "디지털데일리",
-              "url": "https://www.ddaily.co.kr/page/view/2026123110242419952",
+              "name": "한국강사신문",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LVjRZbnRHRFhsaWw0R2MxcHN3WEhqbG51YmpKUmd3LTZxbDBjajltYjNNak9zN1loSmdNczZva0hCUzJ1V1Nockl3a1lWVWQ2TllxS3c0bkVNMXdhSTNmM2lQdTJCVjB2VElNVmN0Yng?oc=5",
+              "origin": "google",
+              "title": "문체부, 국악·한복·전통문양 등 AI 학습용 문화데이터 90만 건 개방…문화교육·콘텐츠 창작 활용 확대"
+            },
+            {
+              "name": "세계일보",
+              "url": "https://www.segye.com/newsView/20261231509660?OutUrl=naver",
               "origin": "naver",
-              "title": "국악 장단부터 관광 드론 영상까지…문체부, AI 학습용 문화데이터 90만..."
+              "title": "문체부, AI 학습용 공공데이터 19종 개방"
             },
             {
               "name": "nc.press",
@@ -3962,88 +3857,15 @@
               "title": "전통문화·관광 정보 AI 학습에 활용, 문화 데이터 90만건 개방"
             },
             {
-              "name": "뉴스1",
-              "url": "https://www.news1.kr/life-culture/general-cultural/6404030",
-              "origin": "naver",
-              "title": "국악부터 3D 문화자원까지…문체부, AI용 데이터 90만 건 개방"
-            },
-            {
-              "name": "goodnews1.com",
-              "url": "https://www.goodnews1.com/news/articleView.html?idxno=468156",
-              "origin": "naver",
-              "title": "문체부, AI 학습용 문화 공공데이터 19종 개방"
-            },
-            {
               "name": "디지털포용뉴스",
               "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XaGxFV3RoRTFSREp5X0RxWHF6SjRTWFhfaE5TUHJvZjBYcHRMX2U3c1pUMjFycVJtT29fMkFaZTJQZVhrZU9yRFcwQlJfZw?oc=5",
               "origin": "google",
               "title": "문체부, 문화 공공데이터 19종 AI 학습용 개방"
-            },
-            {
-              "name": "한국강사신문",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LVjRZbnRHRFhsaWw0R2MxcHN3WEhqbG51YmpKUmd3LTZxbDBjajltYjNNak9zN1loSmdNczZva0hCUzJ1V1Nockl3a1lWVWQ2TllxS3c0bkVNMXdhSTNmM2lQdTJCVjB2VElNVmN0Yng?oc=5",
-              "origin": "google",
-              "title": "문체부, 국악·한복·전통문양 등 AI 학습용 문화데이터 90만 건 개방…문화교육·콘텐츠 창작 활용 확대"
-            },
-            {
-              "name": "CWN",
-              "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tb1FKSTNqeWRpdHk2ZjI5azBNUE1Ga19MQUVEUDJuOUxqRlZTUkZGTi1pZWNzZTJBVGhsUWZTOGh2QWZXcU1BRnpDeEY4UnBublpyS2NwT2gyTmtYZGdQQ2ln?oc=5",
-              "origin": "google",
-              "title": "문화체육관광부, AI 학습용 데이터 19종 개방...‘관광 드론 영상’ 1천73건 포함"
-            },
-            {
-              "name": "드론매거진 뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rZTdtYVNvdTNlTzVXOWJITjBXX21iUDlGVms3MFdzUjA3SkFtXzBlWFFxVEdWTC1fYjFJRXFGc253dVlIU04tT3JZVll4dTYwQVFXU0FobXh6SXM4Ri16Vkp0akk?oc=5",
-              "origin": "google",
-              "title": "\"한국 관광 4K 드론 영상 1,073건 개방\"… 문체부, AI 학습용 문화 공공데이터 19종 공개"
             }
           ],
-          "source_count": 8,
-          "published": "2026-12-31T10:25:00+09:00",
-          "ts": 1798680300.0,
-          "group": "central",
-          "group_label": "중앙부처(콘텐츠)"
-        },
-        {
-          "title": "AI 저작권 분쟁·학습 기준 한눈에…문체부·저작권위, 첫 상담사례집 ...",
-          "url": "https://www.news1.kr/life-culture/book/6403996",
-          "snippet": "문화체육관광부(장관 강유정, 이하 문체부)와 한국저작권위원회(위원장 강석원, 이하 저작권위원회)는... 이를 통해 독자들은 콘텐츠 제작과 사업 추진에 앞서 저작권 위반 위험을 스스로 점검할 수 있다. 문체부와...",
-          "source": "뉴스1",
-          "sources": [
-            {
-              "name": "뉴스1",
-              "url": "https://www.news1.kr/life-culture/book/6403996",
-              "origin": "naver",
-              "title": "AI 저작권 분쟁·학습 기준 한눈에…문체부·저작권위, 첫 상담사례집 ..."
-            },
-            {
-              "name": "디지털포용뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zSzhtN2l6X3BzdkV6MUR6c0dzZjdILWxlOXJoN0o0aU1qUE5vaF9OUmZGLUNndEQ3c2szMTFZR01icG5tWFlxVWMtXzc4QQ?oc=5",
-              "origin": "google",
-              "title": "문체부, 생성형 AI 저작권 상담사례집 발간"
-            },
-            {
-              "name": "한국강사신문",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmeExEOXdVekMwak42N1JpOXJtMVVHWC1hSi0temViYmpWVWNwRWFSQVdzNWY4NF9aQ0plVGs0NWwxRXYwMmhxYm83WHl3MFpqV1dDUGJyS3RRallBTGFFZkt2blJ6b3poenk5T1NURFg?oc=5",
-              "origin": "google",
-              "title": "문체부, 생성형 AI 저작권 상담사례집 발간 \"AI 활용 교육에 필요한 저작권 기준 제시\""
-            },
-            {
-              "name": "뉴스후플러스",
-              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mX05qU2xpZWJXV1Z6Qms1dzViRGU5dGNXNDdrYnhVTExtd0RHemh2aVBCZVhJc0h0ZU15TXl1bmtwY0JYRVR0b0FzV3RIdFo0OWY5c0t2NEhqbHdsYW5ZTGl6N29TSHNtak96UTFR?oc=5",
-              "origin": "google",
-              "title": "AI가 만든 콘텐츠도 저작권 인정될까…문체부, 상담사례집 발간"
-            },
-            {
-              "name": "뉴스핌",
-              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtanRlajI3OHlUS0JLd1VDWDdBTW9JRzhWeVFCcUNRdFkwdFdTRmVpRlNrQUZNZnJNM1Y0VktpdjdDVDNkNUdTN1pLaTg5NXJhWWlHeFMzY19sUnNE?oc=5",
-              "origin": "google",
-              "title": "문체부, 생성형AI 주요 저작권 쟁점·궁금증 정리해 상담사례집 발간"
-            }
-          ],
-          "source_count": 5,
-          "published": "2026-12-31T10:13:00+09:00",
-          "ts": 1798679580.0,
+          "source_count": 4,
+          "published": "2026-12-31T17:07:00+09:00",
+          "ts": 1798704420.0,
           "group": "central",
           "group_label": "중앙부처(콘텐츠)"
         },
@@ -4069,6 +3891,31 @@
           "source_count": 2,
           "published": "2027-01-01T14:02:00+09:00",
           "ts": 1798779720.0,
+          "group": "central",
+          "group_label": "중앙부처(콘텐츠)"
+        },
+        {
+          "title": "문체부, 생성형 AI 저작권 상담사례집 발간",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zSzhtN2l6X3BzdkV6MUR6c0dzZjdILWxlOXJoN0o0aU1qUE5vaF9OUmZGLUNndEQ3c2szMTFZR01icG5tWFlxVWMtXzc4QQ?oc=5",
+          "snippet": "",
+          "source": "디지털포용뉴스",
+          "sources": [
+            {
+              "name": "디지털포용뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zSzhtN2l6X3BzdkV6MUR6c0dzZjdILWxlOXJoN0o0aU1qUE5vaF9OUmZGLUNndEQ3c2szMTFZR01icG5tWFlxVWMtXzc4QQ?oc=5",
+              "origin": "google",
+              "title": "문체부, 생성형 AI 저작권 상담사례집 발간"
+            },
+            {
+              "name": "ACN아시아콘텐츠뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iaTNfYXllX0h6N05rNUVwZDBfT0o4QXo5WUxkSUY4LVl6ZFFWUGZWVkFrZW9qWkdUU3FFUWZGMGlGRDFESERXRDk4bVVhd0d2UTkzS1JMTGNqaW5kZGRPNFVYeTV0Sk9o?oc=5",
+              "origin": "google",
+              "title": "AI 시대 창작자가 알아야 할 저작권…실제 상담사례로 정리"
+            }
+          ],
+          "source_count": 2,
+          "published": "2027-01-01T08:19:21+09:00",
+          "ts": 1798759161.0,
           "group": "central",
           "group_label": "중앙부처(콘텐츠)"
         },
@@ -4118,7 +3965,7 @@
       "priority": 11,
       "page": "trends",
       "preview": 3,
-      "count": 732,
+      "count": 728,
       "items": [
         {
           "title": "LG전자, CES서 AI 전장 솔루션 ‘온스파이어’ 공개",
@@ -4361,6 +4208,12 @@
               "title": "LG전자, 차량용 AI ‘LG 온스파이어’ CES 2027서 공개 예정"
             },
             {
+              "name": "테크수다",
+              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYzlCMkMtN1I5eGZybmJWUllTb1N2bDREMkNjcU52QjlaNGhwczd2N2JXSE85VHpSenRqXzJ4OFNaN0lkek9CQzJfQ01fMkQzcTZxYmR3MEpudzljRmFVMzdzc0p4bWJoUmpVSzJsd3BxcmJhNHlRWjV1MmlDSUpPZUhBSDlRQdIBiwFBVV95cUxNRm1HV0ZnV20wYUNIMzhwREhyblVLbTBDS0Rlc0Z5OTlFVnFiMml6dVJCYUhvczNzSVZZWldncFNINjhUYl9VMWJuclBKOXRMVTBxSFNvRVk5bmRtenk2ZlNkeU8tanhvUDF2YnZGeEtVNWxtNGRFQXh5LVFyZ1ZQY1dzZkxDc2F1Q08w?oc=5",
+              "origin": "google",
+              "title": "[CES 2027] LG전자, 부품 넘어 차 전체를 AI로 묶는다…'온스파이어' 공개 예정"
+            },
+            {
               "name": "대한경제",
               "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HUGFkSWZJaGFPWjZ1T1NJQVNZaUdPTUFVMlQ5UG1RaGNWVjhGNzVqZTEzQWVjb2pydkFkU2xwenNsal9hT2VoUFNlaDFnalp3elh1a2pfS3lOWkRleTUzLUw5RUJ6S25lVXAyZ3dWZmhoMW8x?oc=5",
               "origin": "google",
@@ -4431,12 +4284,6 @@
               "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rM3J3dHNQalBadi1ZVWF2cG9ERWxXUDVTcENPeXhER0MyNFpSUFN0NFYwbHQ0NUwyTkU2TWFYVEhHSkhXTVZfWnFTZjh4ejZnU2dFeVRjY1g2MXVRNnVmZUFOVVBMajZaNUs3M2hINUI3Q1Vp?oc=5",
               "origin": "google",
               "title": "LG전자, 내달 CES서 AI 자동차 설루션 'LG 온스파이어' 공개"
-            },
-            {
-              "name": "테크수다",
-              "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYzlCMkMtN1I5eGZybmJWUllTb1N2bDREMkNjcU52QjlaNGhwczd2N2JXSE85VHpSenRqXzJ4OFNaN0lkek9CQzJfQ01fMkQzcTZxYmR3MEpudzljRmFVMzdzc0p4bWJoUmpVSzJsd3BxcmJhNHlRWjV1MmlDSUpPZUhBSDlRQdIBiwFBVV95cUxNRm1HV0ZnV20wYUNIMzhwREhyblVLbTBDS0Rlc0Z5OTlFVnFiMml6dVJCYUhvczNzSVZZWldncFNINjhUYl9VMWJuclBKOXRMVTBxSFNvRVk5bmRtenk2ZlNkeU8tanhvUDF2YnZGeEtVNWxtNGRFQXh5LVFyZ1ZQY1dzZkxDc2F1Q08w?oc=5",
-              "origin": "google",
-              "title": "[CES 2027] LG전자, 부품 넘어 차 전체를 AI로 묶는다…'온스파이어' 공개 예정"
             }
           ],
           "source_count": 52,
@@ -4494,10 +4341,10 @@
               "title": "배경훈 “프론티어 AI 개발 본격 착수…피지컬 AI 핵심기술 국산화”"
             },
             {
-              "name": "아주경제",
-              "url": "https://www.ajunews.com/view/20261231171123308",
+              "name": "MTN뉴스",
+              "url": "https://news.mtn.co.kr/article/2026123118191924529",
               "origin": "naver",
-              "title": "[신년사] 배경훈 부총리 \"세계적 AI 강국 도약…국민 일상에 실질적 변..."
+              "title": "배경훈 부총리 \"프론티어 AI 개발 본격 착수\"…글로벌 AI 강국 도약"
             },
             {
               "name": "조선비즈",
@@ -4512,10 +4359,16 @@
               "title": "배경훈 부총리 \"프론티어 AI 개발 본격 착수…피지컬 AI 세계 1강으로\""
             },
             {
-              "name": "MTN뉴스",
-              "url": "https://news.mtn.co.kr/article/2026123118191924529",
+              "name": "아주경제",
+              "url": "https://www.ajunews.com/view/20261231171123308",
               "origin": "naver",
-              "title": "배경훈 부총리 \"프론티어 AI 개발 본격 착수\"…글로벌 AI 강국 도약"
+              "title": "[신년사] 배경훈 부총리 \"세계적 AI 강국 도약…국민 일상에 실질적 변..."
+            },
+            {
+              "name": "헤럴드경제",
+              "url": "https://biz.heraldcorp.com/article/10985678?ref=naver",
+              "origin": "naver",
+              "title": "배경훈 부총리 “피지컬 AI 세계 1강 도전”"
             },
             {
               "name": "매일경제",
@@ -4528,12 +4381,6 @@
               "url": "https://www.ddaily.co.kr/page/view/2026123118530974070",
               "origin": "naver",
               "title": "[신년사] 배경훈 부총리 “프론티어 AI 개발 본격 착수…피지컬 AI 세계..."
-            },
-            {
-              "name": "헤럴드경제",
-              "url": "https://biz.heraldcorp.com/article/10985678?ref=naver",
-              "origin": "naver",
-              "title": "배경훈 부총리 “피지컬 AI 세계 1강 도전”"
             },
             {
               "name": "뉴스1",
@@ -5170,19 +5017,13 @@
               "title": "정기선 HD현대 회장 \"2027년 화두는 시장·AI·안전\""
             },
             {
-              "name": "cnbizm.com",
-              "url": "https://www.cnbizm.com/news/articleView.html?idxno=326493",
-              "origin": "naver",
-              "title": "[신년사] 정기선 HD현대 회장 \"2027년 경영 키워드 시장·AI·안전\""
-            },
-            {
               "name": "뉴스밸류",
               "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kZk11c2g4OEx5RUhxQTR1NUtyLU9jU1c2WnNnczlKZzUtcnZDeEthZVdyM3lzVGZKSTktSEhqVmo0aEZQdGxtTWNOT1hJWTlHcnFRZS1EYXFkSWZ2X2xkM2FYOHZ5VDFrWkE?oc=5",
               "origin": "google",
               "title": "[심층 분석] 정기선 HD현대 회장, 2027년 경영 키워드 ‘시장·AI·안전’ 제시…조선업 경쟁력 넘어 미래 산업 주도권 확보 나선다"
             }
           ],
-          "source_count": 18,
+          "source_count": 17,
           "published": "2027-01-01T06:00:00+09:00",
           "ts": 1798750800.0,
           "group": "trend_ai",
@@ -5813,6 +5654,91 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로 만...",
+          "url": "https://www.jasm.co.kr/news/view/329708/?sc=Naver",
+          "snippet": "송 장관은 \"농업 현장에도 AI 기술이 빠르게 확산할 수 있도록 하겠다\"며 \"올해부터 사람을 대신해 농작업을 수행하는 피지컬 AI 분야 투자도 본격화하겠다\"고 약속했다. K-푸드 수출을 확산하기 위해 포도의 수출 성공...",
+          "source": "중부일보",
+          "sources": [
+            {
+              "name": "중부일보",
+              "url": "https://www.jasm.co.kr/news/view/329708/?sc=Naver",
+              "origin": "naver",
+              "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로 만..."
+            },
+            {
+              "name": "데일리안",
+              "url": "https://www.dailian.co.kr/news/view/1734751/?sc=Naver",
+              "origin": "naver",
+              "title": "농식품부 장관 \"농정 대전환 성과 구체화…농협 개혁 완수\" [신년사]"
+            },
+            {
+              "name": "한국일보",
+              "url": "https://www.hankookilbo.com/news/article/A2027010110550005510?did=NA",
+              "origin": "naver",
+              "title": "송미령 농식품부 장관 \"농정 대전환 성과 체감되는 한 해로\""
+            },
+            {
+              "name": "노컷뉴스",
+              "url": "https://www.nocutnews.co.kr/news/6630036?utm_source=naver&utm_medium=article&utm_campaign=20270101111851",
+              "origin": "naver",
+              "title": "송미령 장관 \"농정 대전환 성과 구체화…농지조사 후속조치·농협 개혁..."
+            },
+            {
+              "name": "news.cpbc.co.kr",
+              "url": "https://news.cpbc.co.kr/article/1178123?division=NAVER",
+              "origin": "naver",
+              "title": "송미령 장관 신년사 \"농정 대전환 성과, 곳곳에서 체감되는 한 해로”"
+            },
+            {
+              "name": "farminsight.net",
+              "url": "https://www.farminsight.net/news/articleView.html?idxno=17470",
+              "origin": "naver",
+              "title": "[신년사] 송미령 장관 \"무엇이 달라졌는지 답하는 한 해\"…2027년 농정, ..."
+            },
+            {
+              "name": "아주경제",
+              "url": "https://www.ajunews.com/view/20261231140641752",
+              "origin": "naver",
+              "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과, 곳곳서 체감되는 한..."
+            },
+            {
+              "name": "전자신문",
+              "url": "https://www.etnews.com/20261231000088",
+              "origin": "naver",
+              "title": "[신년사] 송미령 농식품부 장관 “농정 대전환 결실 맺겠다”"
+            },
+            {
+              "name": "머니투데이",
+              "url": "https://www.mt.co.kr/society/2027/01/01/2026123115125310383",
+              "origin": "naver",
+              "title": "송미령 장관 \"농정 대전환 성과 체감하는 한 해로…농지·농협 개혁 속도..."
+            },
+            {
+              "name": "nongmin.com",
+              "url": "https://www.nongmin.com/article/20261231500391",
+              "origin": "naver",
+              "title": "“농정 대전환 성과 구체화로 현장서 결실 누리도록 할 것”…송미령 농..."
+            },
+            {
+              "name": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20261231082300030?input=1195m",
+              "origin": "naver",
+              "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\""
+            },
+            {
+              "name": "뉴스1",
+              "url": "https://www.news1.kr/economy/trend/6404760",
+              "origin": "naver",
+              "title": "송미령 \"올해 농정 대전환 성과 체감…농가 안전망 강화·농협 개혁 속도..."
+            }
+          ],
+          "source_count": 12,
+          "published": "2027-01-01T16:10:00+09:00",
+          "ts": 1798787400.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "포스코DX, 더존비즈온과 피지컬 AI·에이전틱 AI 기반 ERP 융합 업무협약 체결",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NeVBmRVMxUk5rQWFCX2tianpmV3hfVVozMnZza3Y2TzQ0MFp1Q3lUa1VfcWVlQ1lqT0pleGhNVlBmanBwTS1idklyelBLRFVyZV9iMzZNcEZKaFpmX3Z0TDlpeURMX1d0?oc=5",
           "snippet": "",
@@ -5946,6 +5872,12 @@
               "title": "[2027 신년사] 박완수 경상남도지사 \"대한민국의 미래를 선도하는 경남..."
             },
             {
+              "name": "헤럴드경제",
+              "url": "https://biz.heraldcorp.com/article/10985276?ref=naver",
+              "origin": "naver",
+              "title": "박완수 경남지사 “미래 50년 준비…우주항공·AI·SMR 새 동력으로”"
+            },
+            {
               "name": "머니투데이",
               "url": "https://www.mt.co.kr/policy/2026/12/31/2026123116115036187",
               "origin": "naver",
@@ -5962,96 +5894,11 @@
               "url": "https://www.idomin.com/news/articleView.html?idxno=2023500",
               "origin": "naver",
               "title": "박완수 지사 신년사 \"경남 미래 50년 준비…30분대 생활권 시대 열겠다..."
-            },
-            {
-              "name": "헤럴드경제",
-              "url": "https://biz.heraldcorp.com/article/10985276?ref=naver",
-              "origin": "naver",
-              "title": "박완수 경남지사 “미래 50년 준비…우주항공·AI·SMR 새 동력으로”"
             }
           ],
           "source_count": 11,
           "published": "2027-01-01T14:37:00+09:00",
           "ts": 1798781820.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "농식품부 장관 \"농정 대전환 성과 구체화…농협 개혁 완수\" [신년사]",
-          "url": "https://www.dailian.co.kr/news/view/1734751/?sc=Naver",
-          "snippet": "농작업을 대신 수행하는 피지컬 AI 분야 투자도 본격화한다. 혁신기업의 성장을 지원하기 위한 400억원 규모의 자금도 새롭게 마련한다. 농업인의 소득·경영 안전망은 한층 강화한다. 올해 공익직불 예산은 처음으로...",
-          "source": "데일리안",
-          "sources": [
-            {
-              "name": "데일리안",
-              "url": "https://www.dailian.co.kr/news/view/1734751/?sc=Naver",
-              "origin": "naver",
-              "title": "농식품부 장관 \"농정 대전환 성과 구체화…농협 개혁 완수\" [신년사]"
-            },
-            {
-              "name": "한국일보",
-              "url": "https://www.hankookilbo.com/news/article/A2027010110550005510?did=NA",
-              "origin": "naver",
-              "title": "송미령 농식품부 장관 \"농정 대전환 성과 체감되는 한 해로\""
-            },
-            {
-              "name": "노컷뉴스",
-              "url": "https://www.nocutnews.co.kr/news/6630036?utm_source=naver&utm_medium=article&utm_campaign=20270101111851",
-              "origin": "naver",
-              "title": "송미령 장관 \"농정 대전환 성과 구체화…농지조사 후속조치·농협 개혁..."
-            },
-            {
-              "name": "news.cpbc.co.kr",
-              "url": "https://news.cpbc.co.kr/article/1178123?division=NAVER",
-              "origin": "naver",
-              "title": "송미령 장관 신년사 \"농정 대전환 성과, 곳곳에서 체감되는 한 해로”"
-            },
-            {
-              "name": "agrinet.co.kr",
-              "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=410115",
-              "origin": "naver",
-              "title": "[2027 신년사] 송미령 농식품부 장관 \"농정 대전환 성과 곳곳에서 체감..."
-            },
-            {
-              "name": "아주경제",
-              "url": "https://www.ajunews.com/view/20261231140641752",
-              "origin": "naver",
-              "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과, 곳곳서 체감되는 한..."
-            },
-            {
-              "name": "전자신문",
-              "url": "https://www.etnews.com/20261231000088",
-              "origin": "naver",
-              "title": "[신년사] 송미령 농식품부 장관 “농정 대전환 결실 맺겠다”"
-            },
-            {
-              "name": "머니투데이",
-              "url": "https://www.mt.co.kr/society/2027/01/01/2026123115125310383",
-              "origin": "naver",
-              "title": "송미령 장관 \"농정 대전환 성과 체감하는 한 해로…농지·농협 개혁 속도..."
-            },
-            {
-              "name": "nongmin.com",
-              "url": "https://www.nongmin.com/article/20261231500391",
-              "origin": "naver",
-              "title": "“농정 대전환 성과 구체화로 현장서 결실 누리도록 할 것”…송미령 농..."
-            },
-            {
-              "name": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261231082300030?input=1195m",
-              "origin": "naver",
-              "title": "[신년사] 송미령 농식품부 장관 \"농정 대전환 성과 체감하는 한 해로\""
-            },
-            {
-              "name": "뉴스1",
-              "url": "https://www.news1.kr/economy/trend/6404760",
-              "origin": "naver",
-              "title": "송미령 \"올해 농정 대전환 성과 체감…농가 안전망 강화·농협 개혁 속도..."
-            }
-          ],
-          "source_count": 11,
-          "published": "2027-01-01T12:26:00+09:00",
-          "ts": 1798773960.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -6384,6 +6231,12 @@
               "title": "식약처장 \"GMO 완전표시제·임신중지의약품 도입…빈틈없는 안전관리\" ..."
             },
             {
+              "name": "SBS",
+              "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919357&plink=ORI&cooper=NAVER",
+              "origin": "naver",
+              "title": "오유경 식약처장 \"AI 활용, 식의약 온라인 부당광고 감시\""
+            },
+            {
               "name": "서울경제",
               "url": "https://www.sedaily.com/article/20133140?ref=naver",
               "origin": "naver",
@@ -6408,22 +6261,16 @@
               "title": "[신년사]오유경 식약처장 \"AI로 허가·심사 혁신…'K바이오' 글로벌 진출..."
             },
             {
-              "name": "뉴데일리",
-              "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150235.html",
-              "origin": "naver",
-              "title": "[신년사] 오유경 식약처장 \"임신중지의약품 도입 … AI로 의료제품 허가..."
-            },
-            {
               "name": "머니투데이",
               "url": "https://www.mt.co.kr/thebio/2027/01/01/2026123117583926465",
               "origin": "naver",
               "title": "식약처장 \"AI로 온라인 부당광고 실시간 감시…의료제품 허가기간 단축..."
             },
             {
-              "name": "뉴스핌",
-              "url": "https://www.newspim.com/news/view/20261231000717",
+              "name": "뉴데일리",
+              "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150235.html",
               "origin": "naver",
-              "title": "[신년사] 오유경 식약처장 \"GMO 표시제·임신중지의약품 도입, 빈틈없이..."
+              "title": "[신년사] 오유경 식약처장 \"임신중지의약품 도입 … AI로 의료제품 허가..."
             }
           ],
           "source_count": 9,
@@ -6567,73 +6414,6 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "인천 문학경기장, 글로벌 문화산업 거점으로 재탄생…복합돔 최종 후보...",
-          "url": "http://www.inews24.com/view/9994016",
-          "snippet": "이에 따라 국제대회 유치는 선수와 관람객을 유입하는 효과뿐 아니라 관련 콘텐츠 제작과 관광 수요를... 문화 콘텐츠와 첨단산업이 만나는 플랫폼으로 활용하겠다는 것이다. 관람객 편의와 안전을 위한 인공지능(AI) 기술...",
-          "source": "아이뉴스24",
-          "sources": [
-            {
-              "name": "아이뉴스24",
-              "url": "http://www.inews24.com/view/9994016",
-              "origin": "naver",
-              "title": "인천 문학경기장, 글로벌 문화산업 거점으로 재탄생…복합돔 최종 후보..."
-            },
-            {
-              "name": "브릿지경제",
-              "url": "https://www.viva100.com/article/20270101500012",
-              "origin": "naver",
-              "title": "인천 문학경기장, 정부 복합돔 최종 후보지 선정…2034년 세계적 문화무..."
-            },
-            {
-              "name": "뉴시스",
-              "url": "https://www.newsis.com/view/NISX20261231_0003931228",
-              "origin": "naver",
-              "title": "문학경기장, 복합돔 최종 선정…2034년 준공 목표"
-            },
-            {
-              "name": "dailysportshankook.co.kr",
-              "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437351",
-              "origin": "naver",
-              "title": "인천 문학경기장, 문체부 '스포츠·공연 복합돔' 최종 선정"
-            },
-            {
-              "name": "서울신문",
-              "url": "https://www.seoul.co.kr/news/publicnews/local_govern/2026/12/31/20261231500067?wlog_tag3=naver",
-              "origin": "naver",
-              "title": "‘돔을 열고 문화를 잇다’ 인천 문학경기장, 정부 복합돔 선정"
-            },
-            {
-              "name": "경향신문",
-              "url": "https://www.khan.co.kr/article/202612311048001",
-              "origin": "naver",
-              "title": "인천 문학경기장, 3만석 규모 ‘스포츠·공연 복합돔’ 최종 후보지로 ..."
-            },
-            {
-              "name": "한국경제",
-              "url": "https://www.hankyung.com/article/202612313129h",
-              "origin": "naver",
-              "title": "인천 문학경기장, 복합돔 최종 후보지 선정… 2034년 준공 목표"
-            },
-            {
-              "name": "데일리안",
-              "url": "https://www.dailian.co.kr/news/view/1734320/?sc=Naver",
-              "origin": "naver",
-              "title": "문학경기장에 글로벌 복합돔…인천의 문화지형 바꾼다"
-            },
-            {
-              "name": "국민일보",
-              "url": "https://www.kmib.co.kr/article/20261231500178",
-              "origin": "naver",
-              "title": "인천 문학경기장, 정부 복합형 돔구장 최종 후보지로 선정"
-            }
-          ],
-          "source_count": 9,
-          "published": "2026-12-31T13:40:00+09:00",
-          "ts": 1798692000.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
           "title": "[신년 인터뷰] 유희태 완주군수 “피지컬AI·수소로 중심에 날아오를 것...",
           "url": "https://www.pressian.com/pages/articles/2026122915012077359?utm_source=naver&utm_medium=search",
           "snippet": "전북 4대 도시 완성 발판… 국가예산 6000억·10조 사업 본격화 전북 완주군이 2026년 민선 9기 출범과 함께 주민등록인구 10만803명과 2027년도 국가예산 6653억원 확보를 기록한 가운데, 유희태 완주군수는 피지컬AI와...",
@@ -6658,12 +6438,6 @@
               "title": "[신년인터뷰] 유희태 완주군수 \"피지컬AI·수소로 대한민국 중심 비상\""
             },
             {
-              "name": "한국미디어뉴스",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WdmJlNFlCZXhLRGdRYWk2VVVpRlhOMHRZWGRJSGZjWVBNbS13RWstWHd6eF9YRzE4NzhsbTJhOFpFaHJhRFFvSGFjc2RiN1FIVjBKRE5xLTAtUjY3MUxXclptT2szQQ?oc=5",
-              "origin": "google",
-              "title": "[2026 결산-인터뷰]유희태 완주군수 “피지컬AI·수소 양 날개로 대한민국 중심 비상”"
-            },
-            {
               "name": "더파워",
               "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNaHBCWVhBNVRoQjFkTE9kLXBjbG5IY2M5c1YyRTR1QmZjc1VPTWNFR0dFNHhNdnh4LTM1U3pwQWZOVlE0U2NObzZTOGIzV1dkMFVjbjVySGdJVF9LYXhVQmZiODlQaHlxeW41U3BDelk5V1dlcDJiUUVRWjF3dw?oc=5",
               "origin": "google",
@@ -6684,6 +6458,12 @@
             {
               "name": "저널25방송",
               "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VcVhGb3lZZFoybi1lYzhUX1M2NmEycHFVdGtMRVBLTWVHNXBxTlZpOWxFQUw2MXBlbkp1YzYyeDhGZEtuZTRSaXJMaU85TXZEM2w1LVUxRXl4Q1IwTHpRLUlLSzQxQU4yMGFucw?oc=5",
+              "origin": "google",
+              "title": "[2026 결산-인터뷰]유희태 완주군수 “피지컬AI·수소 양 날개로 대한민국 중심 비상”"
+            },
+            {
+              "name": "한국미디어뉴스",
+              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WdmJlNFlCZXhLRGdRYWk2VVVpRlhOMHRZWGRJSGZjWVBNbS13RWstWHd6eF9YRzE4NzhsbTJhOFpFaHJhRFFvSGFjc2RiN1FIVjBKRE5xLTAtUjY3MUxXclptT2szQQ?oc=5",
               "origin": "google",
               "title": "[2026 결산-인터뷰]유희태 완주군수 “피지컬AI·수소 양 날개로 대한민국 중심 비상”"
             }
@@ -7043,11 +6823,72 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "[2027 신년사] 오유경 식약처장 \"일상의 안심은 채우고 성장의 길은 넓히...",
-          "url": "https://www.ziksir.com/news/articleView.html?idxno=159292",
-          "snippet": "오 처장은 \"AI 에이전트 모니터링 센터 구축으로 모든 식의약 제품의 온라인 부당 광고를 실시간으로 감시하는 촘촘한 디지털 안전망을 만들겠다\"고 밝혔다. 의료용 마약류 오남용 통합감시체계를 본격적으로 운영하고...",
-          "source": "ziksir.com",
+          "title": "인천 문학경기장, 글로벌 문화산업 거점으로 재탄생…복합돔 최종 후보...",
+          "url": "http://www.inews24.com/view/9994016",
+          "snippet": "이에 따라 국제대회 유치는 선수와 관람객을 유입하는 효과뿐 아니라 관련 콘텐츠 제작과 관광 수요를... 문화 콘텐츠와 첨단산업이 만나는 플랫폼으로 활용하겠다는 것이다. 관람객 편의와 안전을 위한 인공지능(AI) 기술...",
+          "source": "아이뉴스24",
           "sources": [
+            {
+              "name": "아이뉴스24",
+              "url": "http://www.inews24.com/view/9994016",
+              "origin": "naver",
+              "title": "인천 문학경기장, 글로벌 문화산업 거점으로 재탄생…복합돔 최종 후보..."
+            },
+            {
+              "name": "브릿지경제",
+              "url": "https://www.viva100.com/article/20270101500012",
+              "origin": "naver",
+              "title": "인천 문학경기장, 정부 복합돔 최종 후보지 선정…2034년 세계적 문화무..."
+            },
+            {
+              "name": "뉴시스",
+              "url": "https://www.newsis.com/view/NISX20261231_0003931228",
+              "origin": "naver",
+              "title": "문학경기장, 복합돔 최종 선정…2034년 준공 목표"
+            },
+            {
+              "name": "dailysportshankook.co.kr",
+              "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437351",
+              "origin": "naver",
+              "title": "인천 문학경기장, 문체부 '스포츠·공연 복합돔' 최종 선정"
+            },
+            {
+              "name": "서울신문",
+              "url": "https://www.seoul.co.kr/news/publicnews/local_govern/2026/12/31/20261231500067?wlog_tag3=naver",
+              "origin": "naver",
+              "title": "‘돔을 열고 문화를 잇다’ 인천 문학경기장, 정부 복합돔 선정"
+            },
+            {
+              "name": "경향신문",
+              "url": "https://www.khan.co.kr/article/202612311048001",
+              "origin": "naver",
+              "title": "인천 문학경기장, 3만석 규모 ‘스포츠·공연 복합돔’ 최종 후보지로 ..."
+            },
+            {
+              "name": "한국경제",
+              "url": "https://www.hankyung.com/article/202612313129h",
+              "origin": "naver",
+              "title": "인천 문학경기장, 복합돔 최종 후보지 선정… 2034년 준공 목표"
+            }
+          ],
+          "source_count": 7,
+          "published": "2026-12-31T13:40:00+09:00",
+          "ts": 1798692000.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "오유경 식약처장 “일상의 안심은 채우고 성장의 길은 넓힐 것”",
+          "url": "https://www.mydaily.co.kr/page/view/2027010116132313996",
+          "snippet": "식약처는 우선 AI 에이전트 모니터링 센터를 구축해 식의약품의 온라인 부당광고를 실시간으로 감시할 계획이다. AI 기반 오남용 통합감시체계를 본격적으로 운영해 의료용 마약류의 이상징후를 탐지하고 중독자의 사회...",
+          "source": "mydaily.co.kr",
+          "sources": [
+            {
+              "name": "mydaily.co.kr",
+              "url": "https://www.mydaily.co.kr/page/view/2027010116132313996",
+              "origin": "naver",
+              "title": "오유경 식약처장 “일상의 안심은 채우고 성장의 길은 넓힐 것”"
+            },
             {
               "name": "ziksir.com",
               "url": "https://www.ziksir.com/news/articleView.html?idxno=159292",
@@ -7059,12 +6900,6 @@
               "url": "https://www.medigatenews.com/news/539734660",
               "origin": "naver",
               "title": "식약처 오유경 처장 \"빈틈없는 안심, 함께하는 안전, 막힘없는 성장\""
-            },
-            {
-              "name": "아주경제",
-              "url": "https://www.ajunews.com/view/20261231101544195",
-              "origin": "naver",
-              "title": "[신년사] 오유경 식약처장 \"식의약 안전은 빈틈없이, 산업 성장은 막힘..."
             },
             {
               "name": "헤럴드경제",
@@ -7086,8 +6921,8 @@
             }
           ],
           "source_count": 6,
-          "published": "2027-01-01T11:26:00+09:00",
-          "ts": 1798770360.0,
+          "published": "2027-01-01T16:14:00+09:00",
+          "ts": 1798787640.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -7171,10 +7006,10 @@
               "title": "[신년사] 이원택 전북도지사 \"압축성장으로 체감 변화 만들겠다\""
             },
             {
-              "name": "jmbc.co.kr",
-              "url": "http://www.jmbc.co.kr/news/view/71078",
+              "name": "agrinet.co.kr",
+              "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=410114",
               "origin": "naver",
-              "title": "이원택 전북지사 \"신년, 도민 체감 변화 만들겠다\""
+              "title": "[2027 신년사] 이원택 전북도지사 \"농어민이 성장을 체감하는 전북을 만..."
             }
           ],
           "source_count": 5,
@@ -7571,6 +7406,49 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "신세계 정용진의 '고효율' 트럼프 인맥 활용, 신년 미국행서도 AI·콘텐츠 이어 '승부수' 찾는다",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pQjEzbUI4dWQzdUxSTU1VUmxYWnRwZFBUZVZnTUtlLW41MkpDTVNJX3JIdDlyQjJrN1NLMHY1SElpUGNIeHRrYWVqOHpYODY1d3ZVckhhaXRqTGU3WHJSZEJDYzZvZWUxbDlBWHQ1QWl1QXM?oc=5",
+          "snippet": "",
+          "source": "비즈니스포스트",
+          "sources": [
+            {
+              "name": "비즈니스포스트",
+              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pQjEzbUI4dWQzdUxSTU1VUmxYWnRwZFBUZVZnTUtlLW41MkpDTVNJX3JIdDlyQjJrN1NLMHY1SElpUGNIeHRrYWVqOHpYODY1d3ZVckhhaXRqTGU3WHJSZEJDYzZvZWUxbDlBWHQ1QWl1QXM?oc=5",
+              "origin": "google",
+              "title": "신세계 정용진의 '고효율' 트럼프 인맥 활용, 신년 미국행서도 AI·콘텐츠 이어 '승부수' 찾는다"
+            },
+            {
+              "name": "mediapen.com",
+              "url": "https://www.mediapen.com/news/view/1148432",
+              "origin": "naver",
+              "title": "정용진, 트럼프 신년행사 참석…AI·콘텐츠 '미국발 신사업' 보폭 넓힌다"
+            },
+            {
+              "name": "businesspost.co.kr",
+              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455721",
+              "origin": "naver",
+              "title": "신세계그룹 회장 정용진의 '고효율' 트럼프 인맥 활용, 신년 미국행서도..."
+            },
+            {
+              "name": "huffingtonpost.kr",
+              "url": "https://www.huffingtonpost.kr/article/263419",
+              "origin": "naver",
+              "title": "신세계그룹 회장 정용진 3년째 트럼프 신년맞이 참석 위해 미러라고로 ..."
+            },
+            {
+              "name": "시대일보",
+              "url": "https://www.sidae.com/article/2026123110521473879",
+              "origin": "naver",
+              "title": "정용진, 트럼프 신년 행사 참석…글로벌 AI 협력망 넓힌다"
+            }
+          ],
+          "source_count": 5,
+          "published": "2026-12-31T17:26:00+09:00",
+          "ts": 1798705560.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "\"김○○님의 AI 비서입니다\"…상담사 괴롭히는 '진상 전화'에 정부가 꺼...",
           "url": "https://view.asiae.co.kr/article/2026123115415026009",
           "snippet": "30일 행정안전부와 고용노동부, 과학기술정보통신부 등 관계부처는 '공공분야 AI 에이전트 전화상담 긴급 가이드라인'을 발표했다. 이용자를 대신해 문의와 예약 등을 처리하는 AI 비서가 빠르게 확산하면서 공공기관의...",
@@ -7743,6 +7621,43 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "테슬라, 3세대 '옵티머스' 공개…원격조종 없이 축구까지",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2037534",
+          "snippet": "매일일보 = 김현우 기자 | 테슬라가 3세대 휴머노이드 로봇을 공개하며 피지컬 인공지능(AI) 기술 경쟁에 속도를 내고 있다. 테슬라는 지난달 31일(현지시간) 공식 SNS를 통해 휴머노이드 로봇 '옵티머스' 3세대의 작동...",
+          "source": "m-i.kr",
+          "sources": [
+            {
+              "name": "m-i.kr",
+              "url": "https://www.m-i.kr/news/articleView.html?idxno=2037534",
+              "origin": "naver",
+              "title": "테슬라, 3세대 '옵티머스' 공개…원격조종 없이 축구까지"
+            },
+            {
+              "name": "동아일보",
+              "url": "https://www.donga.com/news/Economy/article/all/20270101/135302032/1",
+              "origin": "naver",
+              "title": "축구공 놓고 몸싸움에 드리블…테슬라봇, 사람 명령 없이 했다"
+            },
+            {
+              "name": "연합뉴스",
+              "url": "https://www.yna.co.kr/view/AKR20270101042100704?input=1195m",
+              "origin": "naver",
+              "title": "[영상] 원격조종 없이 축구하는 로봇…테슬라, 옵티머스 3세대 공개"
+            },
+            {
+              "name": "아이뉴스24",
+              "url": "http://www.inews24.com/view/9994356",
+              "origin": "naver",
+              "title": "축구하고 실패하면 재도전⋯테슬라가 공개한 '로봇의 진화'"
+            }
+          ],
+          "source_count": 4,
+          "published": "2027-01-01T15:50:00+09:00",
+          "ts": 1798786200.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "[신년사] 정영두 시장 \"말보다 실천으로, 계획보다 성과로\"",
           "url": "http://www.gimhaenews.co.kr/news/articleView.html?idxno=54737",
           "snippet": "민생경제 회복을 위해 김해사랑상품권 발행과 소상공인 육성자금 지원을 확대하고, 미래 모빌리티·물류·지능형 로봇·의생명·신재생에너지 등 첨단산업 육성과 피지컬 AI를 통한 주력산업 고도화를 추진한다. 복지...",
@@ -7887,43 +7802,6 @@
           "source_count": 4,
           "published": "2027-01-01T00:31:00+09:00",
           "ts": 1798731060.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "[뉴스워커_현대건설] 힐스테이트 브랜드 필름 공개…장항준 연출·김의...",
-          "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522860",
-          "snippet": "배우의 분장과 의상, 연기는 실사로 촬영하고 공간과 시대적 배경은 생성형 AI로 확장했다. 캠페인은... 기억하는 콘텐츠로 전하고 싶었다\"며 \"장항준 감독, 김의성 배우와 함께 고대 이집트라는 낯선 세계관을 택한...",
-          "source": "newsworker.co.kr",
-          "sources": [
-            {
-              "name": "newsworker.co.kr",
-              "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522860",
-              "origin": "naver",
-              "title": "[뉴스워커_현대건설] 힐스테이트 브랜드 필름 공개…장항준 연출·김의..."
-            },
-            {
-              "name": "weeklytoday.com",
-              "url": "http://www.weeklytoday.com/news/articleView.html?idxno=807463",
-              "origin": "naver",
-              "title": "[위클리오늘] 현대건설 힐스테이트 브랜드 필름 '파라오의 비밀' 공개·..."
-            },
-            {
-              "name": "팝콘뉴스",
-              "url": "http://www.popcornnews.net/news/articleView.html?idxno=146092",
-              "origin": "naver",
-              "title": "현대건설, 힐스테이트 신규 브랜드 필름 '파라오의 비밀' 공개"
-            },
-            {
-              "name": "inthenews.co.kr",
-              "url": "https://www.inthenews.co.kr/news/article.html?no=96597",
-              "origin": "naver",
-              "title": "현대건설, 힐스테이트 20주년 브랜드 필름 ‘파라오의 비밀’ 공개"
-            }
-          ],
-          "source_count": 4,
-          "published": "2026-12-31T23:04:00+09:00",
-          "ts": 1798725840.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -8150,16 +8028,16 @@
               "title": "정재헌 SKT CEO \"따뜻한 패기로 원팀…통신 AX·AI 사업화 결실 맺자\" [신..."
             },
             {
-              "name": "뉴스밸류",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsdi1nUHBiNkVGZWhwa1JXUGo4dktXR01vVE5BV3hCUTA2elJSLTQ3aW03YVhLMHRKcGtUTmFmZnVJVDF0dzdkUndXUmJEUWhoWEFZc3hMRkh4akR2dDNpM09jLW1qaGIzanc?oc=5",
-              "origin": "google",
-              "title": "[심층분석] SK텔레콤, 2027년 AI 사업화 원년 선언…통신 AX·AI 데이터센터로 성장구조 재편"
-            },
-            {
               "name": "테크수다",
               "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS2lmZ3pMUHJ4UE1KNERGNTdSQ084eUlZQ1BaOTMyeEdObTB0eWo0NmpDUG9XZkJyWWtXUXJaak5GdmY5b1QyUHNPTXhJNE9KOWw5YVhPUmdmVVhqd0VDN1VpSVRCNE5paUZFQzVISEpuZElSYnB4QWUySUNLZktHamY5MHNxR2fSAYwBQVVfeXFMTktZWXFkYWRsRE5JNTVoaW8zUnJBRkUyckU0THZJbU03XzBrSGZ1MTh0VUlwQjU4R3hHbXJheEJZbUUzbkoxTmVKSUQyVHM0S0xvOC1MMV91N1lTVXdybnp6bV9EX0dWdGMtc0FqX1VGdUpGZWk0aUpWSTNtWmhFcVg5aENESU0yQ3hkTHI?oc=5",
               "origin": "google",
               "title": "정재헌 SK텔레콤 대표, ‘따뜻한 패기’로 통신 혁신과 AI 사업화 결실 다짐했다"
+            },
+            {
+              "name": "뉴스밸류",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsdi1nUHBiNkVGZWhwa1JXUGo4dktXR01vVE5BV3hCUTA2elJSLTQ3aW03YVhLMHRKcGtUTmFmZnVJVDF0dzdkUndXUmJEUWhoWEFZc3hMRkh4akR2dDNpM09jLW1qaGIzanc?oc=5",
+              "origin": "google",
+              "title": "[심층분석] SK텔레콤, 2027년 AI 사업화 원년 선언…통신 AX·AI 데이터센터로 성장구조 재편"
             }
           ],
           "source_count": 3,
@@ -8253,37 +8131,6 @@
               "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE90d2hoLWlxZGx6S0Q0Wm1LbWtINElvYWx0U3UwWnFDbHE4elZySmtCS0JYWXU1QnNUdkZsLVNKWVRrbDg4?oc=5",
               "origin": "google",
               "title": "2027년 AI 트렌드, 검색에서 실행·위임으로…NIA “AI 활용 성과와 신뢰성이 핵심”"
-            }
-          ],
-          "source_count": 3,
-          "published": "2027-01-01T09:02:00+09:00",
-          "ts": 1798761720.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "[신년사] 송미령 장관 “무엇이 달라졌는가 답할 때”…5대 중점과제 제...",
-          "url": "https://www.mediapen.com/news/view/1148371",
-          "snippet": "AI 응용제품 25개의 현장 실증과 제품화를 상반기 중 완료하고, 농작업을 직접 수행하는 피지컬 AI 분야에 대한 투자도 본격화한다. 푸드테크와 그린바이오 등 미래 신산업 육성을 위해 400억 원 규모의 스케일업 자금을...",
-          "source": "mediapen.com",
-          "sources": [
-            {
-              "name": "mediapen.com",
-              "url": "https://www.mediapen.com/news/view/1148371",
-              "origin": "naver",
-              "title": "[신년사] 송미령 장관 “무엇이 달라졌는가 답할 때”…5대 중점과제 제..."
-            },
-            {
-              "name": "farminsight.net",
-              "url": "https://www.farminsight.net/news/articleView.html?idxno=17470",
-              "origin": "naver",
-              "title": "[신년사] 송미령 장관 \"무엇이 달라졌는지 답하는 한 해\"…2027년 농정, ..."
-            },
-            {
-              "name": "매일신문",
-              "url": "https://www.imaeil.com/page/view/2026123114550075789",
-              "origin": "naver",
-              "title": "[신년사] 송미령 농식품장관 \"'무엇이 달라졌는가'에 답하는 한 해로\""
             }
           ],
           "source_count": 3,
@@ -8417,6 +8264,37 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "[신년사] 오유경 식약처장 \"식의약 안전은 빈틈없이, 산업 성장은 막힘...",
+          "url": "https://www.ajunews.com/view/20261231101544195",
+          "snippet": "AI 에이전트 모니터링 센터를 구축해 모든 식의약 제품의 온라인 부당광고를 실시간으로 감시할 계획이다. 의료용 마약류 오남용 감시체계도 한층 강화한다. 오 처장은 “AI 기반의 오남용 통합감시체계를 본격 운영해...",
+          "source": "아주경제",
+          "sources": [
+            {
+              "name": "아주경제",
+              "url": "https://www.ajunews.com/view/20261231101544195",
+              "origin": "naver",
+              "title": "[신년사] 오유경 식약처장 \"식의약 안전은 빈틈없이, 산업 성장은 막힘..."
+            },
+            {
+              "name": "뉴시스",
+              "url": "https://www.newsis.com/view/NISX20261231_0003930798",
+              "origin": "naver",
+              "title": "오유경 식약처장 \"식의약 산업 성장 지원할 것\"[신년사]"
+            },
+            {
+              "name": "뉴스핌",
+              "url": "https://www.newspim.com/news/view/20261231000717",
+              "origin": "naver",
+              "title": "[신년사] 오유경 식약처장 \"GMO 표시제·임신중지의약품 도입, 빈틈없이..."
+            }
+          ],
+          "source_count": 3,
+          "published": "2027-01-01T00:06:00+09:00",
+          "ts": 1798729560.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "경북도, 철도 신규사업 11개 국가계획 반영",
           "url": "https://www.kmib.co.kr/article/20261231501758",
           "snippet": "피지컬 인공지능(AI) 혁신 거점으로 주목받는 구미의 철도망도 중부·남부내륙철도와 경부선, 대경선 등으로 연결된다. 대구·경북 순환철도(39.9㎞)와 통합신공항 순환 광역철도(162.5㎞)는 대구 도심과 경북 거점...",
@@ -8448,33 +8326,33 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "배경훈 \"올해 프론티어 AI 개발 … 피지컬 AI 세계 1위 목표\" [신년사]",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150273.html",
-          "snippet": "뉴데일리 김민솔 기자 = 배경훈 부총리 겸 과학기술정보통신부 장관이 새해를 맞아 글로벌 선도 수준의 '프론티어 AI' 개발과 '피지컬 AI 세계 1강' 도약을 핵심 목표로 제시했다. 여기에 '7대 SEED 프로젝트' 구체화와...",
-          "source": "뉴데일리",
+          "title": "[뉴스워커_현대건설] 힐스테이트 브랜드 필름 공개…장항준 연출·김의...",
+          "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522860",
+          "snippet": "배우의 분장과 의상, 연기는 실사로 촬영하고 공간과 시대적 배경은 생성형 AI로 확장했다. 캠페인은... 기억하는 콘텐츠로 전하고 싶었다\"며 \"장항준 감독, 김의성 배우와 함께 고대 이집트라는 낯선 세계관을 택한...",
+          "source": "newsworker.co.kr",
           "sources": [
             {
-              "name": "뉴데일리",
-              "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150273.html",
+              "name": "newsworker.co.kr",
+              "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522860",
               "origin": "naver",
-              "title": "배경훈 \"올해 프론티어 AI 개발 … 피지컬 AI 세계 1위 목표\" [신년사]"
+              "title": "[뉴스워커_현대건설] 힐스테이트 브랜드 필름 공개…장항준 연출·김의..."
             },
             {
-              "name": "이데일리",
-              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT3d6eUlXckZXZHAxeG00TWJkQVVSdTBwdEM4dVREdXJsUEU1Vmo3ZXAwejdvVjhwSWI3TmhHZE5CaHRwQVJjbmpQbkh1QmJ4anhTbl95Q2w2MWxYVUl0b1dNbU14LWw0d21hUFNxa3V4ZE1uOW8tTTZGVWFJTWVDQw?oc=5",
-              "origin": "google",
-              "title": "배경훈 \"피지컬AI 세계 1강 도전…보안AI 신속 개발\""
+              "name": "weeklytoday.com",
+              "url": "http://www.weeklytoday.com/news/articleView.html?idxno=807463",
+              "origin": "naver",
+              "title": "[위클리오늘] 현대건설 힐스테이트 브랜드 필름 '파라오의 비밀' 공개·..."
             },
             {
-              "name": "뉴데일리 경제",
-              "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pQkxUTWNBUkZ0TjlkbVdaSkNvMVNnbTVKNDVfQTB2RVdCWHhTcGVlOGZVYUstd2s1WFBDanpLSEJSS2tOT2NqVEZONDRiQVI3Skd5MUV0dEZDSGd5LTVrQVJwZkdWLWd3U0J3UnptVnlqczgyMzk3eDJOY9IBgAFBVV95cUxQZDlubmgyVVotQmpiWUN5dXJsZlJOLVptZE54QzZfeDVVSDlFMk9OUG96MFpFVW9jTnBBSU5GdngwdHRYQ280ZEtwRTR5OEJGQ3NFSEFjdWVwMmdocUhtTExmTHYwekJNM290MG94MmRPS190eTR0NkplRlJ4d2tpMw?oc=5",
-              "origin": "google",
-              "title": "배경훈 \"올해 프론티어 AI 개발 … 피지컬 AI 세계 1위 목표\""
+              "name": "팝콘뉴스",
+              "url": "http://www.popcornnews.net/news/articleView.html?idxno=146092",
+              "origin": "naver",
+              "title": "현대건설, 힐스테이트 신규 브랜드 필름 '파라오의 비밀' 공개"
             }
           ],
           "source_count": 3,
-          "published": "2027-01-01T00:00:00+09:00",
-          "ts": 1798729200.0,
+          "published": "2026-12-31T23:04:00+09:00",
+          "ts": 1798725840.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -8692,37 +8570,6 @@
           "source_count": 3,
           "published": "2026-12-31T17:35:00+09:00",
           "ts": 1798706100.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
-          "title": "신세계그룹 회장 정용진의 '고효율' 트럼프 인맥 활용, 신년 미국행서도...",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455721",
-          "snippet": "PwC컨설팅은 올해 3월 보고서에서 \"소비자의 58%가 전통 검색 대신 생성형 AI로 쇼핑 탐색을 시작하고... 이후 신세계그룹의 콘텐츠 투자는 조 단위로 커졌다. 신세계그룹은 올해 10월 파라마운트의 워너브라더스 인수에...",
-          "source": "businesspost.co.kr",
-          "sources": [
-            {
-              "name": "businesspost.co.kr",
-              "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455721",
-              "origin": "naver",
-              "title": "신세계그룹 회장 정용진의 '고효율' 트럼프 인맥 활용, 신년 미국행서도..."
-            },
-            {
-              "name": "huffingtonpost.kr",
-              "url": "https://www.huffingtonpost.kr/article/263419",
-              "origin": "naver",
-              "title": "신세계그룹 회장 정용진 3년째 트럼프 신년맞이 참석 위해 미러라고로 ..."
-            },
-            {
-              "name": "비즈니스포스트",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pQjEzbUI4dWQzdUxSTU1VUmxYWnRwZFBUZVZnTUtlLW41MkpDTVNJX3JIdDlyQjJrN1NLMHY1SElpUGNIeHRrYWVqOHpYODY1d3ZVckhhaXRqTGU3WHJSZEJDYzZvZWUxbDlBWHQ1QWl1QXM?oc=5",
-              "origin": "google",
-              "title": "신세계 정용진의 '고효율' 트럼프 인맥 활용, 신년 미국행서도 AI·콘텐츠 이어 '승부수' 찾는다"
-            }
-          ],
-          "source_count": 3,
-          "published": "2026-12-31T17:26:00+09:00",
-          "ts": 1798705560.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -9106,31 +8953,6 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "[영상] 원격조종 없이 축구하는 로봇…테슬라, 옵티머스 3세대 공개",
-          "url": "https://www.yna.co.kr/view/AKR20270101042100704?input=1195m",
-          "snippet": "오로지 로봇의 카메라와 인공지능(AI)에 기반해 움직인다\"고 강조했습니다. 가장 인상적인 장면은 옵티머스... 섬세하게 구현됐습니다. 자세한 내용은 영상으로 보시죠. 제작: 김해연·황성욱 영상: X @Tesla·유튜브 Tesla",
-          "source": "연합뉴스",
-          "sources": [
-            {
-              "name": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20270101042100704?input=1195m",
-              "origin": "naver",
-              "title": "[영상] 원격조종 없이 축구하는 로봇…테슬라, 옵티머스 3세대 공개"
-            },
-            {
-              "name": "아이뉴스24",
-              "url": "http://www.inews24.com/view/9994356",
-              "origin": "naver",
-              "title": "축구하고 실패하면 재도전⋯테슬라가 공개한 '로봇의 진화'"
-            }
-          ],
-          "source_count": 2,
-          "published": "2027-01-01T13:07:00+09:00",
-          "ts": 1798776420.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
           "title": "[2027 유통 전망] 소비 살아나도 웃을 수 없다…유통가 주도권 쟁탈전",
           "url": "https://www.peoplewatch.co.kr/article/view/ppw202612310007",
           "snippet": "AI 에이전트가 상품 검색과 비교, 구매 과정에 관여하면서 기존 플랫폼 중심의 쇼핑 방식에도 변화가 예상된다. 온라인 플랫폼의 경쟁력이 상품 구색과 가격, 배송 속도를 넘어 소비자 데이터를 활용한 개인화 서비스와 AI...",
@@ -9381,31 +9203,6 @@
           "group_label": "AI · 생성형AI"
         },
         {
-          "title": "AI 투자 경쟁, 몸집보다 성과…에이전트가 산업 판도 바꾼다",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pYTktR3hueVdWS1FZRThHb0YtNE9VZnd4UG51bTNCXzNaWDhjM2dTSFQ5aWVZWDBHODc2U3ZEa2hGUnYxemdaX0g5ektxeXJEUlJXMnNMaEVWV0tnSGtzZk1KdjhUTnF6b3Jn?oc=5",
-          "snippet": "",
-          "source": "한스경제",
-          "sources": [
-            {
-              "name": "한스경제",
-              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pYTktR3hueVdWS1FZRThHb0YtNE9VZnd4UG51bTNCXzNaWDhjM2dTSFQ5aWVZWDBHODc2U3ZEa2hGUnYxemdaX0g5ektxeXJEUlJXMnNMaEVWV0tnSGtzZk1KdjhUTnF6b3Jn?oc=5",
-              "origin": "google",
-              "title": "AI 투자 경쟁, 몸집보다 성과…에이전트가 산업 판도 바꾼다"
-            },
-            {
-              "name": "에너지데일리",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKbEo2OVFudWpSaWY0WkFCYUVmSWJHcmdDamFzbjVDOS16ZjNwaEVpb19zVEd0dzVaaGRvRk1EMG1Gd3ctTlFfRHNHVmhGZHNOdzBXbFNXa1pBbVdnWVJMTHFaOGxwZkRPbXQycTQ2TGs5Zw?oc=5",
-              "origin": "google",
-              "title": "[초점] ABB '산업 AI' 경쟁력, 기술 도입에서 실질적 성과로 이어진다"
-            }
-          ],
-          "source_count": 2,
-          "published": "2027-01-01T10:15:00+09:00",
-          "ts": 1798766100.0,
-          "group": "trend_ai",
-          "group_label": "AI · 생성형AI"
-        },
-        {
           "title": "올해 수출 14.1% 증가 전망…반도체 비중, 절반 넘어선다",
           "url": "https://www.nocutnews.co.kr/news/6629947?utm_source=naver&utm_medium=article&utm_campaign=20270101100050",
           "snippet": "설비투자는 고대역폭메모리(HBM) 수요 확대와 반도체·AI 데이터센터·피지컬 AI 등 정부의 3대 메가프로젝트에 힘입어 7.0% 증가할 것으로 전망했다. 민간소비와 건설투자도 각각 2.3%, 1.8% 늘어날 것으로 예상됐다. 다만...",
@@ -9452,6 +9249,31 @@
           "source_count": 2,
           "published": "2027-01-01T09:54:00+09:00",
           "ts": 1798764840.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
+          "title": "[신년사] 송미령 장관 “무엇이 달라졌는가 답할 때”…5대 중점과제 제...",
+          "url": "https://www.mediapen.com/news/view/1148371",
+          "snippet": "AI 응용제품 25개의 현장 실증과 제품화를 상반기 중 완료하고, 농작업을 직접 수행하는 피지컬 AI 분야에 대한 투자도 본격화한다. 푸드테크와 그린바이오 등 미래 신산업 육성을 위해 400억 원 규모의 스케일업 자금을...",
+          "source": "mediapen.com",
+          "sources": [
+            {
+              "name": "mediapen.com",
+              "url": "https://www.mediapen.com/news/view/1148371",
+              "origin": "naver",
+              "title": "[신년사] 송미령 장관 “무엇이 달라졌는가 답할 때”…5대 중점과제 제..."
+            },
+            {
+              "name": "매일신문",
+              "url": "https://www.imaeil.com/page/view/2026123114550075789",
+              "origin": "naver",
+              "title": "[신년사] 송미령 농식품장관 \"'무엇이 달라졌는가'에 답하는 한 해로\""
+            }
+          ],
+          "source_count": 2,
+          "published": "2027-01-01T09:02:00+09:00",
+          "ts": 1798761720.0,
           "group": "trend_ai",
           "group_label": "AI · 생성형AI"
         },
@@ -9856,6 +9678,31 @@
           "group_label": "AI · 생성형AI"
         },
         {
+          "title": "[27년 달라지는 경제제도①] 국내생산 세액공제 신설…지방 투자·제조...",
+          "url": "https://www.inthenews.co.kr/news/article.html?no=96639",
+          "snippet": "중소벤처기업부는 중소 제조기업을 대상으로 피지컬 AI 실증사업을 새로 추진합니다. AI 데이터센터 산업 진흥에 관한 특별법도 전면 시행됩니다. 연구개발특구의 실증특례 신속처리제도 적용 대상이 확대되고 글로벌...",
+          "source": "inthenews.co.kr",
+          "sources": [
+            {
+              "name": "inthenews.co.kr",
+              "url": "https://www.inthenews.co.kr/news/article.html?no=96639",
+              "origin": "naver",
+              "title": "[27년 달라지는 경제제도①] 국내생산 세액공제 신설…지방 투자·제조..."
+            },
+            {
+              "name": "sejungilbo.com",
+              "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61812",
+              "origin": "naver",
+              "title": "[`27 달라지는 세제] '국내생산세액공제' 10년 한시 신설…R&D·투자 공제..."
+            }
+          ],
+          "source_count": 2,
+          "published": "2027-01-01T00:06:00+09:00",
+          "ts": 1798729560.0,
+          "group": "trend_ai",
+          "group_label": "AI · 생성형AI"
+        },
+        {
           "title": "배경훈 부총리 “과학기술·AI로 韓 경제 새 성장동력 확보”",
           "url": "https://www.sentv.co.kr/article/view/sentv202612310160",
           "snippet": "피지컬 AI 분야에선 글로벌 주도권 확보에 대한 의지를 드러냈다. 배 부총리는 “피지컬 AI 핵심 기술을 국산화하고 산업 현장의 실증을 본격화해 피지컬 AI 세계 1강을 향해 나아가겠다”고 강조했다. 앞서 정부는 올해...",
@@ -9888,7 +9735,7 @@
       "priority": 12,
       "page": "trends",
       "preview": 3,
-      "count": 102,
+      "count": 96,
       "items": [
         {
           "title": "'역주행' 베스티, 유튜브 월간 시청자 2억명 돌파",
@@ -9901,6 +9748,12 @@
               "url": "https://www.newsis.com/view/NISX20261231_0003931627",
               "origin": "naver",
               "title": "'역주행' 베스티, 유튜브 월간 시청자 2억명 돌파"
+            },
+            {
+              "name": "매일경제",
+              "url": "https://www.mk.co.kr/article/12246730",
+              "origin": "naver",
+              "title": "베스티, 유튜브 월간 시청자 2억명 돌파…전 세계가 빠진 ‘연애의 조건..."
             },
             {
               "name": "브레이크뉴스",
@@ -9931,12 +9784,6 @@
               "url": "https://www.sportsseoul.com/news/read/1659924?ref=naver",
               "origin": "naver",
               "title": "발매 13년 만에 일낸 베스티, ‘연애의 조건’으로 유튜브 월간 시청자..."
-            },
-            {
-              "name": "매일경제",
-              "url": "https://www.mk.co.kr/article/12246730",
-              "origin": "naver",
-              "title": "베스티, 유튜브 월간 시청자 2억명 돌파…전 세계가 빠진 ‘연애의 조건..."
             },
             {
               "name": "재경일보",
@@ -10006,49 +9853,6 @@
           "group_label": "콘텐츠 · 크리에이터"
         },
         {
-          "title": "\"샘킴이 만든 치즈 치킨 통했다\"…bhc '콰삭모짜킹' 석 달 만에 50만개 팔...",
-          "url": "http://www.inews24.com/view/9994066",
-          "snippet": "특히 모짜렐라 치즈가 길게 늘어나는 모습을 담은 먹방 영상과 숏폼 콘텐츠가 사회관계망서비스(SNS)를 통해 확산되면서 판매량 증가로 이어졌다는 게 bhc 측의 설명이다. 이에 bhc는 지난 10월 22일 전국 매장으로...",
-          "source": "아이뉴스24",
-          "sources": [
-            {
-              "name": "아이뉴스24",
-              "url": "http://www.inews24.com/view/9994066",
-              "origin": "naver",
-              "title": "\"샘킴이 만든 치즈 치킨 통했다\"…bhc '콰삭모짜킹' 석 달 만에 50만개 팔..."
-            },
-            {
-              "name": "아시아타임즈",
-              "url": "https://www.asiatime.co.kr/article/20261231500246",
-              "origin": "naver",
-              "title": "bhc '콰삭모짜킹' 출시 3개월 만에 50만개 판매"
-            },
-            {
-              "name": "insight.co.kr",
-              "url": "https://www.insight.co.kr/news/588145",
-              "origin": "naver",
-              "title": "\"치즈 늘어나는 비주얼에 난리 났다\"... 3개월 만에 50만 개 팔린 bhc '콰..."
-            },
-            {
-              "name": "데일리안",
-              "url": "https://www.dailian.co.kr/news/view/1734419/?sc=Naver",
-              "origin": "naver",
-              "title": "bhc '콰삭모짜킹', 3개월만에 50만개 판매 돌파"
-            },
-            {
-              "name": "뉴스투데이",
-              "url": "https://www.news2day.co.kr/article/20261231500089",
-              "origin": "naver",
-              "title": "bhc ‘콰삭모짜킹’ 출시 3개월 만에 50만개 판매…전 채널로 판매 확대"
-            }
-          ],
-          "source_count": 5,
-          "published": "2026-12-31T14:25:00+09:00",
-          "ts": 1798694700.0,
-          "group": "trend_content",
-          "group_label": "콘텐츠 · 크리에이터"
-        },
-        {
           "title": "제천시의회 홍보팀 막내 인턴 ‘구구’ 역할 궁금?",
           "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/31/2026123150295.html",
           "snippet": "이어 “2027년 1월 캐릭터를 활용한 인스타툰 게시를 시작으로, 상반기 중 인스타툰과 숏폼 콘텐츠를 정례화하고 시민 반응과 운영 성과를 분석해 홍보 방식을 지속적으로 개선해 나갈 예정”이라고 밝혔다. 뉴데일리...",
@@ -10086,39 +9890,39 @@
           "group_label": "콘텐츠 · 크리에이터"
         },
         {
-          "title": "진에어, 스타링크 무료 기내 와이파이 확대…2027년 말 전 기재 장착",
-          "url": "https://www.wikitree.co.kr/articles/1187940",
-          "snippet": "참가자들은 지난 20일과 22일 인천~이시가키지마 왕복 항공편에서 서비스를 써 본 뒤 SNS에 후기를 올렸다.체험단이 올린 콘텐츠에는 별도 회원가입이나 이용권 구매 없이 고화질 온라인동영상서비스(OTT)와 숏폼 영상을...",
-          "source": "위키트리",
+          "title": "bhc '콰삭모짜킹' 출시 3개월 만에 50만개 판매",
+          "url": "https://www.asiatime.co.kr/article/20261231500246",
+          "snippet": "치즈가 길게 늘어나는 모습을 담은 먹방 영상과 숏폼 콘텐츠가 사회관계망서비스(SNS)를 통해 확산한 것이 판매 호조로 이어졌다. 인기 아이돌 등 연예인들이 해당 메뉴를 즐기는 모습도 온라인상에서 화제를 모았다....",
+          "source": "아시아타임즈",
           "sources": [
             {
-              "name": "위키트리",
-              "url": "https://www.wikitree.co.kr/articles/1187940",
+              "name": "아시아타임즈",
+              "url": "https://www.asiatime.co.kr/article/20261231500246",
               "origin": "naver",
-              "title": "진에어, 스타링크 무료 기내 와이파이 확대…2027년 말 전 기재 장착"
+              "title": "bhc '콰삭모짜킹' 출시 3개월 만에 50만개 판매"
             },
             {
               "name": "아이뉴스24",
-              "url": "http://www.inews24.com/view/9993879",
+              "url": "http://www.inews24.com/view/9993913",
               "origin": "naver",
-              "title": "진에어 스타링크 와이파이 써 보니…'기내서 숏폼 보고 SNS 바로 올려'"
+              "title": "AI로 혼자 만든 '슬롯바운드'…출시 6주 만에 스팀서 44만 장 판매"
             },
             {
-              "name": "news.dealsitetv.com",
-              "url": "https://news.dealsitetv.com/articles/180771",
+              "name": "insight.co.kr",
+              "url": "https://www.insight.co.kr/news/588145",
               "origin": "naver",
-              "title": "[여행한컷] 진에어, 스타링크 체험단 운영…내년 전 기재 확대 外"
+              "title": "\"치즈 늘어나는 비주얼에 난리 났다\"... 3개월 만에 50만 개 팔린 bhc '콰..."
             },
             {
-              "name": "https://www.ppss.kr/",
-              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uTlZLb3k3SHpBVUdaUXdYbnNXVlJESVQ3aGw4akJBemtnaGdFb0FNS0h0a1RMenJFZ0VBYlRfUUNUR1FadXdWZHgxaWxtTDdmMENfVGJEMGlmTmZEZVA2Q01QRnY?oc=5",
-              "origin": "google",
-              "title": "진에어, 하늘 위에서도 OTT·숏폼 즐긴다…스타링크 무료 와이파이 체험단 성료"
+              "name": "데일리안",
+              "url": "https://www.dailian.co.kr/news/view/1734419/?sc=Naver",
+              "origin": "naver",
+              "title": "bhc '콰삭모짜킹', 3개월만에 50만개 판매 돌파"
             }
           ],
           "source_count": 4,
-          "published": "2026-12-31T10:30:00+09:00",
-          "ts": 1798680600.0,
+          "published": "2026-12-31T14:02:00+09:00",
+          "ts": 1798693320.0,
           "group": "trend_content",
           "group_label": "콘텐츠 · 크리에이터"
         },
@@ -10181,6 +9985,37 @@
           "source_count": 3,
           "published": "2026-12-31T15:14:00+09:00",
           "ts": 1798697640.0,
+          "group": "trend_content",
+          "group_label": "콘텐츠 · 크리에이터"
+        },
+        {
+          "title": "진에어 스타링크 와이파이 써 보니…'기내서 숏폼 보고 SNS 바로 올려'",
+          "url": "http://www.inews24.com/view/9993879",
+          "snippet": "",
+          "source": "아이뉴스24",
+          "sources": [
+            {
+              "name": "아이뉴스24",
+              "url": "http://www.inews24.com/view/9993879",
+              "origin": "naver",
+              "title": "진에어 스타링크 와이파이 써 보니…'기내서 숏폼 보고 SNS 바로 올려'"
+            },
+            {
+              "name": "데일리안",
+              "url": "https://www.dailian.co.kr/news/view/1734213/?sc=Naver",
+              "origin": "naver",
+              "title": "하늘 위에서 OTT 보고 SNS 올리고…진에어, 스타링크 와이파이 체험단 성..."
+            },
+            {
+              "name": "https://www.ppss.kr/",
+              "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5uTlZLb3k3SHpBVUdaUXdYbnNXVlJESVQ3aGw4akJBemtnaGdFb0FNS0h0a1RMenJFZ0VBYlRfUUNUR1FadXdWZHgxaWxtTDdmMENfVGJEMGlmTmZEZVA2Q01QRnY?oc=5",
+              "origin": "google",
+              "title": "진에어, 하늘 위에서도 OTT·숏폼 즐긴다…스타링크 무료 와이파이 체험단 성료"
+            }
+          ],
+          "source_count": 3,
+          "published": "2026-12-31T13:43:00+09:00",
+          "ts": 1798692180.0,
           "group": "trend_content",
           "group_label": "콘텐츠 · 크리에이터"
         },
@@ -10378,6 +10213,31 @@
           "group_label": "콘텐츠 · 크리에이터"
         },
         {
+          "title": "LG생활건강 엘라스틴, 프리미엄 헤어케어 입지 확대",
+          "url": "http://www.finomy.com/news/articleView.html?idxno=271626",
+          "snippet": "행사 중 진행한 숏폼 제작 미션에서는 수티컬즈 제품을 활용한 콘텐츠 2건이 우수작으로 선정됐다. 수티컬즈의 대표 제품인 블루펩타이드 스칼프 리뉴 캡슐 샴푸는 최근 글로벌 매거진 엘르가 주관하는 '엘르 뷰티...",
+          "source": "finomy.com",
+          "sources": [
+            {
+              "name": "finomy.com",
+              "url": "http://www.finomy.com/news/articleView.html?idxno=271626",
+              "origin": "naver",
+              "title": "LG생활건강 엘라스틴, 프리미엄 헤어케어 입지 확대"
+            },
+            {
+              "name": "뉴스투데이",
+              "url": "https://www.news2day.co.kr/article/20261231500232",
+              "origin": "naver",
+              "title": "LG생활건강 엘라스틴 수티컬즈, 첫 올영 라이브서 샴푸 1위…프리미엄 ..."
+            }
+          ],
+          "source_count": 2,
+          "published": "2026-12-31T21:28:00+09:00",
+          "ts": 1798720080.0,
+          "group": "trend_content",
+          "group_label": "콘텐츠 · 크리에이터"
+        },
+        {
           "title": "와우패스 카드, 키오스크 즉석 DIY...K콘텐츠·관광 IP 사업 확대",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0NWpUTWluX0h6WWRWVXE0Tm9UZmdyX011dTZ2SzRLbVJyTnhCRDc0d3VMa2ZqMmRpWDhLSlNGQXU4aGVMTEVSY2tJY0Vmd1ZBdV9CMGhCanhtYmpvdWliRlF0a0JFWmk2X2V5RHNXOVRycUXSAXdBVV95cUxNWjRpSklUd1VIV1VyVUlhYnhMR0tDUnF4WUoyVGlFTnllT000QVRuQ3llNHRmNjBENFliTWJ6MnVha0xmbUJ5eDZjbjU3ckF0R0tNNVhjUFltNEtVdXpJb2dGSGxCUjdXVENtdkY1WWVXY2VVOE1nbw?oc=5",
           "snippet": "",
@@ -10403,27 +10263,27 @@
           "group_label": "콘텐츠 · 크리에이터"
         },
         {
-          "title": "LG생활건강 엘라스틴 수티컬즈, 첫 올영 라이브서 샴푸 1위…프리미엄 ...",
-          "url": "https://www.news2day.co.kr/article/20261231500232",
-          "snippet": "행사에서 진행한 숏폼 제작 미션에서는 수티컬즈 제품을 활용한 콘텐츠 2건이 우수작으로 선정됐다. 제품 경쟁력도 인정받았다. 주력 제품인 블루펩타이드 스칼프 리뉴 캡슐 샴푸는 최근 글로벌 매거진 엘르가...",
-          "source": "뉴스투데이",
+          "title": "선전시 게임산업협회, 게임 IP 크로스오버 교류 매칭회 개최, 기업 30여 곳 참여",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQjYwSzZaekZWMFhxb0NRUFo5aG56R2RuOHRNYUgwN21XT1NUMkNWQWlMdWFGRVA5YkVLWmFtVEVxU0tYblNSNnlILXZ3MnMzQzhuN1FmMW5XOHgzdU0yR0x2RjZBWk9YaFRiREdrbDM3NGpWQXZVTXNlNU5scllRNmx3?oc=5",
+          "snippet": "",
+          "source": "nexduck.com",
           "sources": [
             {
-              "name": "뉴스투데이",
-              "url": "https://www.news2day.co.kr/article/20261231500232",
-              "origin": "naver",
-              "title": "LG생활건강 엘라스틴 수티컬즈, 첫 올영 라이브서 샴푸 1위…프리미엄 ..."
+              "name": "nexduck.com",
+              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQjYwSzZaekZWMFhxb0NRUFo5aG56R2RuOHRNYUgwN21XT1NUMkNWQWlMdWFGRVA5YkVLWmFtVEVxU0tYblNSNnlILXZ3MnMzQzhuN1FmMW5XOHgzdU0yR0x2RjZBWk9YaFRiREdrbDM3NGpWQXZVTXNlNU5scllRNmx3?oc=5",
+              "origin": "google",
+              "title": "선전시 게임산업협회, 게임 IP 크로스오버 교류 매칭회 개최, 기업 30여 곳 참여"
             },
             {
-              "name": "thefairnews.co.kr",
-              "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99521",
-              "origin": "naver",
-              "title": "1시간만에 샴푸 랭킹 1위…LG생건 '엘라스틴 수티컬즈', 첫 올영 라이브..."
+              "name": "헝그리앱",
+              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YbDVSOEw0TVMySVd6TnZmNHB4SzQzc3BiWEVGRVBXOGR3NTVjT2Rxejg0QXRYUXJJdWtiQVF3d3RobUR3aU1JRkdoV29MZS12aVlFelgwdkdWZkwxaDE4Q25oTDBjanZmOVg5SGJXbGI?oc=5",
+              "origin": "google",
+              "title": "록스타가 마이애미에서 GTA 6 출시 페스티벌을 개최한다. 아마도 몸값이 비싼 뮤지션들이 대거 참여할 예정이다. : 게임"
             }
           ],
           "source_count": 2,
-          "published": "2026-12-31T16:20:00+09:00",
-          "ts": 1798701600.0,
+          "published": "2026-12-31T16:12:00+09:00",
+          "ts": 1798701120.0,
           "group": "trend_content",
           "group_label": "콘텐츠 · 크리에이터"
         },
@@ -10449,6 +10309,31 @@
           "source_count": 2,
           "published": "2026-12-31T14:18:00+09:00",
           "ts": 1798694280.0,
+          "group": "trend_content",
+          "group_label": "콘텐츠 · 크리에이터"
+        },
+        {
+          "title": "[그게 뭔가요] 스트리머가 게임에 왜 나와?…실사 영상 게임(FMV)의 부활",
+          "url": "https://byline.network/?p=9004111222633958",
+          "snippet": "흥미로운 점은 인티니가 중국에서 인기를 끌던 숏폼 영상 콘텐츠에서 영감을 받아 이 게임을 만들었다는 겁니다. 러브 이즈 올 어라운드가 흥행하자 숏드라마 제작사와 협업을 모색하는 게임사들이 늘었습니다. 아예...",
+          "source": "byline.network",
+          "sources": [
+            {
+              "name": "byline.network",
+              "url": "https://byline.network/?p=9004111222633958",
+              "origin": "naver",
+              "title": "[그게 뭔가요] 스트리머가 게임에 왜 나와?…실사 영상 게임(FMV)의 부활"
+            },
+            {
+              "name": "웹이코노미",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Mc3A5SmdzZUdrSkFIMVRFcnZqWGRsQWszWGdwQzNIc0xiSENwdjIzdzdZdHpSMmZRVmZfSi1WMkt4ZXBXRFByWGFqT1lzdXBLOEVDbExVUnZMaGJyb1VYQlowcnJ1dnh2TzBsMEVGQ0FXZw?oc=5",
+              "origin": "google",
+              "title": "[핫게임] 넷마블, ‘쿵야 레스토랑즈’ 게임 공모전 시상…펄어비스, 성장 전용 월드 공개…카카오게임즈, ‘오딘Q’ 실사 영상 공개ㆍGS25와 ‘우마무스메’ 협업 상품 9종 출시"
+            }
+          ],
+          "source_count": 2,
+          "published": "2026-12-31T12:22:00+09:00",
+          "ts": 1798687320.0,
           "group": "trend_content",
           "group_label": "콘텐츠 · 크리에이터"
         },
@@ -11232,25 +11117,6 @@
           "group_label": "콘텐츠 · 크리에이터"
         },
         {
-          "title": "선전시 게임산업협회, 게임 IP 크로스오버 교류 매칭회 개최, 기업 30여 곳 참여",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQjYwSzZaekZWMFhxb0NRUFo5aG56R2RuOHRNYUgwN21XT1NUMkNWQWlMdWFGRVA5YkVLWmFtVEVxU0tYblNSNnlILXZ3MnMzQzhuN1FmMW5XOHgzdU0yR0x2RjZBWk9YaFRiREdrbDM3NGpWQXZVTXNlNU5scllRNmx3?oc=5",
-          "snippet": "",
-          "source": "nexduck.com",
-          "sources": [
-            {
-              "name": "nexduck.com",
-              "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQjYwSzZaekZWMFhxb0NRUFo5aG56R2RuOHRNYUgwN21XT1NUMkNWQWlMdWFGRVA5YkVLWmFtVEVxU0tYblNSNnlILXZ3MnMzQzhuN1FmMW5XOHgzdU0yR0x2RjZBWk9YaFRiREdrbDM3NGpWQXZVTXNlNU5scllRNmx3?oc=5",
-              "origin": "google",
-              "title": "선전시 게임산업협회, 게임 IP 크로스오버 교류 매칭회 개최, 기업 30여 곳 참여"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T16:12:00+09:00",
-          "ts": 1798701120.0,
-          "group": "trend_content",
-          "group_label": "콘텐츠 · 크리에이터"
-        },
-        {
           "title": "AI-DLC 워크숍에서 운영까지, CJ올리브영 콘텐츠 AI 검수 도입기",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPekhWU2FvOTd3Nm1wa1VxYktkQ0xCR3V3dU5JempwNmc3X3pSeklHaFRha0RzekNXTFJTelFiRFhUeWo1S0FBZjM3WGplVWtZcFBfQlkzOFltcy1sNVNfRnIzZUszWW80TjVzcnlMRHlFckQ0LVVtZEI5WXV0eHQwRQ?oc=5",
           "snippet": "",
@@ -11612,25 +11478,6 @@
           "group_label": "콘텐츠 · 크리에이터"
         },
         {
-          "title": "하늘 위에서 OTT 보고 SNS 올리고…진에어, 스타링크 와이파이 체험단 성...",
-          "url": "https://www.dailian.co.kr/news/view/1734213/?sc=Naver",
-          "snippet": "",
-          "source": "데일리안",
-          "sources": [
-            {
-              "name": "데일리안",
-              "url": "https://www.dailian.co.kr/news/view/1734213/?sc=Naver",
-              "origin": "naver",
-              "title": "하늘 위에서 OTT 보고 SNS 올리고…진에어, 스타링크 와이파이 체험단 성..."
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T13:43:00+09:00",
-          "ts": 1798692180.0,
-          "group": "trend_content",
-          "group_label": "콘텐츠 · 크리에이터"
-        },
-        {
           "title": "[OTT 신작 추천] 눈은 현혹됐으나, 이야기는 아직 디즈니+ <현혹>",
           "url": "http://www.movist.com/movist3d/view.asp?type=13&id=atc000000013178",
           "snippet": "글로벌 누적 조회수 7,700만 회를 기록한 홍작가의 동명 웹툰을 원작으로 한 디즈니+ 오리지널 시리즈 <현혹>은 <관상>, <더 킹>, <비상선언>, < The 8 Show >(더 에이트 쇼) 등의 한재림 감독이 각본과 연출을 맡은 8부작 뱀파이어...",
@@ -11688,25 +11535,6 @@
           "group_label": "콘텐츠 · 크리에이터"
         },
         {
-          "title": "[상생성장 투게더코리아] 내수 회복 넘어 글로벌로…유통산업, 성장의 ...",
-          "url": "https://www.m-i.kr/news/articleView.html?idxno=2034894",
-          "snippet": "신세계백화점 강남점은 명품과 미식, 문화 콘텐츠 등을 결합한 공간 경쟁력을 바탕으로 국내 백화점 단일... 중소벤처기업부도 K-수출전략품목 육성사업 지원 대상으로 뷰티·패션·식품 등 소비재 분야 중소기업...",
-          "source": "m-i.kr",
-          "sources": [
-            {
-              "name": "m-i.kr",
-              "url": "https://www.m-i.kr/news/articleView.html?idxno=2034894",
-              "origin": "naver",
-              "title": "[상생성장 투게더코리아] 내수 회복 넘어 글로벌로…유통산업, 성장의 ..."
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T13:00:00+09:00",
-          "ts": 1798689600.0,
-          "group": "trend_content",
-          "group_label": "콘텐츠 · 크리에이터"
-        },
-        {
           "title": "숏폼 시대, 다시 돌아온 시트콤…이번엔 통할까",
           "url": "https://www.dailian.co.kr/news/view/1734413/?sc=Naver",
           "snippet": "유튜브 스케치 코미디와 쿠팡플레이 ‘SNL 코리아’ 등 일상 속 다양한 상황을 소재로 한 코미디 콘텐츠가 인기를 끄는가 하면, 과거 인기 시트콤이 숏폼 콘텐츠로 재가공되는 등 코미디에 대한 시청자들의 니즈가 꾸준히...",
@@ -11745,25 +11573,6 @@
           "group_label": "콘텐츠 · 크리에이터"
         },
         {
-          "title": "[그게 뭔가요] 스트리머가 게임에 왜 나와?…실사 영상 게임(FMV)의 부활",
-          "url": "https://byline.network/?p=9004111222633958",
-          "snippet": "흥미로운 점은 인티니가 중국에서 인기를 끌던 숏폼 영상 콘텐츠에서 영감을 받아 이 게임을 만들었다는 겁니다. 러브 이즈 올 어라운드가 흥행하자 숏드라마 제작사와 협업을 모색하는 게임사들이 늘었습니다. 아예...",
-          "source": "byline.network",
-          "sources": [
-            {
-              "name": "byline.network",
-              "url": "https://byline.network/?p=9004111222633958",
-              "origin": "naver",
-              "title": "[그게 뭔가요] 스트리머가 게임에 왜 나와?…실사 영상 게임(FMV)의 부활"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T12:22:00+09:00",
-          "ts": 1798687320.0,
-          "group": "trend_content",
-          "group_label": "콘텐츠 · 크리에이터"
-        },
-        {
           "title": "누구는 17세에, 다른 누군가는 13년만에…2026년 빛낸 스타들",
           "url": "https://www.sidae.com/article/2026122916365138125",
           "snippet": "묻혀졌던 노래를 살린 것은 숏폼이었다. 후배 그룹 하츠투하츠의 안무 영상에 이 곡을 입힌 콘텐츠가 퍼지면서 신곡처럼 소비됐다. 2018년 해체한 네 멤버도 다시 뭉쳤다. 노래가 가수를 무대로 불러냈다. 베스티가...",
@@ -11798,6 +11607,25 @@
           "source_count": 1,
           "published": "2026-12-31T12:00:00+09:00",
           "ts": 1798686000.0,
+          "group": "trend_content",
+          "group_label": "콘텐츠 · 크리에이터"
+        },
+        {
+          "title": "1시간만에 샴푸 랭킹 1위…LG생건 '엘라스틴 수티컬즈', 첫 올영 라이브...",
+          "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99521",
+          "snippet": "지난 11일 열린 올리브영 공식 크리에이터 '셔터브리티' 8기 발대식에서는 약 200명을 대상으로 체험 부스가 운영됐으며 당시 숏폼 제작 미션에서 수티컬즈 활용 콘텐츠 2건이 우수작으로 뽑히기도 했다. 이러한 반응의...",
+          "source": "thefairnews.co.kr",
+          "sources": [
+            {
+              "name": "thefairnews.co.kr",
+              "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99521",
+              "origin": "naver",
+              "title": "1시간만에 샴푸 랭킹 1위…LG생건 '엘라스틴 수티컬즈', 첫 올영 라이브..."
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-31T11:44:00+09:00",
+          "ts": 1798685040.0,
           "group": "trend_content",
           "group_label": "콘텐츠 · 크리에이터"
         },
@@ -11990,101 +11818,6 @@
           "ts": 1798682273.0,
           "group": "trend_content",
           "group_label": "콘텐츠 · 크리에이터"
-        },
-        {
-          "title": "지원 넓히고 규제 손질···2027년 달라지는 게임산업 정책",
-          "url": "http://www.finomy.com/news/articleView.html?idxno=271595",
-          "snippet": "영상·웹툰 등 일부 콘텐츠 산업 분야가 제작비 세액공제를 받아 온 것과 달리 게임은 대상에서 빠져 있었다. 해외 게임사업자의 국내 이용자 보호 책임도 강화된다. 지난 10월20일 공포된 게임산업진흥에 관한 법률...",
-          "source": "현대경제신문",
-          "sources": [
-            {
-              "name": "현대경제신문",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlSjBjQmRLVVVDZFFMeXZfQjlWdVZ2d211bFFZNUhTLU1GeHNCMlVvSzVBcWRkN2lXS3Vabk43OXlKTG9MMWEtVjZteHd4UmJyWGdDQVItcFNKamY1REc5RUsxWGtnOGFq0gFrQVVfeXFMUFF0dnRnT3RhLXV1WDNfcWJKRVdTTmtyOXM4bUtkUEJXd3JIQ0JmRXdlTFhwSXpEZmF5aVJMYWdUZGJzUDNMU3ZHWVA5N0RIVUFuTE41ZTN1eUsxcmRjZXJTcm5icjV4REloN1E?oc=5",
-              "origin": "google",
-              "title": "지원 넓히고 규제 손질···2027년 달라지는 게임산업 정책"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T10:34:00+09:00",
-          "ts": 1798680840.0,
-          "group": "trend_content",
-          "group_label": "콘텐츠 · 크리에이터"
-        },
-        {
-          "title": "예원예술대 류창수 교수, 만화·게임·영상 융합교육으로 K-콘텐츠 인재...",
-          "url": "https://isplus.com/article/view/isp202612300055",
-          "snippet": "예원예술대학교 만화게임영상학과 류창수 교수가 디지털 테크놀로지 시대가 요구하는 K-콘텐츠 인재 양성에... 최근 젊은 층을 중심으로 모바일 플랫폼 기반의 만화·게임·영상 소비 트렌드가 확대되면서 관련 산업의...",
-          "source": "isplus.com",
-          "sources": [
-            {
-              "name": "isplus.com",
-              "url": "https://isplus.com/article/view/isp202612300055",
-              "origin": "naver",
-              "title": "예원예술대 류창수 교수, 만화·게임·영상 융합교육으로 K-콘텐츠 인재..."
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T10:21:00+09:00",
-          "ts": 1798680060.0,
-          "group": "trend_content",
-          "group_label": "콘텐츠 · 크리에이터"
-        },
-        {
-          "title": "[N포커스] 6개 도시 이은 BTS '더 시티 아리랑'…지역형 IP 확장 화두",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvSzZvWjVfS05ZSmNXV0FkTkM0N1ZBMjNtclJwbmxMNG1ZZFJoV2wwU1R2Sm9MUWhhZl9VckFYQkN3RWxOYlpZWVowZEFxZThfZWFFOGVHVlRzakt1aFZvb1JZdUljUQ?oc=5",
-          "snippet": "",
-          "source": "뉴스컬처",
-          "sources": [
-            {
-              "name": "뉴스컬처",
-              "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvSzZvWjVfS05ZSmNXV0FkTkM0N1ZBMjNtclJwbmxMNG1ZZFJoV2wwU1R2Sm9MUWhhZl9VckFYQkN3RWxOYlpZWVowZEFxZThfZWFFOGVHVlRzakt1aFZvb1JZdUljUQ?oc=5",
-              "origin": "google",
-              "title": "[N포커스] 6개 도시 이은 BTS '더 시티 아리랑'…지역형 IP 확장 화두"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T10:18:18+09:00",
-          "ts": 1798679898.0,
-          "group": "trend_content",
-          "group_label": "콘텐츠 · 크리에이터"
-        },
-        {
-          "title": "bhc '콰삭모짜킹', 출시 3개월 만 누적 판매량 50만 개 돌파...판매 채널...",
-          "url": "https://www.redian.org/news/articleView.html?idxno=257933",
-          "snippet": "bhc에 따르면 치즈가 길게 늘어나는 모습을 담은 먹방 영상과 숏폼 콘텐츠가 SNS에서 주목받으며 판매 증가세를 뒷받침했다. bhc는 고객 수요에 대응하기 위해 판매처를 순차적으로 늘렸다. 지난 10월 22일 전국...",
-          "source": "redian.org",
-          "sources": [
-            {
-              "name": "redian.org",
-              "url": "https://www.redian.org/news/articleView.html?idxno=257933",
-              "origin": "naver",
-              "title": "bhc '콰삭모짜킹', 출시 3개월 만 누적 판매량 50만 개 돌파...판매 채널..."
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T10:14:00+09:00",
-          "ts": 1798679640.0,
-          "group": "trend_content",
-          "group_label": "콘텐츠 · 크리에이터"
-        },
-        {
-          "title": "유재석, 통산 20번째 연예대상 금자탑…여전히 건재한 '국민 MC' [ST포커...",
-          "url": "http://www.stoo.com/article.php?aid=110626227840",
-          "snippet": "숏폼 콘텐츠가 대세로 자리 잡은 유튜브 시장에서 긴 호흡의 토크 예능으로 거둔 성과라는 점에서도 의미가 있다. 올해 유재석은 대중문화예술 발전에 기여한 공로도 인정받았다. 그는 지난 10월 열린 '2026 대한민국...",
-          "source": "stoo.com",
-          "sources": [
-            {
-              "name": "stoo.com",
-              "url": "http://www.stoo.com/article.php?aid=110626227840",
-              "origin": "naver",
-              "title": "유재석, 통산 20번째 연예대상 금자탑…여전히 건재한 '국민 MC' [ST포커..."
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T10:10:00+09:00",
-          "ts": 1798679400.0,
-          "group": "trend_content",
-          "group_label": "콘텐츠 · 크리에이터"
         }
       ]
     },
@@ -12094,7 +11827,7 @@
       "priority": 13,
       "page": "trends",
       "preview": 3,
-      "count": 143,
+      "count": 137,
       "items": [
         {
           "title": "웹젠 '게이트 오브 게이츠', CBT 의견 반영해 게임성 전면 보완",
@@ -12133,12 +11866,6 @@
               "title": "웹젠, 신작 ‘게이트 오브 게이츠’ 테스트 참가자 의견 반영 계획 공개"
             },
             {
-              "name": "스포츠월드",
-              "url": "https://www.sportsworldi.com/newsView/20261231505501",
-              "origin": "naver",
-              "title": "웹젠, ‘게이트 오브 게이츠’ 개선안 공개…캐릭터·전투 시스템 손본..."
-            },
-            {
               "name": "게임어바웃",
               "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2MkhSZHJpUV8zU2Jrd096WHA5bTZMd2pORlRJODUtS2toNzhCbzVlbFA2cDFqOW5qUHB3RTVfLWpDcDNXMS1yY1BsZkZWZS1tOFItS3AwRlBFZW9XYVBCUkJyb0VKcXRndkpr0gFvQVVfeXFMT1RtbUdUdUJZVEsyZlBGUHd5R2FyVHAzMEVaRmZxZXR2OE9aTFh4ZzBkU0dRV2VKR29TclZMbDlmQ0xWbE9teF9WRDBJd01BSDJHVzF1Ny10NS04OVlhLVJpZ0Q0Wi11aEF0VTllZ2x3?oc=5",
               "origin": "google",
@@ -12163,7 +11890,7 @@
               "title": "[게이트 오브 게이츠] 이용자 의견 반영해 게임성 다듬는다"
             }
           ],
-          "source_count": 10,
+          "source_count": 9,
           "published": "2026-12-31T19:42:00+09:00",
           "ts": 1798713720.0,
           "group": "trend_game",
@@ -12355,37 +12082,6 @@
           "group_label": "게임 · e스포츠"
         },
         {
-          "title": "韓 1인 개발자가 AI로 만든 인디 게임, 6주 만에 44만장 판매",
-          "url": "https://biz.chosun.com/it-science/ict/2026/12/31/EJHYCOOVUFDIDDU3FXODHFXDZQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-          "snippet": "슬롯바운드, 스팀서 매출 43억원 올려 국내 1인 개발자가 인공지능(AI) 활용해 제작한 인디게임 ‘슬롯바운드’가 출시 6주 만에 글로벌 게임 플랫폼 ‘스팀’에서 판매량이 44만장을 넘어섰다. 중국을 중심으로 해외...",
-          "source": "조선비즈",
-          "sources": [
-            {
-              "name": "조선비즈",
-              "url": "https://biz.chosun.com/it-science/ict/2026/12/31/EJHYCOOVUFDIDDU3FXODHFXDZQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-              "origin": "naver",
-              "title": "韓 1인 개발자가 AI로 만든 인디 게임, 6주 만에 44만장 판매"
-            },
-            {
-              "name": "디지털데일리",
-              "url": "https://www.ddaily.co.kr/page/view/2026123109021694988",
-              "origin": "naver",
-              "title": "1인 개발 韓 인디게임 ‘슬롯바운드’, 출시 6주만에 매출 300만달러 돌..."
-            },
-            {
-              "name": "아이뉴스24",
-              "url": "http://www.inews24.com/view/9993913",
-              "origin": "naver",
-              "title": "AI로 혼자 만든 '슬롯바운드'…출시 6주 만에 스팀서 44만 장 판매"
-            }
-          ],
-          "source_count": 3,
-          "published": "2026-12-31T16:00:00+09:00",
-          "ts": 1798700400.0,
-          "group": "trend_game",
-          "group_label": "게임 · e스포츠"
-        },
-        {
           "title": "『한국e스포츠산업학회지』, KCI 등재후보학술지 선정",
           "url": "https://www.mookas.com/news/20309",
           "snippet": "『한국e스포츠산업학회지』 KCI 등재후보학술지 선정 안내 이미지 '한국e스포츠산업학회지'가 한국학술지인용색인(KCI) 등재후보학술지에 이름을 올렸다. 한국e스포츠산업학회(회장 송석록, 경동대 교수)는 학회가...",
@@ -12567,27 +12263,27 @@
           "group_label": "게임 · e스포츠"
         },
         {
-          "title": "\"게임 광고 맞아!?\" 카카오게임즈, 북유럽 신화 실사로 구현한 '오딘Q' ...",
-          "url": "https://www.insight.co.kr/news/588168",
-          "snippet": "게임 광고라고는 믿기 어려운 영화 같은 연출이 눈길을 끈다.지난 29일 카카오게임즈는 신작 MMORPG '오딘Q... '오딘Q'는 2021년 출시 이후 국내 양대 앱 마켓 매출 1위와 대한민국 게임대상 대상을 기록한 '오딘: 발할라 라이징...",
-          "source": "insight.co.kr",
+          "title": "韓 1인 개발자가 AI로 만든 인디 게임, 6주 만에 44만장 판매",
+          "url": "https://biz.chosun.com/it-science/ict/2026/12/31/EJHYCOOVUFDIDDU3FXODHFXDZQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+          "snippet": "슬롯바운드, 스팀서 매출 43억원 올려 국내 1인 개발자가 인공지능(AI) 활용해 제작한 인디게임 ‘슬롯바운드’가 출시 6주 만에 글로벌 게임 플랫폼 ‘스팀’에서 판매량이 44만장을 넘어섰다. 중국을 중심으로 해외...",
+          "source": "조선비즈",
           "sources": [
             {
-              "name": "insight.co.kr",
-              "url": "https://www.insight.co.kr/news/588168",
+              "name": "조선비즈",
+              "url": "https://biz.chosun.com/it-science/ict/2026/12/31/EJHYCOOVUFDIDDU3FXODHFXDZQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
               "origin": "naver",
-              "title": "\"게임 광고 맞아!?\" 카카오게임즈, 북유럽 신화 실사로 구현한 '오딘Q' ..."
+              "title": "韓 1인 개발자가 AI로 만든 인디 게임, 6주 만에 44만장 판매"
             },
             {
-              "name": "웹이코노미",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Mc3A5SmdzZUdrSkFIMVRFcnZqWGRsQWszWGdwQzNIc0xiSENwdjIzdzdZdHpSMmZRVmZfSi1WMkt4ZXBXRFByWGFqT1lzdXBLOEVDbExVUnZMaGJyb1VYQlowcnJ1dnh2TzBsMEVGQ0FXZw?oc=5",
-              "origin": "google",
-              "title": "[핫게임] 넷마블, ‘쿵야 레스토랑즈’ 게임 공모전 시상…펄어비스, 성장 전용 월드 공개…카카오게임즈, ‘오딘Q’ 실사 영상 공개ㆍGS25와 ‘우마무스메’ 협업 상품 9종 출시"
+              "name": "디지털데일리",
+              "url": "https://www.ddaily.co.kr/page/view/2026123109021694988",
+              "origin": "naver",
+              "title": "1인 개발 韓 인디게임 ‘슬롯바운드’, 출시 6주만에 매출 300만달러 돌..."
             }
           ],
           "source_count": 2,
-          "published": "2026-12-31T15:36:00+09:00",
-          "ts": 1798698960.0,
+          "published": "2026-12-31T16:00:00+09:00",
+          "ts": 1798700400.0,
           "group": "trend_game",
           "group_label": "게임 · e스포츠"
         },
@@ -12817,6 +12513,25 @@
           "group_label": "게임 · e스포츠"
         },
         {
+          "title": "망할뻔한 기업이 '방산거인'으로 … 전쟁은 기술 집어삼키며 커진다",
+          "url": "https://www.mk.co.kr/article/12247734",
+          "snippet": "전쟁의 몸집이 커지자 현대 과학과 융합되더니 기술 자체가 전장의 게임체인저가 되기도 했다. 현대전에... 형 토머스 비커스와 동생 앨버트 비커스 형제의 가문은, 원래 고급 공구와 강판을 수출하던 회사였다. 1880년대...",
+          "source": "매일경제",
+          "sources": [
+            {
+              "name": "매일경제",
+              "url": "https://www.mk.co.kr/article/12247734",
+              "origin": "naver",
+              "title": "망할뻔한 기업이 '방산거인'으로 … 전쟁은 기술 집어삼키며 커진다"
+            }
+          ],
+          "source_count": 1,
+          "published": "2027-01-01T16:14:00+09:00",
+          "ts": 1798787640.0,
+          "group": "trend_game",
+          "group_label": "게임 · e스포츠"
+        },
+        {
           "title": "[인터뷰] '미래시' 권세웅 대표와 '코미케 현장'에서 나눈 이야기",
           "url": "https://www.gameple.co.kr/news/articleView.html?idxno=217413",
           "snippet": "한국 게임사 다수가 출전했다. '코미케'에서 기업 부스 공간 역시 매년 급성장했고, 이제는 서브컬처 신작과... 나중에 게임이 출시됐을 때 조금 더 기억에 남는 모습을 미리 조성하고자 참가했습니다. 이번 부스도 단순히...",
@@ -12889,6 +12604,25 @@
           "source_count": 1,
           "published": "2027-01-01T15:05:00+09:00",
           "ts": 1798783500.0,
+          "group": "trend_game",
+          "group_label": "게임 · e스포츠"
+        },
+        {
+          "title": "스마트폰 대신 거실의 게임기",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JUGQ0ZmlHVFhrTzBMYjZTN0hja053SEpGdHBZbWlXdDVxX2hBczd5SVlNa1NaQWo5a2VoQm96OWFPRnVmMjI3dEcwc2xMR3dnWnQyMWI1dw?oc=5",
+          "snippet": "",
+          "source": "브런치",
+          "sources": [
+            {
+              "name": "브런치",
+              "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JUGQ0ZmlHVFhrTzBMYjZTN0hja053SEpGdHBZbWlXdDVxX2hBczd5SVlNa1NaQWo5a2VoQm96OWFPRnVmMjI3dEcwc2xMR3dnWnQyMWI1dw?oc=5",
+              "origin": "google",
+              "title": "스마트폰 대신 거실의 게임기"
+            }
+          ],
+          "source_count": 1,
+          "published": "2027-01-01T14:32:09+09:00",
+          "ts": 1798781529.0,
           "group": "trend_game",
           "group_label": "게임 · e스포츠"
         },
@@ -13083,25 +12817,6 @@
           "group_label": "게임 · e스포츠"
         },
         {
-          "title": "K-게임, 글로벌 PC 시장서 존재감 확대… ‘스팀’ 최상위권 ‘싹쓸이’",
-          "url": "https://www.ceoscoredaily.com/page/view/2026123114390662679",
-          "snippet": "PC 게임 유통 플랫폼 스팀의 연간 신작 매출 최상위권에 이름을 올렸다. 모바일 게임을 중심으로 성장해 온... 어드벤처 게임 ‘붉은사막’은 글로벌 출시 이후 약 9개월 만에 전 세계 누적 판매량 700만장을 돌파했다....",
-          "source": "CEO스코어데일리",
-          "sources": [
-            {
-              "name": "CEO스코어데일리",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNngzWjF6dmdwbUJnLWZEOExMZG9wWm9UcnU0ZFRJVERFTUxKRllBcXVRanllRllmeW9TUnJPNnpIa21FWGV3QzBFZmRJcXctMTlOdFRKcjJvQXpGX1BpVERzc2hXWmhC?oc=5",
-              "origin": "google",
-              "title": "K-게임, 글로벌 PC 시장서 존재감 확대… ‘스팀’ 최상위권 ‘싹쓸이’"
-            }
-          ],
-          "source_count": 1,
-          "published": "2027-01-01T07:02:00+09:00",
-          "ts": 1798754520.0,
-          "group": "trend_game",
-          "group_label": "게임 · e스포츠"
-        },
-        {
           "title": "[기획] 1.6조 쏟고도 길어지는 신작 공백…게임업계 개발 전략 재편",
           "url": "https://www.sentv.co.kr/article/view/sentv202612300102",
           "snippet": "◇ 신작 출시 지연에 실적 부진…게임사들 개발비 부담 가중 신작 출시 지연의 여파는 국내 게임사들의 실적에서도 나타나고 있다. 주요 게임사들은 신작 공백을 실적 부진의 주요 원인 중 하나로 꼽고 있다. 넷마블은...",
@@ -13112,6 +12827,25 @@
               "url": "https://www.sentv.co.kr/article/view/sentv202612300102",
               "origin": "naver",
               "title": "[기획] 1.6조 쏟고도 길어지는 신작 공백…게임업계 개발 전략 재편"
+            }
+          ],
+          "source_count": 1,
+          "published": "2027-01-01T07:02:00+09:00",
+          "ts": 1798754520.0,
+          "group": "trend_game",
+          "group_label": "게임 · e스포츠"
+        },
+        {
+          "title": "K-게임, 글로벌 PC 시장서 존재감 확대… ‘스팀’ 최상위권 ‘싹쓸이’",
+          "url": "https://www.ceoscoredaily.com/page/view/2026123114390662679",
+          "snippet": "PC 게임 유통 플랫폼 스팀의 연간 신작 매출 최상위권에 이름을 올렸다. 모바일 게임을 중심으로 성장해 온... 어드벤처 게임 ‘붉은사막’은 글로벌 출시 이후 약 9개월 만에 전 세계 누적 판매량 700만장을 돌파했다....",
+          "source": "CEO스코어데일리",
+          "sources": [
+            {
+              "name": "CEO스코어데일리",
+              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZNngzWjF6dmdwbUJnLWZEOExMZG9wWm9UcnU0ZFRJVERFTUxKRllBcXVRanllRllmeW9TUnJPNnpIa21FWGV3QzBFZmRJcXctMTlOdFRKcjJvQXpGX1BpVERzc2hXWmhC?oc=5",
+              "origin": "google",
+              "title": "K-게임, 글로벌 PC 시장서 존재감 확대… ‘스팀’ 최상위권 ‘싹쓸이’"
             }
           ],
           "source_count": 1,
@@ -13653,25 +13387,6 @@
           "group_label": "게임 · e스포츠"
         },
         {
-          "title": "록스타가 마이애미에서 GTA 6 출시 페스티벌을 개최한다. 아마도 몸값이 비싼 뮤지션들이 대거 참여할 예정이다. : 게임",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YbDVSOEw0TVMySVd6TnZmNHB4SzQzc3BiWEVGRVBXOGR3NTVjT2Rxejg0QXRYUXJJdWtiQVF3d3RobUR3aU1JRkdoV29MZS12aVlFelgwdkdWZkwxaDE4Q25oTDBjanZmOVg5SGJXbGI?oc=5",
-          "snippet": "",
-          "source": "헝그리앱",
-          "sources": [
-            {
-              "name": "헝그리앱",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YbDVSOEw0TVMySVd6TnZmNHB4SzQzc3BiWEVGRVBXOGR3NTVjT2Rxejg0QXRYUXJJdWtiQVF3d3RobUR3aU1JRkdoV29MZS12aVlFelgwdkdWZkwxaDE4Q25oTDBjanZmOVg5SGJXbGI?oc=5",
-              "origin": "google",
-              "title": "록스타가 마이애미에서 GTA 6 출시 페스티벌을 개최한다. 아마도 몸값이 비싼 뮤지션들이 대거 참여할 예정이다. : 게임"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T19:23:44+09:00",
-          "ts": 1798712624.0,
-          "group": "trend_game",
-          "group_label": "게임 · e스포츠"
-        },
-        {
           "title": "[증시다트] 게임업계, '한 방'보다 'IP'가 주가를 만든다…컴투스·네오위즈 재평가 조건은?",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uelBUVTRwTGRVdlF5Qm5BZXF3VXZJc081ai1jU0M4aXNaMFNWTTNCNnZzUFdCMFJnanpJN2pjRlBXMjlpS3c1eFE3bXVaOVdFYW0xeg?oc=5",
           "snippet": "",
@@ -13901,13 +13616,13 @@
         },
         {
           "title": "4Gamer, 2026년 인디게임을 돌아본 연말 좌담 공개",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sTHUwMVNQMTNHXzhkZ0RsNDdfdmxtV0xhODlkeGlpNG81NUtlY0lZR2pxQXRhTFlORlFkQ3I3MkVZT1NZSnNqOGEwa3JucFc0MHdia2l2cWlwQjZ0eXc4VGlSdUU4eVVMUVkzQ0RTeFUxUGs?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZQmFTdFE5dG5tUHJMVHctTG9kZ2R5Qzd1a0ZveTg4bDhGZGVadnNjSjJhbFFpa3UzdmstNmVjaXJ4YnFTaDV0UDZYUFVKSXpsMVlWUjJiZVAxVXBHeDNrdHZiT3ZPTldRS1lxdUw5T2tlQQ?oc=5",
           "snippet": "",
           "source": "스페셜타임스",
           "sources": [
             {
               "name": "스페셜타임스",
-              "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sTHUwMVNQMTNHXzhkZ0RsNDdfdmxtV0xhODlkeGlpNG81NUtlY0lZR2pxQXRhTFlORlFkQ3I3MkVZT1NZSnNqOGEwa3JucFc0MHdia2l2cWlwQjZ0eXc4VGlSdUU4eVVMUVkzQ0RTeFUxUGs?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZQmFTdFE5dG5tUHJMVHctTG9kZ2R5Qzd1a0ZveTg4bDhGZGVadnNjSjJhbFFpa3UzdmstNmVjaXJ4YnFTaDV0UDZYUFVKSXpsMVlWUjJiZVAxVXBHeDNrdHZiT3ZPTldRS1lxdUw5T2tlQQ?oc=5",
               "origin": "google",
               "title": "4Gamer, 2026년 인디게임을 돌아본 연말 좌담 공개"
             }
@@ -14143,6 +13858,25 @@
           "source_count": 1,
           "published": "2026-12-31T15:39:42+09:00",
           "ts": 1798699182.0,
+          "group": "trend_game",
+          "group_label": "게임 · e스포츠"
+        },
+        {
+          "title": "\"게임 광고 맞아!?\" 카카오게임즈, 북유럽 신화 실사로 구현한 '오딘Q' ...",
+          "url": "https://www.insight.co.kr/news/588168",
+          "snippet": "게임 광고라고는 믿기 어려운 영화 같은 연출이 눈길을 끈다.지난 29일 카카오게임즈는 신작 MMORPG '오딘Q... '오딘Q'는 2021년 출시 이후 국내 양대 앱 마켓 매출 1위와 대한민국 게임대상 대상을 기록한 '오딘: 발할라 라이징...",
+          "source": "insight.co.kr",
+          "sources": [
+            {
+              "name": "insight.co.kr",
+              "url": "https://www.insight.co.kr/news/588168",
+              "origin": "naver",
+              "title": "\"게임 광고 맞아!?\" 카카오게임즈, 북유럽 신화 실사로 구현한 '오딘Q' ..."
+            }
+          ],
+          "source_count": 1,
+          "published": "2026-12-31T15:36:00+09:00",
+          "ts": 1798698960.0,
           "group": "trend_game",
           "group_label": "게임 · e스포츠"
         },
@@ -14620,25 +14354,6 @@
           "ts": 1798689000.0,
           "group": "trend_game",
           "group_label": "게임 · e스포츠"
-        },
-        {
-          "title": "'Kaboom Fuse' 무료 출시, 매일 모두에게 같은 판 제공",
-          "url": "https://www.thisisgame.com/articles/434919",
-          "snippet": "뉴욕 브루클린의 Forge58이 신작 를 iPhone과 iPad용으로 무료 출시했다. 색깔 블록 사이로 긴 도화선 하나를 그리면 불꽃이 손가락 바로 뒤를 따라오는 방식의 게임이다. 불꽃이 닿은 폭탄은 KABOOM과 함께 터진다. 세...",
-          "source": "디스이즈게임",
-          "sources": [
-            {
-              "name": "디스이즈게임",
-              "url": "https://www.thisisgame.com/articles/434919",
-              "origin": "naver",
-              "title": "'Kaboom Fuse' 무료 출시, 매일 모두에게 같은 판 제공"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T12:34:00+09:00",
-          "ts": 1798688040.0,
-          "group": "trend_game",
-          "group_label": "게임 · e스포츠"
         }
       ]
     },
@@ -14648,7 +14363,7 @@
       "priority": 14,
       "page": "trends",
       "preview": 3,
-      "count": 42,
+      "count": 40,
       "items": [
         {
           "title": "AI 에이전트가 12개 중 6개 관통…NIA, 2027년 12대 AI·디지털 트렌드 발표!",
@@ -14809,6 +14524,12 @@
               "title": "AI 수요 폭증에 D램값 상승 지속…내년에도 두 자릿수 인상 전망"
             },
             {
+              "name": "뉴시스",
+              "url": "https://www.newsis.com/view/NISX20261231_0003931109",
+              "origin": "naver",
+              "title": "AI 거품론에도 월가는 '더 간다'…내년 S&P500 6~23% 상승 전망"
+            },
+            {
               "name": "Investing.com 한국어",
               "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42Y2lsWUJoZlZYUkhycHFRLXZuU25JT09IeFRMRzhVRVEzWDRUNWhZcm1fV283cXd4V05FZmtRUkh4dndkN0hjaHV1YjB6Y1BKNmpadkVkRk5TRnRfUFBvbzFnbWlOMi1HQ0pxc1ZiSnE?oc=5",
               "origin": "google",
@@ -14821,7 +14542,7 @@
               "title": "테슬라, 4년 만에 연간 주가 하락 전망…AI 기대감 약화"
             }
           ],
-          "source_count": 3,
+          "source_count": 4,
           "published": "2026-12-31T16:24:00+09:00",
           "ts": 1798701840.0,
           "group": "trend_insight",
@@ -15170,13 +14891,13 @@
         },
         {
           "title": "AI로 신원 사칭·범행 자동화…새해 해킹 등 사이버범죄 고도화 전망",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tS0dYZHI3YkpOc3ZuMVBUV0FZTTNhYm4xZDBreHdaaTFlbWQxSDFpZFMxVzB2QWZYTlhFWWxvNFNsMXpYZXVhMW53OEVKWW5wS09vTVVocVZVTWl6Rm5wZEY2dXN3VUst0gFsQVVfeXFMTm00dE5tS3I5SXlld2hKclAtdlp2aHJHVGo5QXRuU2hkM1psMzJlREhGdkxpbERtWnVHVlJMQUZvU2RRaUcwNXJ0Y0Mwa1UtOGhieGdpZTEtTXlzNjVGRS13TWxrLVh3RTVOajBP?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sWlN1OTVMUDhrN2o3Y1dSN29mUE5xME0xeG9Bd1dBZ205WEVVdjhOcnlfOVhtZmZ3ZVVvQXU1Ymt1QkVfa1h6Ylp2ejFlMk1RTTFuSXA3QWprT3dBVFF5ajlnWnRZd1g1VGfSAWxBVV95cUxObTR0Tm1LcjlJeWV3aEpyUC12WnZockdUajlBdG5TaGQzWmwzMmVESEZ2TGlsRG1adUdWUkxBRm9TZFFpRzA1cnRjQzBrVS04aGJ4Z2llMS1NeXM2NUZFLXdNbGstWHdFNU5qME8?oc=5",
           "snippet": "",
           "source": "하이테크정보",
           "sources": [
             {
               "name": "하이테크정보",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tS0dYZHI3YkpOc3ZuMVBUV0FZTTNhYm4xZDBreHdaaTFlbWQxSDFpZFMxVzB2QWZYTlhFWWxvNFNsMXpYZXVhMW53OEVKWW5wS09vTVVocVZVTWl6Rm5wZEY2dXN3VUst0gFsQVVfeXFMTm00dE5tS3I5SXlld2hKclAtdlp2aHJHVGo5QXRuU2hkM1psMzJlREhGdkxpbERtWnVHVlJMQUZvU2RRaUcwNXJ0Y0Mwa1UtOGhieGdpZTEtTXlzNjVGRS13TWxrLVh3RTVOajBP?oc=5",
+              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sWlN1OTVMUDhrN2o3Y1dSN29mUE5xME0xeG9Bd1dBZ205WEVVdjhOcnlfOVhtZmZ3ZVVvQXU1Ymt1QkVfa1h6Ylp2ejFlMk1RTTFuSXA3QWprT3dBVFF5ajlnWnRZd1g1VGfSAWxBVV95cUxObTR0Tm1LcjlJeWV3aEpyUC12WnZockdUajlBdG5TaGQzWmwzMmVESEZ2TGlsRG1adUdWUkxBRm9TZFFpRzA1cnRjQzBrVS04aGJ4Z2llMS1NeXM2NUZFLXdNbGstWHdFNU5qME8?oc=5",
               "origin": "google",
               "title": "AI로 신원 사칭·범행 자동화…새해 해킹 등 사이버범죄 고도화 전망"
             }
@@ -15317,25 +15038,6 @@
           "source_count": 1,
           "published": "2026-12-31T21:24:09+09:00",
           "ts": 1798719849.0,
-          "group": "trend_insight",
-          "group_label": "전망 · 심층분석"
-        },
-        {
-          "title": "AI 거품론에도 월가는 '더 간다'…내년 S&P500 6~23% 상승 전망",
-          "url": "https://www.newsis.com/view/NISX20261231_0003931109",
-          "snippet": "",
-          "source": "뉴시스",
-          "sources": [
-            {
-              "name": "뉴시스",
-              "url": "https://www.newsis.com/view/NISX20261231_0003931109",
-              "origin": "naver",
-              "title": "AI 거품론에도 월가는 '더 간다'…내년 S&P500 6~23% 상승 전망"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T16:24:00+09:00",
-          "ts": 1798701840.0,
           "group": "trend_insight",
           "group_label": "전망 · 심층분석"
         },
@@ -15566,25 +15268,6 @@
           "ts": 1798681766.0,
           "group": "trend_insight",
           "group_label": "전망 · 심층분석"
-        },
-        {
-          "title": "‘AI 상무관’으로 103개국 통상현안 분석…산업부 특별성과포상",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVWlBJZWZ2cU00S1U1YzhsVC1QZHd0cUZIaWVYUGxZeEZ6V0JJTEVOYkQzOFZHaFcxOUxsSC1YZ0steHlHTkV6UzU4VW1rVWxFRmZkQ0RGSkREUk5pLU9MNmpiWEd0b25OR293VGRPWktQZw?oc=5",
-          "snippet": "",
-          "source": "에너지신문",
-          "sources": [
-            {
-              "name": "에너지신문",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVWlBJZWZ2cU00S1U1YzhsVC1QZHd0cUZIaWVYUGxZeEZ6V0JJTEVOYkQzOFZHaFcxOUxsSC1YZ0steHlHTkV6UzU4VW1rVWxFRmZkQ0RGSkREUk5pLU9MNmpiWEd0b25OR293VGRPWktQZw?oc=5",
-              "origin": "google",
-              "title": "‘AI 상무관’으로 103개국 통상현안 분석…산업부 특별성과포상"
-            }
-          ],
-          "source_count": 1,
-          "published": "2026-12-31T10:35:27+09:00",
-          "ts": 1798680927.0,
-          "group": "trend_insight",
-          "group_label": "전망 · 심층분석"
         }
       ]
     },
@@ -15594,7 +15277,7 @@
       "priority": 15,
       "page": "trends",
       "preview": 3,
-      "count": 34,
+      "count": 33,
       "items": [
         {
           "title": "시진핑 신년사에 힘 실린 AI…중국 기술 자립 과시",
@@ -15628,16 +15311,41 @@
           "group_label": "글로벌 동향"
         },
         {
-          "title": "[2027 해외 유망주] AI 해킹 고도화 수혜 '심신복테크'① 보안·AI 인프라...",
-          "url": "https://www.newspim.com/news/view/20261231000825",
-          "snippet": "SZ)는 이러한 산업 변화의 수혜를 동시에 기대할 수 있는 기업이다. 중국 HCI(초융합 인프라, 하이퍼 컨버지드 인프라) 시장에서 확보한 선도적 지위와 네트워크 보안 사업의 경쟁력을 바탕으로 AI 인프라와 AI 보안...",
+          "title": "‘미국 1,070억 vs 중국 200억 달러’…국부펀드, AI·아시아로 돈 돌렸다",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE52N0NlZm1qWVYxOHVubmh5NUNKWXluSWJTN0UyLWlXVFhESDFnM29abVM5RUdjTzZ4R2FzMXBkTkhTOUg5?oc=5",
+          "snippet": "",
+          "source": "한국공공정책신문",
+          "sources": [
+            {
+              "name": "한국공공정책신문",
+              "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE52N0NlZm1qWVYxOHVubmh5NUNKWXluSWJTN0UyLWlXVFhESDFnM29abVM5RUdjTzZ4R2FzMXBkTkhTOUg5?oc=5",
+              "origin": "google",
+              "title": "‘미국 1,070억 vs 중국 200억 달러’…국부펀드, AI·아시아로 돈 돌렸다"
+            },
+            {
+              "name": "유스연합",
+              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hX29MeEhpdW9VdFBzQ2VGQXEtR2VwUTNRZmxxV0tQa2k0bmFjb3c1WHlqclpUNS1TV0JPc0ZMaWhPaU5iNkpNak1lR2pnRkdBY1k4?oc=5",
+              "origin": "google",
+              "title": "‘미국 1,070억 vs 중국 200억 달러’…국부펀드, AI·아시아로 돈 돌렸다"
+            }
+          ],
+          "source_count": 2,
+          "published": "2027-01-01T14:25:15+09:00",
+          "ts": 1798781115.0,
+          "group": "trend_global",
+          "group_label": "글로벌 동향"
+        },
+        {
+          "title": "[2027 해외 유망주] AI 해킹 고도화 수혜 '심신복테크'② 보안·AI 인프라...",
+          "url": "https://www.newspim.com/news/view/20261231000826",
+          "snippet": "기업용 무선 네트워크와 스위치, 산업별 IoT 솔루션, 중소기업용 네트워크 구축 제품 등을 공급하며 기업의 네트워크 연결과 디지털 인프라 구축 수요에 대응한다. 4. AI 퍼스트 전략 'AI 보안·클라우드 고도화...",
           "source": "뉴스핌",
           "sources": [
             {
               "name": "뉴스핌",
-              "url": "https://www.newspim.com/news/view/20261231000825",
+              "url": "https://www.newspim.com/news/view/20261231000826",
               "origin": "naver",
-              "title": "[2027 해외 유망주] AI 해킹 고도화 수혜 '심신복테크'① 보안·AI 인프라..."
+              "title": "[2027 해외 유망주] AI 해킹 고도화 수혜 '심신복테크'② 보안·AI 인프라..."
             },
             {
               "name": "네이버 프리미엄콘텐츠",
@@ -15649,31 +15357,6 @@
           "source_count": 2,
           "published": "2027-01-01T07:00:00+09:00",
           "ts": 1798754400.0,
-          "group": "trend_global",
-          "group_label": "글로벌 동향"
-        },
-        {
-          "title": "중국 무어 스레드, 대규모 국산 AI 칩 발표… “미국과의 연산력 격차 줄이고 완전 국산화 추진”",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMdUJGQWRQRHNldWstZmxka0NKdXN6cDY2dUp4VmxnbWYxX2szOGVlZDdfcUFFd1EtVW9ZTWswcHZVZlJZUWNuVkk3MzhzbUlXUTRrbmM4eFZwV1pCdTh2MGVtOHhLUkp5N1E?oc=5",
-          "snippet": "",
-          "source": "www.cn-insight.kr",
-          "sources": [
-            {
-              "name": "www.cn-insight.kr",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMdUJGQWRQRHNldWstZmxka0NKdXN6cDY2dUp4VmxnbWYxX2szOGVlZDdfcUFFd1EtVW9ZTWswcHZVZlJZUWNuVkk3MzhzbUlXUTRrbmM4eFZwV1pCdTh2MGVtOHhLUkp5N1E?oc=5",
-              "origin": "google",
-              "title": "중국 무어 스레드, 대규모 국산 AI 칩 발표… “미국과의 연산력 격차 줄이고 완전 국산화 추진”"
-            },
-            {
-              "name": "AI타임스",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Ubm83cmFWRjh1b1I5SkprZ204ekxIU0tFX28wa0lLUWh0ODh5Z2IyVlBiaTZZQk1mT2JhdEd2aTZldDZSVkdyT2lya2Q2WDF5RkxPbTFaOHBPQ2s2RXprRzUyMFU5RGIwaWc?oc=5",
-              "origin": "google",
-              "title": "중국 무어스레드, GPU 10만개 연결 추진...10조 매개변수 AI 겨냥"
-            }
-          ],
-          "source_count": 2,
-          "published": "2026-12-31T10:37:46+09:00",
-          "ts": 1798681066.0,
           "group": "trend_global",
           "group_label": "글로벌 동향"
         },
@@ -15693,25 +15376,6 @@
           "source_count": 1,
           "published": "2027-01-01T14:54:00+09:00",
           "ts": 1798782840.0,
-          "group": "trend_global",
-          "group_label": "글로벌 동향"
-        },
-        {
-          "title": "‘미국 1,070억 vs 중국 200억 달러’…국부펀드, AI·아시아로 돈 돌렸다",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hX29MeEhpdW9VdFBzQ2VGQXEtR2VwUTNRZmxxV0tQa2k0bmFjb3c1WHlqclpUNS1TV0JPc0ZMaWhPaU5iNkpNak1lR2pnRkdBY1k4?oc=5",
-          "snippet": "",
-          "source": "유스연합",
-          "sources": [
-            {
-              "name": "유스연합",
-              "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hX29MeEhpdW9VdFBzQ2VGQXEtR2VwUTNRZmxxV0tQa2k0bmFjb3c1WHlqclpUNS1TV0JPc0ZMaWhPaU5iNkpNak1lR2pnRkdBY1k4?oc=5",
-              "origin": "google",
-              "title": "‘미국 1,070억 vs 중국 200억 달러’…국부펀드, AI·아시아로 돈 돌렸다"
-            }
-          ],
-          "source_count": 1,
-          "published": "2027-01-01T14:25:15+09:00",
-          "ts": 1798781115.0,
           "group": "trend_global",
           "group_label": "글로벌 동향"
         },
